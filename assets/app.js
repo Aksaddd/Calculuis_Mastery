@@ -458,40 +458,62 @@ function wrapTables(root) {
 }
 
 /* ---------- sidebar build ---------- */
+// "Chapter 3 — Differentiation Rules" -> { num: "3", name: "Differentiation Rules" }
+function chapterParts(t) {
+  const m = String(t).match(/^Chapter\s+(\d+)\s*[—–:-]\s*(.*)$/);
+  return m ? { num: m[1], name: m[2] } : { num: "", name: String(t) };
+}
+// "3.1 Derivatives of ..." -> { num: "3.1", name: "Derivatives of ..." }
+function sectionParts(t) {
+  const m = String(t).match(/^(\d+\.\d+)\s+(.*)$/);
+  return m ? { num: m[1], name: m[2] } : { num: "", name: String(t).replace(/^Chapter\s+\d+\s+/, "") };
+}
+// unit titles repeat their section; the sidebar shows only what tells them apart
+function unitLabel(t) {
+  let s = String(t)
+    .replace(/^Section\s+\d+\.\d+\s*(\(Part\s+[A-Z]\))?\s*:?\s*/i, "")
+    .replace(/^\d+\.\d+\s*[:·]?\s*/, "")
+    .replace(/^(Exercises)\s+\d+\.\d+\b/i, "$1")
+    .replace(/\s+[—–]\s+/g, ": ")
+    .trim();
+  return s || String(t);
+}
+const chapterOf = id => { const u = FLAT.find(x => x.id === id); return u ? TOC.findIndex(c => c.chapter === u.chapter) : -1 };
+const unitsOfChapter = i => FLAT.filter(u => u.chapter === TOC[i].chapter);
+
 function buildSidebar() {
   const nav = document.getElementById("nav");
   nav.innerHTML = "";
 
-  TOC.forEach(ch => {
-    const chHead = document.createElement("div");
-    chHead.className = "nav-chapter";
-    chHead.textContent = ch.chapter;
-    nav.appendChild(chHead);
+  TOC.forEach((ch, ci) => {
+    const cp = chapterParts(ch.chapter);
+    const det = document.createElement("details");
+    det.className = "nav-ch";
+    det.dataset.ch = ci;
+    det.innerHTML = `<summary><span class="ch-num">${escapeHtml(cp.num || "•")}</span><span class="ch-name">${escapeHtml(cp.name)}</span><span class="ch-count"></span></summary>`;
+    const body = document.createElement("div");
+    body.className = "nav-ch-body";
 
     ch.sections.forEach(sec => {
-      const secHead = document.createElement("div");
-      secHead.className = "nav-section-title";
-      secHead.textContent = sec.title;
-      nav.appendChild(secHead);
+      const sp = sectionParts(sec.title);
+      const box = document.createElement("div");
+      box.className = "nav-sec";
+      box.innerHTML = `<div class="nav-section-title">${sp.num ? `<span class="sec-num">${escapeHtml(sp.num)}</span>` : ""}<span>${escapeHtml(sp.name)}</span></div>`;
 
       sec.units.forEach(u => {
         const a = document.createElement("a");
         a.className = "nav-link";
         a.href = `#${u.id}`;
         a.dataset.id = u.id;
-        a.dataset.search = (u.title + " " + sec.title).toLowerCase();
-
-        const dot = document.createElement("span");
-        dot.className = "dot";
-        a.appendChild(dot);
-
-        const label = document.createElement("span");
-        label.textContent = u.title;
-        a.appendChild(label);
-
-        nav.appendChild(a);
+        a.dataset.search = (u.title + " " + sec.title + " " + ch.chapter).toLowerCase();
+        a.title = u.title;
+        a.innerHTML = `<span class="dot"></span><span class="lbl">${escapeHtml(unitLabel(u.title))}</span>`;
+        box.appendChild(a);
       });
+      body.appendChild(box);
     });
+    det.appendChild(body);
+    nav.appendChild(det);
   });
 
   refreshReadStates();
@@ -502,16 +524,71 @@ function refreshReadStates() {
     if (READ.has(a.dataset.id)) a.classList.add("read");
     else a.classList.remove("read");
   });
+  document.querySelectorAll(".nav-ch").forEach(d => {
+    const us = unitsOfChapter(+d.dataset.ch), n = us.filter(u => READ.has(u.id)).length;
+    const c = d.querySelector(".ch-count");
+    c.textContent = n ? `${n}/${us.length}` : `${us.length}`;
+    c.classList.toggle("done", n === us.length);
+    c.title = `${n} of ${us.length} read`;
+  });
   const text = document.getElementById("progress-text");
   const fill = document.getElementById("progress-fill");
-  text.textContent = `${READ.size} / ${FLAT.length} sections read`;
+  text.textContent = `${READ.size} of ${FLAT.length} read`;
   fill.style.width = `${(READ.size / FLAT.length) * 100}%`;
 }
 
 function highlightActive(id) {
+  let act = null;
   document.querySelectorAll(".nav-link").forEach(a => {
-    a.classList.toggle("active", a.dataset.id === id);
+    const on = a.dataset.id === id; a.classList.toggle("active", on); if (on) act = a;
   });
+  if (document.getElementById("search").value.trim()) return;
+  const ci = id ? chapterOf(id) : -1;
+  document.querySelectorAll(".nav-ch").forEach(d => { d.open = +d.dataset.ch === ci });
+  if (act) requestAnimationFrame(() => act.scrollIntoView({ block: "nearest" }));
+}
+
+/* ---------- home ---------- */
+const LAST_KEY = STORAGE_KEY.replace("read", "last");
+const lastSeen = () => { try { return localStorage.getItem(LAST_KEY) } catch (e) { return null } };
+function nextUnread(from) {
+  const start = Math.max(0, FLAT.findIndex(u => u.id === from));
+  for (let k = 0; k < FLAT.length; k++) { const u = FLAT[(start + k) % FLAT.length]; if (!READ.has(u.id)) return u }
+  return FLAT[start];
+}
+function renderHome() {
+  const article = document.getElementById("article");
+  const last = lastSeen(), lastU = FLAT.find(u => u.id === last);
+  const go = lastU ? (READ.has(lastU.id) ? nextUnread(lastU.id) : lastU) : nextUnread(FLAT[0].id);
+  const gp = chapterParts(go.chapter), gs = sectionParts(go.section);
+  const cards = TOC.map((ch, ci) => {
+    const cp = chapterParts(ch.chapter), us = unitsOfChapter(ci), n = us.filter(u => READ.has(u.id)).length;
+    const to = us.find(u => !READ.has(u.id)) || us[0];
+    return `<a class="ch-card${n === us.length ? " done" : ""}" href="#${to.id}">
+      <span class="ch-card-num">${escapeHtml(cp.num)}</span>
+      <span class="ch-card-name">${escapeHtml(cp.name)}</span>
+      <span class="ch-card-meta">${ch.sections.length} sections · ${n ? `${n} of ${us.length} read` : `${us.length} lessons`}</span>
+      <span class="ch-card-bar"><i style="width:${(n / us.length) * 100}%"></i></span></a>`;
+  }).join("");
+  article.innerHTML = `<div class="home">
+    <p class="home-kicker">Study notes</p>
+    <h2 class="home-title">Calculus: Early Transcendentals</h2>
+    <p class="home-lead">Every section of Stewart's book, worked through: the ideas, the examples, the graphs and hints on the exercises.</p>
+    <a class="home-continue" href="#${go.id}">
+      <span class="hc-label">${lastU ? "Continue" : "Start here"}</span>
+      <span class="hc-title">${escapeHtml(unitLabel(go.title))}</span>
+      <span class="hc-where">Chapter ${escapeHtml(gp.num)} · ${escapeHtml(gs.num ? gs.num + " " + gs.name : gs.name)}</span>
+      <span class="hc-progress">${READ.size} of ${FLAT.length} lessons read</span>
+    </a>
+    <p class="home-h">Chapters</p>
+    <div class="ch-grid">${cards}</div>
+    <details class="home-how"><summary>How the notes work</summary><ul>
+      <li>Each lesson has the math, the graphs, and a card for each figure in the book.</li>
+      <li>Exercise sets list every problem; the marked ones have a hint you can open.</li>
+      <li>Tick "Mark as read" at the top of a lesson to fill in your progress.</li>
+      <li class="keys-only">On a keyboard, <kbd>←</kbd> and <kbd>→</kbd> move between lessons and <kbd>/</kbd> searches.</li>
+    </ul></details>
+  </div>`;
 }
 
 /* ---------- routing ---------- */
@@ -526,6 +603,7 @@ async function loadUnit(id) {
     return;
   }
 
+  try { localStorage.setItem(LAST_KEY, id) } catch (e) { }
   article.innerHTML = `<div class="loading">Loading ${escapeHtml(meta.title)}…</div>`;
   pager.classList.add("hidden");
   highlightActive(id);
@@ -614,8 +692,9 @@ async function loadUnit(id) {
 function handleRoute() {
   const id = (location.hash || "").replace(/^#/, "");
   if (!id) {
-    // Welcome state
+    // Home
     document.title = "Calculus Mastery";
+    renderHome();
     document.getElementById("pager").classList.add("hidden");
     highlightActive(null);
     return;
@@ -629,8 +708,15 @@ function wireSearch() {
   input.addEventListener("input", () => {
     const q = input.value.trim().toLowerCase();
     document.querySelectorAll(".nav-link").forEach(a => {
-      a.classList.toggle("hidden", q && !a.dataset.search.includes(q));
+      a.classList.toggle("hidden", !!q && !a.dataset.search.includes(q));
     });
+    document.querySelectorAll(".nav-sec").forEach(b => b.classList.toggle("hidden", !!q && !b.querySelector(".nav-link:not(.hidden)")));
+    document.querySelectorAll(".nav-ch").forEach(d => {
+      const any = !!d.querySelector(".nav-link:not(.hidden)");
+      d.classList.toggle("hidden", !!q && !any);
+      if (q) d.open = any;
+    });
+    if (!q) highlightActive((location.hash || "").replace(/^#/, ""));
   });
 }
 

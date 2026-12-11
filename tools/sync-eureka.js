@@ -17,7 +17,8 @@ for (const f of fs.readdirSync(SRC)) {
   if (/^ch\d\d$/.test(f)) for (const g of fs.readdirSync(path.join(SRC, f))) if (g.endsWith(".md")) { copy(f + "/" + g); n++ }
 }
 for (const f of ["assets/plot.js", "assets/hints.js", "assets/hints-more.js", "assets/toc-more.js"]) if (fs.existsSync(path.join(SRC, f))) copy(f);
-const EXTRA = fs.readFileSync(path.join(DST, "assets/style.css"), "utf8").split("/* Eureka:")[1];
+const CUR = fs.readFileSync(path.join(DST, "assets/style.css"), "utf8"), AT = CUR.indexOf("/* Eureka:");
+const EXTRA = AT < 0 ? "" : CUR.slice(AT + "/* Eureka:".length);   // every Eureka block, not only the first
 fs.writeFileSync(path.join(DST, "assets/style.css"), fs.readFileSync(path.join(SRC, "assets/style.css"), "utf8") + (EXTRA ? "\n/* Eureka:" + EXTRA : ""));
 let app = fs.readFileSync(path.join(SRC, "assets/app.js"), "utf8");
 const rep = (a, b) => { if (!app.includes(a)) throw new Error("app.js changed, update sync-eureka.js: " + a.slice(0, 60)); app = app.replace(a, b) };
