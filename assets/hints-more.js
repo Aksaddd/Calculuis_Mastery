@@ -636,6 +636,94 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "31": "Let s(t) be the position, so s'(0) is the given speed and s''(0) is the given acceleration. The second-degree Taylor polynomial of s at 0 then gives the distance after t = 1. For the minute, think about whether the acceleration is likely to stay constant for that long.",
   "33": "Factor q/D² out of both terms so that the second becomes (1 + d/D)^{-2}. Expand that with the binomial series in powers of d/D and see which term survives first after the subtraction."
  },
+ "ch12/01b_exercises_12.1": {
+  "5": "z does not appear, so it is free. Draw the line x + y = 2 in the xy-plane first, then ask what you get when you move that line straight up and down.",
+  "13": "The radius is the distance from the center to the given point. Find that distance with the 3D distance formula, then substitute into the standard sphere equation.",
+  "21": "A sphere that touches a coordinate plane has radius equal to the distance from its center to that plane. That distance is the absolute value of the one coordinate the plane sets to zero.",
+  "27": "x and y are unrestricted. Picture the planes z = 0 and z = 6, and decide which points the inequality keeps relative to them.",
+  "31": "Look first at the xz-plane alone: x² + z² ≤ 9 is a disk there. Then remember that y is free, and think about which axis the solid runs along.",
+  "35": "Write the distance from (x, y, z) to the origin as a square root, then trap it strictly between r and R. Squaring is allowed because everything involved is positive.",
+  "39": "Set the distance from P(x, y, z) to A equal to the distance to B and square both sides. The x², y², z² terms cancel, and what is left is linear."
+ },
+ "ch12/02c_exercises_12.2": {
+  "3": "Two arrows are equal when they have the same length and point the same way; where they sit does not matter. Opposite sides of a parallelogram are parallel and equal, and the diagonals bisect each other at E, so compare each half-diagonal with the one on the other side of E, checking which way each arrow points.",
+  "11": "Use 'tip minus tail': subtract A's coordinates from B's, one slot at a time. For the drawing, the arrow from the origin ends at the point whose coordinates equal those components.",
+  "23": "First find the length of the vector with the square root of the sum of the squared components. Then divide every component by that length.",
+  "25": "A vector of length L that makes angle θ with the positive x-axis has horizontal component L cos θ and vertical component L sin θ. Put in L = 4 and θ = π/3.",
+  "39": "For the sketch, draw lines through the tip of c that are parallel to a and to b, and see where they cross the lines along b and a. For the exact values, write s⟨3, 2⟩ + t⟨2, −1⟩ = ⟨7, 1⟩ and set the components equal, which gives two linear equations in s and t.",
+  "41": "|r − r₀| is the distance from the point (x, y, z) to the fixed point (x₀, y₀, z₀). Ask which points are exactly 1 unit from a fixed point, or square both sides and compare with the equation of a sphere from Section 12.1.",
+  "45": "Name the triangle's vertices A, B, C and write the midpoints M of AB and N of AC with vectors, e.g. AM = ½AB. Then write MN as AN − AM and compare it with BC = AC − AB."
+ },
+ "ch12/03b_exercises_12.3": {
+  "11": "You have no components here, so use the lengths and the angle. Every side is 1, but be careful about the angle: it is the angle between the vectors placed tail to tail, so check whether the tails of u and w actually meet.",
+  "19": "First write both vectors with all three components, putting a 0 wherever a unit vector is missing. Then work out the dot product and the two lengths, and put them into the cosine formula of Corollary 6.",
+  "27": "Call the unknown vector <x, y, z>. Being orthogonal to each given vector gives you one linear equation per vector. Solve for the direction it leaves free, then divide by the length.",
+  "41": "Take the dot product of a with b − proj_a b. Use the distributive property, and keep in mind that proj_a b is a scalar multiple of a, so a · (proj_a b) brings out a factor of a · a = |a|².",
+  "43": "Write comp_a b = (a · b)/|a| and work out |a|. That turns the condition into one linear equation in the components of b. Any vector that satisfies it will do, so pick a convenient one.",
+  "49": "The vector <a, b> is normal to the line. Choose any point P0 on the line. The distance you want is the absolute value of the scalar projection of the vector from P0 to P1 onto that normal vector.",
+  "51": "Put the cube's corner at the origin with side length a, so that one edge is a·i and the diagonal from that corner is <a, a, a>. Then use Corollary 6; the a's will cancel.",
+  "57": "Take absolute values on both sides of Theorem 3 and use the fact that the cosine of any angle has absolute value at most 1."
+ },
+ "ch12/04c_exercises_12.4": {
+  "7": "Treat t as a constant and expand the symbolic determinant with i, j, k on top; each 2×2 minor is a difference of two powers of t, so collect like powers carefully. Then check the result by dotting it with a and with b.",
+  "13": "Work from the innermost brackets outward and record the type (scalar or vector) each operation produces. Remember that a dot product needs two vectors and returns a scalar, and a cross product needs two vectors and returns a vector.",
+  "16": "a lies in the xy-plane and b lies along the z-axis, so the angle between them is a right angle; Theorem 6 then gives the length. For the direction, use the fact that a × b must be perpendicular to k, so it lies in the xy-plane, and curl your fingers from a toward b.",
+  "19": "A vector perpendicular to both given vectors is their cross product. Divide it by its length to get one unit vector; the second answer is its negative.",
+  "29": "Form two edge vectors from one vertex, for example PQ and PR, and take their cross product: that is the normal vector for (a). For (b), the triangle's area is half the length of that same cross product.",
+  "31": "Subtract coordinates carefully to get PQ and PR (watch the negative entries), then cross them for the normal vector. The triangle's area is half the length of that vector.",
+  "43": "For (a), the distance d is the height of the parallelogram spanned by a and b over the base a, so area = |a| d. Compare that with the area formula from Theorem 6. For (b), build QR and QP from the given points and substitute.",
+  "45": "Expand the product with the distributive laws (Properties 3 and 4 of Theorem 8), keeping the order of every factor. Then use a × a = 0 and b × a = −(a × b).",
+  "49": "Rewrite each hypothesis as a statement about the difference b − c: the dot condition says it is perpendicular to a, and the cross condition says it is parallel to a. Test (a) and (b) with simple basis-vector counterexamples, then ask which vector can be both perpendicular and parallel to a nonzero a."
+ },
+ "ch12/05c_exercises_12.5": {
+  "5": "A line perpendicular to a plane runs along the plane's normal, and you can read that normal straight off the plane's coefficients. Use it as the direction vector, with (1, 0, 6) as the base point.",
+  "9": "Subtract the coordinates of one point from the other to get a direction vector. Check whether any component is zero before you write the symmetric form, and clear the fraction by scaling if you like.",
+  "13": "Build a direction vector for each line from its two points. Then ask whether one vector is a scalar multiple of the other.",
+  "19": "Compare the two direction vectors first: if they are proportional the lines are parallel (or the same line). If not, set the coordinates equal with separate parameters t and s, solve two of the equations, and test the third.",
+  "31": "Make two vectors from one of the points to the other two. Their cross product is normal to the plane; combine it with any of the three points in the point-normal equation.",
+  "49": "Read off both normal vectors. A dot product of zero means perpendicular planes, proportional normals mean parallel planes, and otherwise use the dot-product formula for the angle between the normals.",
+  "61": "The plane passes through (a, 0, 0), (0, b, 0) and (0, 0, c). Try an equation of the form x/a + y/b + z/c = k and see which k makes all three points satisfy it.",
+  "73": "Choose one convenient point on the first plane, for example by setting two coordinates to zero, and apply the point-to-plane distance formula to the second plane. Use the first plane's equation to simplify the numerator."
+ },
+ "ch12/06c_exercises_12.6": {
+  "9": "Slice with z = k first: the right side becomes 1 + k², which is never zero, so ask what the horizontal traces look like at every height. Then look at the slices x = k and y = k. For part (c), complete the square in y before you compare with part (a).",
+  "19": "Here y is the variable to the first power, so treat y as the height. Fix x = k, then z = k, and see which way each family of parabolas opens. The horizontal-style traces y = k are the ones that turn out to be hyperbolas."
+ },
+ "ch13/01b_exercises_13.1": {
+  "13": "Compare the components: y = x^2 and z = x^3 whenever you write them in terms of x = t^2. Also notice x = t^2 is never negative, so only part of those curves is traced, and t and -t give the same point.",
+  "19": "Two components are cos 4t and sin 4t, so x^2 + z^2 = 1: the curve stays on a cylinder whose axis is the y-axis. The remaining component, y = t, tells you it moves steadily along that axis.",
+  "21": "Since x = t, z = x^2, so the curve lies on a parabolic cylinder. Then look at y = 1/(1 + t^2): it is never more than 1, it is largest at t = 0, and it goes to 0 as |t| grows.",
+  "25": "Substitute the three components into x^2 + y^2 and simplify with cos^2 t + sin^2 t = 1. Then think about what the distance from the z-axis does as the height z = t increases.",
+  "37": "Set the two expressions for z equal and square both sides. The y^2 terms cancel, which leaves a parabola in x and y. Parametrize that parabola with x = t, then get z from the plane.",
+  "39": "The circular cylinder handles x and y: take x = 2 cos t and y = 2 sin t. The parabolic cylinder then gives the height directly in terms of x."
+ },
+ "ch13/02b_exercises_13.2": {
+  "1": "Each difference r(b) − r(a) is the arrow from the tip of r(a) to the tip of r(b), so the first ones join P to R and P to Q. Dividing by a number smaller than 1 only stretches an arrow. Then picture what happens to these arrows as the second time gets closer to 4.",
+  "3": "Set x = t − 2 and y = t² + 1, solve the first equation for t, and substitute into the second to get the Cartesian curve. Draw r(−1) from the origin and r′(−1) from the point r(−1).",
+  "15": "a, b and c are constant vectors, so treat them like constant coefficients: differentiate only the scalar factors 1, t and t² (Theorem 3, Formulas 1 and 2).",
+  "19": "Differentiate each component, evaluate the derivative at t = 0, then divide by its length. Watch the chain-rule factor from sin 2t.",
+  "25": "First find which t gives the point (1, 0, 1). The z-coordinate e^(−t) = 1 settles it. Then evaluate r′ at that t, using the Product Rule on the first two components.",
+  "49": "Write |r(t)| as the square root of r(t)·r(t), then differentiate with the Chain Rule on the outside and Formula 4 of Theorem 3 on the inside."
+ },
+ "ch13/03b_exercises_13.3": {
+  "3": "Compute |r'(t)|² = 2 + e^{2t} + e^{-2t} and compare it with (e^t + e^{-t})². Once the radicand is a perfect square, the integral is elementary.",
+  "5": "Here |r'(t)| = √(4t² + 9t⁴) = t√(4 + 9t²) on [0, 1], since t ≥ 0. After factoring out t, the substitution u = 4 + 9t² finishes it.",
+  "17": "The speed |r'(t)| is a constant, so T is just r' divided by that number. Differentiate T, then normalize to get N; κ = |T'|/|r'|.",
+  "31": "Write κ(x) = e^x/(1 + e^{2x})^{3/2} and maximize it. Differentiating and setting the numerator to zero gives a simple equation in e^{2x}. For the limit, look at which power of e^x dominates.",
+  "33": "Curvature is the reciprocal of the radius of the best-fitting circle. Ask which point needs the smaller circle to hug the curve, then estimate that radius from the grid.",
+  "37": "Curvature is never negative, and it is zero exactly where the curve has an inflection point or is straight. Check which graph vanishes where the other one changes concavity or flattens out.",
+  "43": "First find the t that gives the point, which is t = 1. Here |r'(t)| = 1 + 2t² exactly, so T has no square root. Differentiate T before you substitute t = 1.",
+  "49": "The normal plane at a point has normal vector r'(t). Set r'(t) parallel to ⟨6, 6, −8⟩ and solve for t.",
+  "51": "Use the Chain Rule to write dT/ds as (dT/dt)/(ds/dt). Then write T' as |T'| N and use Formula 9."
+ },
+ "ch13/04c_exercises_13.4": {
+  "11": "Differentiate each component on its own, minding the chain rule on e^{-t}. When you square the speed, look for a perfect square: 2 + e^{2t} + e^{-2t} can be written as (e^t + e^{-t})^2.",
+  "19": "Minimizing |v(t)| is the same as minimizing |v(t)|^2, and squaring removes the square root. Write |v(t)|^2 as a polynomial in t and find where its derivative is zero.",
+  "22": "Constant speed means v(t)·v(t) is a constant. Differentiate that dot product with the product rule and see what it says about v·a.",
+  "25": "Use the range formula d = v0^2 sin(2α)/g from Example 5. With α = 45°, sin 2α = 1, so solve d = v0^2/g for v0.",
+  "31": "The boat's velocity relative to the ground is its own velocity through the water plus the current f(x) j. In part (a), x grows at 5 m/s, so x = 5t, and dy/dt = f(5t) can be integrated until the boat reaches x = 40.",
+  "35": "Compute r' and r'' first; this is the helix, and its speed is constant. A constant speed tells you a_T right away (see Equation 8), and then Equation 10 or |a|^2 = a_T^2 + a_N^2 gives a_N."
+ },
  "ch14/01c_exercises_14.1": {
   "5": "Read the table as a function of two inputs: fix the row for the wind speed and the column for the duration. For (b) and (c), freeze one input and follow how the entries change along the row or column that remains.",
   "13": "A logarithm needs a strictly positive argument, so solve 9 - x^2 - 9y^2 > 0. Dividing by 9 shows this is the inside of an ellipse, and the boundary is not included.",

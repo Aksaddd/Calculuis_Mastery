@@ -1266,6 +1266,202 @@ window.CALC_TOC_MORE = [
   ]
  },
  {
+  "chapter": "Chapter 12 — Vectors and the Geometry of Space",
+  "sections": [
+   {
+    "title": "12.1 Three-Dimensional Coordinate Systems",
+    "units": [
+     {
+      "id": "ch12/01a_section_12.1_coordinates_in_space",
+      "title": "12.1 Coordinates in space"
+     },
+     {
+      "id": "ch12/01b_exercises_12.1",
+      "title": "12.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "12.2 Vectors",
+    "units": [
+     {
+      "id": "ch12/02a_section_12.2_vectors_geometry",
+      "title": "12.2 Vectors: geometry"
+     },
+     {
+      "id": "ch12/02b_section_12.2_components_applications",
+      "title": "12.2 Components, unit vectors, forces"
+     },
+     {
+      "id": "ch12/02c_exercises_12.2",
+      "title": "Exercises 12.2"
+     }
+    ]
+   },
+   {
+    "title": "12.3 The Dot Product",
+    "units": [
+     {
+      "id": "ch12/03a_section_12.3_dot_product",
+      "title": "12.3 The Dot Product"
+     },
+     {
+      "id": "ch12/03b_exercises_12.3",
+      "title": "12.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "12.4 The Cross Product",
+    "units": [
+     {
+      "id": "ch12/04a_section_12.4_cross_product_definition",
+      "title": "12.4 Cross product: definition & geometry"
+     },
+     {
+      "id": "ch12/04b_section_12.4_triple_products_torque",
+      "title": "12.4 Triple products & torque"
+     },
+     {
+      "id": "ch12/04c_exercises_12.4",
+      "title": "12.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "12.5 Equations of Lines and Planes",
+    "units": [
+     {
+      "id": "ch12/05a_section_12.5_lines",
+      "title": "12.5 Lines in space"
+     },
+     {
+      "id": "ch12/05b_section_12.5_planes",
+      "title": "12.5 Planes and distances"
+     },
+     {
+      "id": "ch12/05c_exercises_12.5",
+      "title": "12.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "12.6 Cylinders and Quadric Surfaces",
+    "units": [
+     {
+      "id": "ch12/06a_section_12.6_cylinders_quadrics",
+      "title": "12.6 Cylinders and first quadrics"
+     },
+     {
+      "id": "ch12/06b_section_12.6_quadric_table_applications",
+      "title": "12.6 The six quadrics, applications"
+     },
+     {
+      "id": "ch12/06c_exercises_12.6",
+      "title": "12.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 12 Review",
+    "units": [
+     {
+      "id": "ch12/07a_chapter_12_review",
+      "title": "Chapter 12 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 12 Problems Plus",
+    "units": [
+     {
+      "id": "ch12/08a_problems_plus",
+      "title": "Ch. 12 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 13 — Vector Functions",
+  "sections": [
+   {
+    "title": "13.1 Vector Functions and Space Curves",
+    "units": [
+     {
+      "id": "ch13/01a_section_13.1_vector_functions_space_curves",
+      "title": "13.1 Vector functions & space curves"
+     },
+     {
+      "id": "ch13/01b_exercises_13.1",
+      "title": "13.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "13.2 Derivatives and Integrals of Vector Functions",
+    "units": [
+     {
+      "id": "ch13/02a_section_13.2_derivatives_integrals",
+      "title": "13.2 Derivatives & integrals"
+     },
+     {
+      "id": "ch13/02b_exercises_13.2",
+      "title": "13.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "13.3 Arc Length and Curvature",
+    "units": [
+     {
+      "id": "ch13/03a_section_13.3_arc_length_curvature",
+      "title": "13.3 Arc Length and Curvature"
+     },
+     {
+      "id": "ch13/03b_exercises_13.3",
+      "title": "13.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "13.4 Motion in Space",
+    "units": [
+     {
+      "id": "ch13/04a_section_13.4_velocity_acceleration",
+      "title": "13.4 Velocity and acceleration"
+     },
+     {
+      "id": "ch13/04b_section_13.4_components_kepler",
+      "title": "13.4 Components of a; Kepler"
+     },
+     {
+      "id": "ch13/04c_exercises_13.4",
+      "title": "13.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 13 Review",
+    "units": [
+     {
+      "id": "ch13/05a_review_ch13",
+      "title": "Chapter 13 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 13 Problems Plus",
+    "units": [
+     {
+      "id": "ch13/06a_problems_plus",
+      "title": "Ch. 13 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "chapter": "Chapter 14 — Partial Derivatives",
   "sections": [
    {
