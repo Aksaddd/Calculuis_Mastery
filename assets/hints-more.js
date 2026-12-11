@@ -391,6 +391,42 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "61": "For (a), Definition 1(c) needs each half to converge, so compute the integral of x from 0 to t and let t → ∞. For (b), the integrand is odd, so think about what the symmetric integral from −t to t equals for every t.",
   "69": "Compute the improper integral from a to ∞ exactly in terms of an inverse tangent, using that arctan t → π/2. Then solve the resulting inequality for a, using the identity π/2 − arctan a = arctan(1/a) for a > 0."
  },
+ "ch08/01c_exercises_8.1": {
+  "7": "Compute dy/dx = 9x^{1/2}, so 1 + (dy/dx)^2 = 1 + 81x. A single u-substitution on that linear expression finishes the integral.",
+  "11": "Multiply out x = (1/3)(y^{3/2} - 3y^{1/2}) before differentiating. Then check whether 1 + (dx/dy)^2 is a perfect square, so the root goes away.",
+  "13": "The derivative of ln(sec x) is tan x, and 1 + tan^2 x is a Pythagorean identity. After that you need the standard antiderivative of sec x.",
+  "31": "Use symmetry: the curve is the same in all four quadrants, so find the length of the first-quadrant piece and multiply by 4. Solve for y there and simplify 1 + (dy/dx)^2 using the curve's own equation. Note that the integral is improper at one endpoint.",
+  "33": "Write s(x) as the integral from 1 to x of sqrt(1 + [f'(t)]^2) dt with f'(t) = 3t^{1/2}. The integrand then has the form sqrt(1 + 9t), which a linear substitution handles.",
+  "39": "Two full periods fit in 28 in., so each period is 14 in., and the amplitude is half the 2-in. thickness; together these give y = sin(pi x/7). Then w is the arc length of that curve over 0 <= x <= 28, which you evaluate numerically.",
+  "42": "By symmetry the length is 8 times the arc in the first quadrant between y = x and the y-axis, written with y as a function of x. For the limit, ask what shape the curves approach as n grows and what that shape's perimeter is."
+ },
+ "ch08/02b_exercises": {
+  "1": "Decide the radius from the axis first: y = x^4 for the x-axis, x for the y-axis. The arc-length factor is the same in both parts, so only the radius changes between (a) and (b).",
+  "5": "With dy/dx = 3x^2 the integrand is 2πx^3·sqrt(1 + 9x^4). The x^3 outside is a constant multiple of the derivative of 1 + 9x^4, so a single u-substitution finishes it.",
+  "11": "The curve is given as x in terms of y, so integrate in y with Formula 6. Expand 1 + (dx/dy)^2 and look for a perfect square before taking the root.",
+  "15": "This arc lies on a circle of radius a. Compute 1 + (dx/dy)^2 and notice how much cancels against the radius x = sqrt(a^2 − y^2), just as in Example 1.",
+  "25": "Write the surface-area integral from 1 to ∞, then bound it below by dropping the term under the root that you know is positive. Compare the result with a divergent integral you already know.",
+  "31": "A point (x, f(x)) spun about the line y = c traces a circle. Work out its radius when f(x) ≤ c, and use that radius in place of y in S = ∫2π(radius) ds."
+ },
+ "ch08/03c_exercises": {
+  "7": "Measure depth x downward from the surface. Use similar triangles to write the width of the triangle at depth x as a linear function of x: it equals 2 at x = 0 and 0 at the bottom vertex, which is at depth √3.",
+  "13": "This is the same set-up as Exercise 7, scaled up. Set the vertex depth (side 8, so height 4√3) and find the width of a horizontal strip at depth x below the top by similar triangles. Remember to use ρ = 840 rather than 1000.",
+  "27": "First find the area A = ∫₀¹ eˣ dx. For x̄ you need ∫ x eˣ dx, which integration by parts handles. For ȳ the integrand is ½e^{2x}, which needs no special technique.",
+  "31": "On [0, π/4], cos x ≥ sin x, so cos x is the top curve f and sin x is the bottom curve g in Formulas 9. In the ȳ integral, cos²x − sin²x simplifies to a single trigonometric function.",
+  "41": "Split the region into the rectangle and the two triangles, and find the area and centroid of each piece (a triangle's centroid is the average of its vertices). The region is symmetric about the y-axis, so x̄ = 0 straight away. Then ȳ is the area-weighted average of the pieces' ȳ values."
+ },
+ "ch08/04b_exercises": {
+  "3": "An increase in cost is a net change, so integrate the marginal cost from 1200 to 1600. The fixed cost cancels and you never need C(0).",
+  "5": "You are given the price, not the quantity. Solve 450/(X + 8) = 10 for X first, then integrate p(x) − 10 from 0 to X. The antiderivative is a logarithm.",
+  "10": "Demand is linear here. Each 50-cent cut adds 35 tickets, so the price falls 0.50/35 dollars per extra ticket. Write the line through (400, 7.50) with that slope, then find the X that gives p = 6.",
+  "17": "Formula 3 needs the integral of 20te^{-0.6t} from 0 to 10. Use integration by parts with u = t and dv = e^{-0.6t} dt, then divide 6 mg by the result."
+ },
+ "ch08/05b_exercises": {
+  "1": "Any integral of a density over an interval is the probability that the variable lands in that interval. Turn each pair of limits into a plain-English statement about how many miles a tire lasts.",
+  "7": "For (a), check the two conditions a density must meet: it is never negative, and the area of the rectangle under it is 1. For (b), the spinner treats every part of [0, 10] the same way, so ask where the balance point of a flat rectangle sits. Then compute the integral of x times 0.1 over [0, 10].",
+  "8": "Everything here is the area of a triangle or trapezoid under a straight-line graph. Start by writing f as a two-piece linear formula, (0.2/6)x on [0, 6] and a falling line on [6, 10]. You need that formula for the mean integral in (c).",
+  "13": "Write the probability as the integral of the normal density with mu = 9.4 and sigma = 4.2, from 10 up to infinity. Then cut the upper limit off at a value several standard deviations above the mean before you integrate numerically."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",

@@ -2410,5 +2410,231 @@
    }
   ],
   "hints": []
+ },
+ "8.1": {
+  "units": [
+   {
+    "id": "ch08/01a_section_8.1_arc_length_formula",
+    "title": "8.1 Arc Length: the formula"
+   },
+   {
+    "id": "ch08/01b_section_8.1_arc_length_function",
+    "title": "8.1 The arc length function"
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "title": "8.1 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "7",
+    "text": "Compute dy/dx = 9x^{1/2}, so 1 + (dy/dx)^2 = 1 + 81x. A single u-substitution on that linear expression finishes the integral."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "11",
+    "text": "Multiply out x = (1/3)(y^{3/2} - 3y^{1/2}) before differentiating. Then check whether 1 + (dx/dy)^2 is a perfect square, so the root goes away."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "13",
+    "text": "The derivative of ln(sec x) is tan x, and 1 + tan^2 x is a Pythagorean identity. After that you need the standard antiderivative of sec x."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "31",
+    "text": "Use symmetry: the curve is the same in all four quadrants, so find the length of the first-quadrant piece and multiply by 4. Solve for y there and simplify 1 + (dy/dx)^2 using the curve's own equation. Note that the integral is improper at one endpoint."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "33",
+    "text": "Write s(x) as the integral from 1 to x of sqrt(1 + [f'(t)]^2) dt with f'(t) = 3t^{1/2}. The integrand then has the form sqrt(1 + 9t), which a linear substitution handles."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "39",
+    "text": "Two full periods fit in 28 in., so each period is 14 in., and the amplitude is half the 2-in. thickness; together these give y = sin(pi x/7). Then w is the arc length of that curve over 0 <= x <= 28, which you evaluate numerically."
+   },
+   {
+    "id": "ch08/01c_exercises_8.1",
+    "exercise": "42",
+    "text": "By symmetry the length is 8 times the arc in the first quadrant between y = x and the y-axis, written with y as a function of x. For the limit, ask what shape the curves approach as n grows and what that shape's perimeter is."
+   }
+  ]
+ },
+ "8.2": {
+  "units": [
+   {
+    "id": "ch08/02a_surface_area_of_revolution",
+    "title": "8.2 Surface Area of Revolution"
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "title": "8.2 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "1",
+    "text": "Decide the radius from the axis first: y = x^4 for the x-axis, x for the y-axis. The arc-length factor is the same in both parts, so only the radius changes between (a) and (b)."
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "5",
+    "text": "With dy/dx = 3x^2 the integrand is 2πx^3·sqrt(1 + 9x^4). The x^3 outside is a constant multiple of the derivative of 1 + 9x^4, so a single u-substitution finishes it."
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "11",
+    "text": "The curve is given as x in terms of y, so integrate in y with Formula 6. Expand 1 + (dx/dy)^2 and look for a perfect square before taking the root."
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "15",
+    "text": "This arc lies on a circle of radius a. Compute 1 + (dx/dy)^2 and notice how much cancels against the radius x = sqrt(a^2 − y^2), just as in Example 1."
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "25",
+    "text": "Write the surface-area integral from 1 to ∞, then bound it below by dropping the term under the root that you know is positive. Compare the result with a divergent integral you already know."
+   },
+   {
+    "id": "ch08/02b_exercises",
+    "exercise": "31",
+    "text": "A point (x, f(x)) spun about the line y = c traces a circle. Work out its radius when f(x) ≤ c, and use that radius in place of y in S = ∫2π(radius) ds."
+   }
+  ]
+ },
+ "8.3": {
+  "units": [
+   {
+    "id": "ch08/03a_hydrostatic_force",
+    "title": "8.3 Hydrostatic force"
+   },
+   {
+    "id": "ch08/03b_centers_of_mass",
+    "title": "8.3 Centers of mass, Pappus"
+   },
+   {
+    "id": "ch08/03c_exercises",
+    "title": "8.3 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch08/03c_exercises",
+    "exercise": "7",
+    "text": "Measure depth x downward from the surface. Use similar triangles to write the width of the triangle at depth x as a linear function of x: it equals 2 at x = 0 and 0 at the bottom vertex, which is at depth √3."
+   },
+   {
+    "id": "ch08/03c_exercises",
+    "exercise": "13",
+    "text": "This is the same set-up as Exercise 7, scaled up. Set the vertex depth (side 8, so height 4√3) and find the width of a horizontal strip at depth x below the top by similar triangles. Remember to use ρ = 840 rather than 1000."
+   },
+   {
+    "id": "ch08/03c_exercises",
+    "exercise": "27",
+    "text": "First find the area A = ∫₀¹ eˣ dx. For x̄ you need ∫ x eˣ dx, which integration by parts handles. For ȳ the integrand is ½e^{2x}, which needs no special technique."
+   },
+   {
+    "id": "ch08/03c_exercises",
+    "exercise": "31",
+    "text": "On [0, π/4], cos x ≥ sin x, so cos x is the top curve f and sin x is the bottom curve g in Formulas 9. In the ȳ integral, cos²x − sin²x simplifies to a single trigonometric function."
+   },
+   {
+    "id": "ch08/03c_exercises",
+    "exercise": "41",
+    "text": "Split the region into the rectangle and the two triangles, and find the area and centroid of each piece (a triangle's centroid is the average of its vertices). The region is symmetric about the y-axis, so x̄ = 0 straight away. Then ȳ is the area-weighted average of the pieces' ȳ values."
+   }
+  ]
+ },
+ "8.4": {
+  "units": [
+   {
+    "id": "ch08/04a_economics_and_biology",
+    "title": "8.4 Economics and biology"
+   },
+   {
+    "id": "ch08/04b_exercises",
+    "title": "8.4 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch08/04b_exercises",
+    "exercise": "3",
+    "text": "An increase in cost is a net change, so integrate the marginal cost from 1200 to 1600. The fixed cost cancels and you never need C(0)."
+   },
+   {
+    "id": "ch08/04b_exercises",
+    "exercise": "5",
+    "text": "You are given the price, not the quantity. Solve 450/(X + 8) = 10 for X first, then integrate p(x) − 10 from 0 to X. The antiderivative is a logarithm."
+   },
+   {
+    "id": "ch08/04b_exercises",
+    "exercise": "10",
+    "text": "Demand is linear here. Each 50-cent cut adds 35 tickets, so the price falls 0.50/35 dollars per extra ticket. Write the line through (400, 7.50) with that slope, then find the X that gives p = 6."
+   },
+   {
+    "id": "ch08/04b_exercises",
+    "exercise": "17",
+    "text": "Formula 3 needs the integral of 20te^{-0.6t} from 0 to 10. Use integration by parts with u = t and dv = e^{-0.6t} dt, then divide 6 mg by the result."
+   }
+  ]
+ },
+ "8.5": {
+  "units": [
+   {
+    "id": "ch08/05a_probability",
+    "title": "8.5 Probability"
+   },
+   {
+    "id": "ch08/05b_exercises",
+    "title": "8.5 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch08/05b_exercises",
+    "exercise": "1",
+    "text": "Any integral of a density over an interval is the probability that the variable lands in that interval. Turn each pair of limits into a plain-English statement about how many miles a tire lasts."
+   },
+   {
+    "id": "ch08/05b_exercises",
+    "exercise": "7",
+    "text": "For (a), check the two conditions a density must meet: it is never negative, and the area of the rectangle under it is 1. For (b), the spinner treats every part of [0, 10] the same way, so ask where the balance point of a flat rectangle sits. Then compute the integral of x times 0.1 over [0, 10]."
+   },
+   {
+    "id": "ch08/05b_exercises",
+    "exercise": "8",
+    "text": "Everything here is the area of a triangle or trapezoid under a straight-line graph. Start by writing f as a two-piece linear formula, (0.2/6)x on [0, 6] and a falling line on [6, 10]. You need that formula for the mean integral in (c)."
+   },
+   {
+    "id": "ch08/05b_exercises",
+    "exercise": "13",
+    "text": "Write the probability as the integral of the normal density with mu = 9.4 and sigma = 4.2, from 10 up to infinity. Then cut the upper limit off at a value several standard deviations above the mean before you integrate numerically."
+   }
+  ]
+ },
+ "8R": {
+  "units": [
+   {
+    "id": "ch08/06a_chapter_8_review",
+    "title": "Chapter 8 Review"
+   }
+  ],
+  "hints": []
+ },
+ "8P": {
+  "units": [
+   {
+    "id": "ch08/07a_problems_plus",
+    "title": "Chapter 8 — Problems Plus"
+   }
+  ],
+  "hints": []
  }
 }

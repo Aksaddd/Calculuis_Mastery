@@ -740,5 +740,101 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 8 — Further Applications of Integration",
+  "sections": [
+   {
+    "title": "8.1 Arc Length",
+    "units": [
+     {
+      "id": "ch08/01a_section_8.1_arc_length_formula",
+      "title": "8.1 Arc Length: the formula"
+     },
+     {
+      "id": "ch08/01b_section_8.1_arc_length_function",
+      "title": "8.1 The arc length function"
+     },
+     {
+      "id": "ch08/01c_exercises_8.1",
+      "title": "8.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "8.2 Area of a Surface of Revolution",
+    "units": [
+     {
+      "id": "ch08/02a_surface_area_of_revolution",
+      "title": "8.2 Surface Area of Revolution"
+     },
+     {
+      "id": "ch08/02b_exercises",
+      "title": "8.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "8.3 Applications to Physics and Engineering",
+    "units": [
+     {
+      "id": "ch08/03a_hydrostatic_force",
+      "title": "8.3 Hydrostatic force"
+     },
+     {
+      "id": "ch08/03b_centers_of_mass",
+      "title": "8.3 Centers of mass, Pappus"
+     },
+     {
+      "id": "ch08/03c_exercises",
+      "title": "8.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "8.4 Applications to Economics and Biology",
+    "units": [
+     {
+      "id": "ch08/04a_economics_and_biology",
+      "title": "8.4 Economics and biology"
+     },
+     {
+      "id": "ch08/04b_exercises",
+      "title": "8.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "8.5 Probability",
+    "units": [
+     {
+      "id": "ch08/05a_probability",
+      "title": "8.5 Probability"
+     },
+     {
+      "id": "ch08/05b_exercises",
+      "title": "8.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 8 Review",
+    "units": [
+     {
+      "id": "ch08/06a_chapter_8_review",
+      "title": "Chapter 8 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 8 Problems Plus",
+    "units": [
+     {
+      "id": "ch08/07a_problems_plus",
+      "title": "Chapter 8 — Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];
