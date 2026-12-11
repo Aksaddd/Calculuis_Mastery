@@ -22,11 +22,23 @@
 
 **5.** `[HINT]` From the given graph of $f$, estimate $\int_0^8 f(x)\,dx$ with four subintervals using (a) right endpoints, (b) left endpoints, (c) midpoints.
 
-> **Figure — Exercise 5.** A graph of $y = f(x)$ on $[0, 8]$ drawn on a unit grid, with the $y$-axis marked at 1. The curve wanders above and below the $x$-axis: it starts high on the left, dips, rises, and then falls well below the axis toward the right end. Read the function values at $x = 0, 1, 2, \dots, 8$ off the grid in the book; the four subintervals have width 2. *(Exact grid values are not legible in the reference rendering, so no plot is drawn.)*
+> **Figure — Exercise 5.** A graph of $y = f(x)$ on $[0, 8]$ drawn on a unit grid, with the $y$-axis marked at 1. The curve wanders above and below the $x$-axis: it starts at $(0, 2)$, peaks at $(1, 3)$, dips sharply to $(2, 1)$, rises through $(3, 2)$ and $(4, 2)$, falls through $(5, 1)$ to a minimum at $(6, -2)$, and climbs through $(7, -1)$ to $(8, 1)$. The four subintervals have width 2.
+
+```plot
+{ "title": "Exercise 5 — y = f(x)", "width": 420, "height": 320,
+  "xRange": [-0.5, 8.5], "yRange": [-3, 4], "xStep": 1, "yStep": 1,
+  "curves": [{"data": [[0,2],[1,3],[2,1],[3,2],[4,2],[5,1],[6,-2],[7,-1],[8,1]], "mode": "line", "width": 2, "label": "f"}] }
+```
 
 **6.** From the given graph of $g$, estimate $\int_{-3}^{3} g(x)\,dx$ with six subintervals using (a) right endpoints, (b) left endpoints, (c) midpoints.
 
-> **Figure — Exercise 6.** A graph of $y = g(x)$ on $[-3, 3]$ on a unit grid (the $y$-axis marked at 1). The curve comes down from the upper left, crosses the $x$-axis, reaches a minimum below the axis a little right of the origin, and climbs steeply back above the axis near $x = 3$. Each of the six subintervals has width 1; read the needed values off the grid in the book. *(No plot: grid values not legible in the reference rendering.)*
+> **Figure — Exercise 6.** A graph of $y = g(x)$ on $[-3, 3]$ on a unit grid (the $y$-axis marked at 1). The grid is drawn every $\tfrac12$ unit. The curve comes down from $(-3, 2)$ through $(-2, 1)$, crosses the $x$-axis at $x = -1.5$, passes $(-1, -0.5)$ and $(0, -1.5)$, reaches its minimum $-1.75$ at $x = 0.5$, and climbs back through $(1, -1.5)$, $(2, -0.5)$ and $(2.5, 0.5)$ to $(3, 2.5)$. Each of the six subintervals has width 1.
+
+```plot
+{ "title": "Exercise 6 — y = g(x)", "width": 440, "height": 320,
+  "xRange": [-3.5, 3.5], "yRange": [-2, 2.5], "xStep": 0.5, "yStep": 0.5,
+  "curves": [{"data": [[-3,2],[-2.5,1.6],[-2,1],[-1.5,0],[-1,-0.5],[-0.5,-1],[0,-1.5],[0.5,-1.75],[1,-1.5],[1.5,-1],[2,-0.5],[2.5,0.5],[3,2.5]], "mode": "line", "width": 2, "label": "g"}] }
+```
 
 **7.** A table of values of an *increasing* function $f$ is given. Use it to find lower and upper estimates for $\int_0^{25} f(x)\,dx$.
 
@@ -131,12 +143,19 @@ Conclude that the $n = 5$ Midpoint Rule value in Exercise 11 is correct to two d
 **33.** `[HINT]` Using the given graph of $f$, evaluate each integral by interpreting it in terms of areas.
 (a) $\displaystyle\int_0^2 f(x)\,dx$ (b) $\displaystyle\int_0^5 f(x)\,dx$ (c) $\displaystyle\int_5^7 f(x)\,dx$ (d) $\displaystyle\int_0^9 f(x)\,dx$
 
-> **Figure — Exercise 33.** A graph of $y = f(x)$ for $0 \le x \le 9$ on a grid, with the $x$-axis marked at 2, 4, 6, 8 and the $y$-axis at 2. The graph is made of straight segments (and simple shapes) whose areas can be read off the grid: it stays at height 2 on the left, then descends through the $x$-axis into a region below the axis (reaching about $y = -2$ near $x = 7$), and returns toward the axis at the right. *(Grid details are not legible in the reference rendering, so no plot is drawn; use the book's figure for the exact corners.)*
+> **Figure — Exercise 33.** A graph of $y = f(x)$ for $0 \le x \le 9$ on a grid, with the $x$-axis marked at 2, 4, 6, 8 and the $y$-axis at 2. The graph is made of straight segments joining $(0, 1)$, $(2, 3)$, $(3, 3)$, $(7, -3)$ and $(9, -2)$: it climbs to height 3, stays there from $x = 2$ to $x = 3$, descends through the $x$-axis at $x = 5$ to $(7, -3)$, and rises again to $(9, -2)$.
+
+```plot
+{ "title": "Exercise 33 — y = f(x)", "width": 440, "height": 320,
+  "xRange": [-1, 10], "yRange": [-4, 4], "xStep": 1, "yStep": 1,
+  "curves": [{"data": [[0,1],[2,3],[3,3],[7,-3],[9,-2]], "mode": "line", "width": 2, "label": "y = f(x)"}],
+  "points": [{"x": 0, "y": 1}, {"x": 2, "y": 3}, {"x": 3, "y": 3}, {"x": 5, "y": 0}, {"x": 7, "y": -3}, {"x": 9, "y": -2}] }
+```
 
 **34.** The graph of $g$ consists of two line segments and a semicircle. Use it to evaluate
 (a) $\displaystyle\int_0^2 g(x)\,dx$ (b) $\displaystyle\int_2^6 g(x)\,dx$ (c) $\displaystyle\int_0^7 g(x)\,dx$
 
-> **Figure — Exercise 34.** The $y$-axis is marked at 2 and 4, the $x$-axis at 4 and 7. A line segment descends from the upper left to the $x$-axis at $x = 2$; a semicircle of radius 2 hangs below the axis from $x = 2$ to $x = 6$; a second segment rises from $(6, 0)$ to the right end at $x = 7$. The plot shows this layout with the segment from $(0, 4)$ to $(2, 0)$ and the segment from $(6, 0)$ to $(7, 1)$; confirm the endpoints against the book.
+> **Figure — Exercise 34.** The $y$-axis is marked at 2 and 4, the $x$-axis at 4 and 7. A line segment descends from the upper left to the $x$-axis at $x = 2$; a semicircle of radius 2 hangs below the axis from $x = 2$ to $x = 6$; a second segment rises from $(6, 0)$ to the right end at $x = 7$. The segments run from $(0, 4)$ to $(2, 0)$ and from $(6, 0)$ to $(7, 1)$, and the semicircle bottoms out at $(4, -2)$; these endpoints are checked against the book's figure.
 
 ```plot
 { "title": "Exercise 34 — y = g(x)", "width": 440, "height": 320,

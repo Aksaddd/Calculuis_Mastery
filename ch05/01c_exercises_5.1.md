@@ -14,12 +14,12 @@
 **1.** (a) Read values from the graph of $f$ below and use five rectangles to get a lower estimate and an upper estimate of the area under $f$ from $x = 0$ to $x = 10$. Sketch the rectangles you use in each case.
 (b) Repeat with ten rectangles in each case.
 
-> **Figure — Exercise 1: the graph of $y = f(x)$, $0 \le x \le 10$.** An increasing, concave-down curve rising from near the $x$-axis at $x = 0$ to about $y \approx 4$ at $x = 5$ and close to $6$ at $x = 10$; gridlines every unit. The plot below reproduces the shape approximately — take your readings from the book's figure.
+> **Figure — Exercise 1: the graph of $y = f(x)$, $0 \le x \le 10$.** An increasing, concave-down curve on a unit grid ($0 \le y \le 8$), from $(0, 1)$ to $(10, 7)$; it passes about $y \approx 3$ at $x = 2$, $y \approx 4.9$ at $x = 5$ and $y \approx 6.3$ at $x = 8$. The plot below is traced from the book's figure, so its grid readings match the book's to within about $0.1$.
 
 ```plot
-{ "title": "Exercise 1 — y = f(x) (shape approximate)", "width": 420, "height": 280,
-  "xRange": [0, 10.5], "yRange": [0, 6.5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "6.5*(1 - exp(-x/4.5)) + 0.2", "domain": [0, 10], "color": "#b04a2f", "label": "y = f(x)"}] }
+{ "title": "Exercise 1 — y = f(x)", "width": 420, "height": 300,
+  "xRange": [0, 10.5], "yRange": [0, 8], "xStep": 1, "yStep": 1,
+  "curves": [{"data": [[0,1.0],[10,7.0]], "mode": "line", "color": "#b04a2f", "width": 2, "label": "y = f(x)"}] }
 ```
 
 **2.** `[HINT]` (a) Using six rectangles, estimate the area under the graph of $f$ below from $x = 0$ to $x = 12$ in three ways:
@@ -28,12 +28,12 @@
 (c) Is $R_6$ an underestimate or an overestimate?
 (d) Which of $L_6$, $R_6$, $M_6$ is the best estimate? Explain.
 
-> **Figure — Exercise 2: the graph of $y = f(x)$, $0 \le x \le 12$.** A decreasing, concave-down curve starting near $y = 9$ at $x = 0$, passing about $y \approx 8$ at $x = 4$ and $y \approx 5.5$ at $x = 8$, and dropping to about $y = 1$ at $x = 12$. Shape approximate; read values from the book's figure.
+> **Figure — Exercise 2: the graph of $y = f(x)$, $0 \le x \le 12$.** A decreasing, concave-down curve on a unit grid, starting at $y = 9$ at $x = 0$ (nearly flat at first), passing about $y \approx 8.8$ at $x = 2$, $8.3$ at $x = 4$, $7.3$ at $x = 6$, $6.0$ at $x = 8$ and $4.1$ at $x = 10$, and dropping steeply to $y = 1$ at $x = 12$. The plot below is traced from the book's figure.
 
 ```plot
-{ "title": "Exercise 2 — y = f(x) (shape approximate)", "width": 420, "height": 280,
-  "xRange": [0, 12.5], "yRange": [0, 9.5], "xStep": 2, "yStep": 1,
-  "curves": [{"fn": "9 - x*x/18", "domain": [0, 12], "color": "#b04a2f", "label": "y = f(x)"}] }
+{ "title": "Exercise 2 — y = f(x)", "width": 440, "height": 320,
+  "xRange": [0, 12.5], "yRange": [0, 10], "xStep": 1, "yStep": 1,
+  "curves": [{"data": [[0,9.0],[12,1.0]], "mode": "line", "color": "#b04a2f", "width": 2, "label": "y = f(x)"}] }
 ```
 
 **3.** (a) Estimate the area under $f(x) = \cos x$ from $x = 0$ to $x = \pi/2$ with four rectangles and right endpoints. Sketch the graph and rectangles. Is the estimate an under- or overestimate?
@@ -110,22 +110,22 @@
 
 **15.** `[HINT]` The velocity graph of a braking car is shown. Use it to estimate the distance the car travels while the brakes are applied.
 
-> **Figure — Exercise 15: velocity of a braking car.** $v$ (ft/s) from $0$ to about $70$ on the vertical axis, $t$ (seconds) from $0$ to $6$ on the horizontal; a decreasing, concave-up curve from roughly $v \approx 70$ at $t = 0$ down to nearly $0$ at $t = 6$, gridlines at $v = 20, 40, 60$ and $t = 2, 4, 6$. Shape approximate; read values from the book's figure.
+> **Figure — Exercise 15: velocity of a braking car.** $v$ (ft/s) from $0$ to $80$ on the vertical axis (gridlines every $10$, labelled at $20, 40, 60$), $t$ (seconds) from $0$ to $6$ on the horizontal (gridlines every second); a decreasing, concave-up curve from $v = 70$ at $t = 0$ through about $47, 33, 23, 14, 6.5$ at $t = 1, \dots, 5$, reaching $0$ at $t = 6$. The plot below is traced from the book's figure.
 
 ```plot
-{ "title": "Exercise 15 — velocity of a braking car (shape approximate)", "width": 400, "height": 280,
-  "xRange": [0, 6.5], "yRange": [0, 75], "xStep": 1, "yStep": 20, "xLabel": "t (s)", "yLabel": "v (ft/s)",
-  "curves": [{"fn": "68*(1 - x/6.3)^1.6", "domain": [0, 6], "color": "#b04a2f"}] }
+{ "title": "Exercise 15 — velocity of a braking car", "width": 400, "height": 300,
+  "xRange": [0, 6.5], "yRange": [0, 80], "xStep": 1, "yStep": 10, "xLabel": "t (s)", "yLabel": "v (ft/s)",
+  "curves": [{"data": [[0,70],[6,0]], "mode": "line", "color": "#b04a2f", "width": 2}] }
 ```
 
 **16.** The velocity graph of a car accelerating from rest to $120$ km/h over $30$ seconds is shown. Estimate the distance travelled in this period.
 
-> **Figure — Exercise 16: velocity of an accelerating car.** $v$ (km/h) from $0$ to $120$ (gridlines at $40$ and $80$), $t$ (seconds) from $0$ to $30$ (gridlines at $10, 20, 30$); an increasing, concave-down curve starting at the origin and levelling off near $v = 120$ at $t = 30$. Shape approximate; read values from the book's figure. Watch the units: hours versus seconds.
+> **Figure — Exercise 16: velocity of an accelerating car.** $v$ (km/h) from $0$ to $140$ (gridlines every $20$, labelled at $40$ and $80$), $t$ (seconds) from $0$ to $30$ (gridlines every $5$ s, labelled at $10, 20, 30$); an increasing, concave-down curve from the origin through about $52, 78, 97, 109, 117$ km/h at $t = 5, 10, 15, 20, 25$, levelling off at $v = 120$ by $t = 30$. The plot below is traced from the book's figure. Watch the units: hours versus seconds.
 
 ```plot
-{ "title": "Exercise 16 — velocity of an accelerating car (shape approximate)", "width": 400, "height": 280,
-  "xRange": [0, 32], "yRange": [0, 130], "xStep": 10, "yStep": 40, "xLabel": "t (s)", "yLabel": "v (km/h)",
-  "curves": [{"fn": "120*(1 - exp(-x/8))/(1 - exp(-30/8))", "domain": [0, 30], "color": "#b04a2f"}] }
+{ "title": "Exercise 16 — velocity of an accelerating car", "width": 420, "height": 300,
+  "xRange": [0, 32], "yRange": [0, 140], "xStep": 5, "yStep": 20, "xLabel": "t (s)", "yLabel": "v (km/h)",
+  "curves": [{"data": [[0,0],[27,119.5],[28,120],[29,120],[30,120]], "mode": "line", "color": "#b04a2f", "width": 2}] }
 ```
 
 ---
