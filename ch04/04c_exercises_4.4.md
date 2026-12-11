@@ -112,7 +112,9 @@ Decide which of the limits below are indeterminate forms. For each one that is *
 
 **43.** `[HINT]` $\displaystyle \lim_{x \to \infty} x^3 e^{-x^2}$
 
-**44.** $\displaystyle \lim_{x \to \pi/4} (1 - \tan x)\sec 2x$
+**44.** $\displaystyle \lim_{x \to \pi/4} (1 - \tan x)\sec x$
+
+*(Printed this way in the 6th edition. As written it is not indeterminate: the limit is simply $0 \cdot \sqrt2 = 0$.)*
 
 **45.** $\displaystyle \lim_{x \to 1^+} \ln x \tan(\pi x/2)$
 

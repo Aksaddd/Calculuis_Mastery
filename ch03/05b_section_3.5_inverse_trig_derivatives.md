@@ -78,10 +78,7 @@ $$\frac{dy}{dx} = \frac{1}{\sec^2 y} = \frac{1}{1 + \tan^2 y} = \frac{1}{1 + x^2
     {"fn": "atan(x)", "color": "#c2185b", "width": 2.2, "label": "y = tan⁻¹x"},
     {"fn": "1/(1 + x*x)", "color": "#1f9bd1", "width": 2.2, "label": "y = 1/(1 + x²)"}
   ],
-  "lines": [
-    {"type": "horizontal", "y": 1.5708, "color": "#999", "dash": "4 4"},
-    {"type": "horizontal", "y": -1.5708, "color": "#999", "dash": "4 4"}
-  ]
+  "caption": "The asymptotes y = ±π/2 ≈ ±1.57 lie just outside this window."
 }
 ```
 
