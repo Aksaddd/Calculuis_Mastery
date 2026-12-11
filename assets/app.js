@@ -5,6 +5,12 @@
 
 const TOC = [
   {
+    chapter: "Preface",
+    sections: [
+      { title: "Preface", units: [ { id: "00_preface", title: "What the book is trying to do" } ] }
+    ]
+  },
+  {
     chapter: "Chapter 1 — Functions and Models",
     sections: [
       {
@@ -461,7 +467,7 @@ function wrapTables(root) {
 // "Chapter 3 — Differentiation Rules" -> { num: "3", name: "Differentiation Rules" }
 function chapterParts(t) {
   const m = String(t).match(/^Chapter\s+(\d+)\s*[—–:-]\s*(.*)$/);
-  return m ? { num: m[1], name: m[2] } : { num: "", name: String(t) };
+  return m ? { num: m[1], name: m[2] } : { num: String(t).trim().charAt(0).toUpperCase(), name: String(t) };
 }
 // "3.1 Derivatives of ..." -> { num: "3.1", name: "Derivatives of ..." }
 function sectionParts(t) {
@@ -567,7 +573,7 @@ function renderHome() {
     return `<a class="ch-card${n === us.length ? " done" : ""}" href="#${to.id}">
       <span class="ch-card-num">${escapeHtml(cp.num)}</span>
       <span class="ch-card-name">${escapeHtml(cp.name)}</span>
-      <span class="ch-card-meta">${ch.sections.length} sections · ${n ? `${n} of ${us.length} read` : `${us.length} lessons`}</span>
+      <span class="ch-card-meta">${ch.sections.length === 1 ? "1 section" : ch.sections.length + " sections"} · ${n ? `${n} of ${us.length} read` : us.length === 1 ? "1 lesson" : `${us.length} lessons`}</span>
       <span class="ch-card-bar"><i style="width:${(n / us.length) * 100}%"></i></span></a>`;
   }).join("");
   article.innerHTML = `<div class="home">
@@ -577,7 +583,7 @@ function renderHome() {
     <a class="home-continue" href="#${go.id}">
       <span class="hc-label">${lastU ? "Continue" : "Start here"}</span>
       <span class="hc-title">${escapeHtml(unitLabel(go.title))}</span>
-      <span class="hc-where">Chapter ${escapeHtml(gp.num)} · ${escapeHtml(gs.num ? gs.num + " " + gs.name : gs.name)}</span>
+      <span class="hc-where">${/^\d+$/.test(gp.num) ? "Chapter " + escapeHtml(gp.num) + " · " + escapeHtml(gs.num ? gs.num + " " + gs.name : gs.name) : escapeHtml(gp.name)}</span>
       <span class="hc-progress">${READ.size} of ${FLAT.length} lessons read</span>
     </a>
     <p class="home-h">Chapters</p>
