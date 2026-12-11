@@ -13,10 +13,10 @@ Read ${REPO}/tools/NOTES_STYLE.md (the conventions; follow them exactly) and the
 
 Sources (book PDF "${PDF}"; PDF page = book page + 28):
 - Text: \`pdftotext -f <pdfFirst> -l <pdfLast> -layout "<PDF>" -\`. Math in the text layer is mangled; reconstruct it.
-- Images, only for pages with figures, tables you cannot read, or math you cannot reconstruct: \`pdftoppm -f N -l N -r 60 -png "<PDF>" ${SCR}/<key>/p\` (mkdir first), then Read the PNG. Visuals matter as much as text: every figure gets a card, and a plot whenever drawable. Do not render pages twice.
+- Images, only for pages with figures, tables you cannot read, or math you cannot reconstruct: \`pdftoppm -f N -l N -r 60 -png "<PDF>" ${SCR}/<key>/p\` (mkdir first), then Read the PNG. Use -r 100 instead for a page whose graph you must read values from (grids in exercises), so plots match the book. Visuals matter as much as text: every figure gets a card, and a plot whenever drawable. Do not render pages twice.
 - Be economical: read each page's text once, write each file once if you can, and avoid re-reading files you just wrote.
 
-Content: every definition, theorem, example (full worked solution), note and figure in your range, in Stewart's order, with the commentary voice of the style guide; every exercise with Stewart's numbers, wording and badges. Hints for every [HINT] exercise go in your structured output, not in hints.js. Edit nothing but your own files; do not commit.
+Content: every definition, theorem, example (full worked solution), note and figure in your range, in Stewart's order, with the commentary voice of the style guide; every exercise with Stewart's numbers, wording and badges. Hints for every [HINT] exercise go in your structured output (id = the unit id exactly, exercise = the number alone), not in hints.js. Edit nothing but your own files; do not commit.
 
 Before finishing run \`cd ${REPO} && node tools/check-notes.js <prefix> --plots-only\` and \`node tools/coverage.js <firstBookPage> <lastBookPage> <prefix>\`, and fix what they report (coverage output is heuristic: a number from a neighbouring section is not yours).`
 
