@@ -1,0 +1,407 @@
+// Written by tools/merge-batch.js from tools/notes-index.json: run it again rather than editing this file.
+window.CalcHints = Object.assign(window.CalcHints || {}, {
+ "ch03/01c_exercises_3.1": {
+  "23": "Don't reach for a quotient rule: the denominator is a single power, $x^{1/2}$. Divide each term of the numerator by it to get a sum of powers of $x$ (exponents $\\tfrac32$, $\\tfrac12$, $-\\tfrac12$), then apply the Power Rule term by term.",
+  "31": "Here the variable is $y$, and $A$ and $B$ are constants. Rewrite $\\dfrac{A}{y^{10}}$ as $Ay^{-10}$; then the first term needs the Power Rule and the second is a constant times $e^y$.",
+  "35": "Differentiate term by term ($x^4$ by the Power Rule, $2e^x$ by the Constant Multiple Rule) and evaluate at $x = 0$ to get the tangent slope $m$. The normal through the same point $(0, 2)$ has slope $-1/m$.",
+  "46": "Write both radicals as powers: $G(r) = r^{1/2} + r^{1/3}$. Apply the Power Rule once for $G'$ and again for $G''$, and be careful that subtracting 1 from a fractional or negative exponent makes it more negative.",
+  "49": "Velocity is $v = ds/dt$ and acceleration is $a = dv/dt$. For (c), first solve $v(t) = 0$ for $t$ (keep only $t \\ge 0$), then plug that time into $a(t)$.",
+  "51": "A horizontal tangent means $y' = 0$. Compute $y'$, factor out the common constant, and factor the remaining quadratic to find the $x$-values; then substitute back into the original equation to get the points.",
+  "59": "The point $(0, -4)$ is not on the parabola, so let the point of tangency be $(a, a^2)$. The tangent there has slope $2a$; require that the line through $(a, a^2)$ with that slope also passes through $(0, -4)$, and solve the resulting equation for $a$.",
+  "73": "Rewrite the line as $y = -2x + b$, so its slope is $-2$. Tangency at $x = 2$ gives two conditions: the parabola's slope at $x = 2$ equals $-2$ (this finds $a$), and the line and parabola have the same $y$-value at $x = 2$ (this finds $b$).",
+  "77": "Compare the limit with $f'(a) = \\lim_{x\\to a}\\frac{f(x) - f(a)}{x - a}$ (Equation 2.7.5). Which function $f$ and which number $a$ make this limit a derivative? Then use the Power Rule instead of algebra."
+ },
+ "ch03/02c_section_3.2_exercises": {
+  "11": "You don't need the Product Rule here. Rewrite each factor with powers, $\\frac{1}{y^2} - \\frac{3}{y^4} = y^{-2} - 3y^{-4}$, multiply out against $y + 5y^3$, and then use the Power Rule on each term.",
+  "25": "Clear the compound fraction before you differentiate. Multiply the top and bottom by $x$ to get $\\dfrac{x^2}{x^2 + c}$, then apply the Quotient Rule, remembering that $c$ is a constant.",
+  "33": "Use the Product Rule on $2x \\cdot e^x$ and evaluate the derivative at $x = 0$ to get the tangent slope $m$. The normal line passes through the same point with slope $-1/m$.",
+  "36": "Apply the Quotient Rule with numerator $x$ and denominator $1 + x^2$, simplify the numerator, then substitute $x = 3$ for the slope. Point-slope form through $(3, 0.3)$ finishes part (a).",
+  "40": "For $f'$, use the Quotient Rule and simplify the numerator fully (it comes out as $1 - x^2$). For $f''$, apply the Quotient Rule again to that result. The denominator's derivative needs care: expand $(x^2+1)^2$ first, or factor out common powers of $x^2 + 1$ after differentiating.",
+  "43": "Write each rule symbolically before substituting: $(fg)' = fg' + gf'$ and $(f/g)' = (gf' - fg')/g^2$. For (c) the roles swap, so $f$ is now the denominator. Plug in the four given numbers at $x = 5$ and watch the signs, since $g(5)$ is negative.",
+  "45": "Product Rule with factors $e^x$ and $g(x)$: $f'(x) = e^x g'(x) + g(x) e^x$. Now set $x = 0$, using $e^0 = 1$.",
+  "50": "Treat $f(x)$ as an unknown factor and leave $f'(x)$ in your answer. (a) is a product and (b), (c) are quotients. In (b) and (d), first rewriting with powers of $x$ (for example $x^{-2}f(x)$, or splitting (d) into $x^{-1/2} + x^{1/2}f(x)$) turns them into product problems.",
+  "51": "The point $(1, 2)$ is not on the curve, so call the unknown point of tangency $(a, \\frac{a}{a+1})$. Write the tangent line there using $f'(a)$, require that it pass through $(1, 2)$, and solve the resulting equation for $a$. The number of solutions is the number of tangent lines.",
+  "55": "For (a), group the product as $(fg)\\cdot h$ and apply the Product Rule once, then apply it again to the $(fg)'$ that appears. For (b), set all three equal to $f$ and collect the three identical terms. For (c), note that $e^{3x} = (e^x)^3$."
+ },
+ "ch03/03c_exercises_3.3": {
+  "9": "This is a quotient with numerator $x$ and denominator $2 - \\tan x$. Apply the Quotient Rule and remember that the derivative of the denominator is $-\\sec^2 x$, so watch how that minus sign interacts with the minus in the rule.",
+  "22": "You need the slope $f'(0)$. The function is a product of $e^x$ and $\\cos x$, so use the Product Rule, then evaluate at $x = 0$ using $\\sin 0 = 0$ and $\\cos 0 = 1$. Finish with the point-slope form through $(0, 1)$.",
+  "29": "$H$ is a product of $\\theta$ and $\\sin\\theta$; the Product Rule gives $H'$ as a sum of two terms. For $H''$, differentiate each of those terms, and note that one of them is again a product.",
+  "33": "Horizontal tangent means $f'(x) = 0$. Differentiate, solve the resulting equation for $\\cos x$, and then list every angle with that cosine, using an integer $n$ to describe the full periodic family of solutions.",
+  "37": "Draw the right triangle formed by the ladder (the hypotenuse, 10 ft), the wall and the ground. The angle $\\theta$ is at the top, so $x$ is the side opposite $\\theta$: express $x$ as a function of $\\theta$ with a single trig function, then differentiate and substitute $\\theta = \\pi/3$.",
+  "41": "Write $\\tan 6t = \\frac{\\sin 6t}{\\cos 6t}$. Then multiply and divide so that you get the factors $\\frac{\\sin 6t}{6t}$ and $\\frac{2t}{\\sin 2t}$, each of which tends to 1, and track the constant left over.",
+  "45": "Divide numerator and denominator by $\\theta$. The numerator becomes $\\frac{\\sin\\theta}{\\theta}$, and the denominator becomes $1 + \\frac{\\tan\\theta}{\\theta}$; find the limit of $\\frac{\\tan\\theta}{\\theta}$ by writing it as $\\frac{\\sin\\theta}{\\theta}\\cdot\\frac{1}{\\cos\\theta}$.",
+  "51": "Call the radius $r$. The arc length is $s = r\\theta$. For the chord, drop the perpendicular from the center to the chord: it splits the isosceles triangle into two right triangles with angle $\\theta/2$, which gives $d$ in terms of $r$ and $\\sin(\\theta/2)$. Then the ratio $s/d$ is a disguised form of Equation 2."
+ },
+ "ch03/04c_exercises_3.4": {
+  "5": "The last operation on your calculator would be the exponential, so take $u = \\sqrt{x}$ as the inner function and $y = e^u$ as the outer. Then $dy/du$ is just $e^u$, and $du/dx$ is the Power Rule with exponent $\\tfrac12$.",
+  "19": "The outermost operation is a product of two factors, so start with the Product Rule and leave each factor's derivative as a placeholder. Each placeholder is then a Rule 4 job; at the end, factor out the lowest power of $(2x-5)$ and of $(8x^2-5)$.",
+  "23": "The exponential is outermost, so the derivative starts with $e^{x\\cos x}$ copied unchanged. The inner function $x\\cos x$ is itself a product, so its derivative needs the Product Rule.",
+  "37": "There are three layers: squaring, then cotangent, then sine. Write $y = [\\cot(\\sin\\theta)]^2$ and peel from the outside in, producing one factor per layer (and remember $\\frac{d}{du}\\cot u = -\\csc^2 u$).",
+  "55": "Rewrite the curve as $y = 2(1 + e^{-x})^{-1}$ and use Rule 4; the inner derivative of $1 + e^{-x}$ needs the Chain Rule once more because of the $-x$ in the exponent. Evaluate the slope at $x = 0$ before writing the point-slope equation.",
+  "59": "Differentiate and look for a common factor: both terms of $f'(x)$ contain $\\cos x$. Set the factored derivative equal to zero and solve each factor separately, remembering that $\\sin x$ can never be less than $-1$.",
+  "61": "Write $F'(5) = f'(g(5))\\,g'(5)$ and first find the number $g(5)$ from the data. The outer derivative must be taken at that value, not at 5; one of the given numbers is never needed.",
+  "65": "For each composite, read the inner value at $x = 1$ from the graph first, then find the slopes of the line segments at the points you need. Before multiplying, check whether the outer function has a corner at the inner value, because then its derivative does not exist there.",
+  "67": "In (a) the inner function is $e^x$ and the outer is the unknown $f$; in (b) it is the other way round. Leave $f'$ as a symbol and evaluate it at whatever is inside.",
+  "75": "Compute the first four derivatives of $\\cos 2x$: each one brings out a factor of 2 and moves through the cycle $\\cos, -\\sin, -\\cos, \\sin$. Work out where 50 lands in that cycle of length 4.",
+  "77": "Velocity is $ds/dt$. The constant 10 drops out, and the sine needs the Chain Rule with inner function $10\\pi t$, whose derivative is a constant.",
+  "84": "For (a), say what each derivative measures in words and units: one is a rate with respect to the radius, the other with respect to time. For (b), $V$ depends on $t$ only through $r$, so apply the Chain Rule to $V = \\tfrac43\\pi r^3$.",
+  "93": "An angle of $\\theta$ degrees is $\\frac{\\pi\\theta}{180}$ radians, and the calculus formula $\\frac{d}{dx}\\sin x = \\cos x$ assumes radians. So write the degree-sine as the radian sine of the inner function $\\frac{\\pi}{180}\\theta$ and differentiate."
+ },
+ "ch03/05c_exercises_3.5": {
+  "15": "Differentiate the left side with the Chain Rule: the derivative of $e^{x/y}$ is $e^{x/y}$ times the derivative of the exponent $x/y$. That inner derivative needs the Quotient Rule, $\\frac{d}{dx}\\left(\\frac{x}{y}\\right) = \\frac{y - xy'}{y^2}$. Then gather every term containing $y'$ on one side and factor it out.",
+  "27": "The right side is (expression)$^2$, so its derivative is $2(2x^2 + 2y^2 - x)\\cdot(4x + 4yy' - 1)$. Before solving for $y'$, substitute $x = 0$, $y = \\tfrac12$: the bracket $2x^2 + 2y^2 - x$ becomes a plain number, and the equation becomes a simple linear equation in $y'$.",
+  "39": "Differentiate $2(x^2 + y^2)^2 = 25(x^2 - y^2)$ implicitly, then set $y' = 0$ directly in the differentiated equation instead of solving for $y'$ first. You will get a condition that factors as $x \\cdot (\\ldots) = 0$; combine each factor with the curve's equation, and think about whether the origin really has a horizontal tangent.",
+  "47": "Use the Chain Rule form $\\frac{d}{dx}\\sin^{-1}u = \\frac{u'}{\\sqrt{1 - u^2}}$ with $u = 2x + 1$. Then expand $1 - (2x + 1)^2$ under the square root and factor it; the answer simplifies nicely. Note which $x$ make the expression under the root positive.",
+  "61": "Find the slope of each family at a point $(x, y)$ in a form that does not contain the family's parameter. For $y = cx^2$, the slope is $2cx$; replace $c$ by $y/x^2$ using the curve's own equation. For $x^2 + 2y^2 = k$, implicit differentiation gives a slope with no $k$ in it. Then check the product of the two slopes.",
+  "63": "Crossing the $x$-axis means $y = 0$: put that into the equation to find the two crossing points. Then find $y'$ by implicit differentiation (watch the Product Rule on $-xy$) and evaluate it at each point. Parallel lines have equal slopes.",
+  "67": "Let $y = f^{-1}(x)$, so that $f(y) = x$. Differentiate this equation implicitly with respect to $x$ (Chain Rule on the left) and solve for $y'$. For (b), first work out which input of $f$ gives the output 5, since $(f^{-1})'(5)$ uses $f'$ at that input."
+ },
+ "ch03/06c_exercises_3.6": {
+  "19": "Before differentiating, factor the argument: $e^{-x} + xe^{-x} = e^{-x}(1 + x)$. Then the log laws split $y$ into $\\ln e^{-x} + \\ln(1 + x)$, and $\\ln e^{-x}$ is simply $-x$.",
+  "27": "For the derivative, use the Quotient Rule, with $\\frac{d}{dx}\\ln(x-1) = \\frac{1}{x-1}$ inside the derivative of the denominator. For the domain, write down both restrictions: the logarithm needs $x - 1 > 0$, and the denominator $1 - \\ln(x-1)$ cannot be $0$. Solve $\\ln(x - 1) = 1$ to find the point you must exclude.",
+  "41": "Neither the Power Rule (the exponent isn't constant) nor the exponential rule (the base isn't constant) applies. Take $\\ln$ of both sides to get $\\ln y = x\\ln x$, differentiate both sides with respect to $x$ (Product Rule on the right side), then multiply through by $y = x^x$.",
+  "43": "Same strategy as $x^x$: $\\ln y = \\sin x\\,\\ln x$. The left side differentiates to $y'/y$; on the right use the Product Rule, then multiply both sides by $y = x^{\\sin x}$.",
+  "50": "Take natural logarithms of both sides to bring the exponents down: $y\\ln x = x\\ln y$. Differentiate implicitly, using the Product Rule on each side (remember $\\frac{d}{dx}\\ln y = \\frac{y'}{y}$), then collect the $y'$ terms on one side and solve.",
+  "53": "Let $f(x) = \\ln x$ and write out the limit definition of $f'(1)$ using the increment $x$ in place of $h$. Since $\\ln 1 = 0$, the difference quotient is exactly the expression in the limit, so the limit equals $f'(1)$, which you can compute from Formula 2."
+ },
+ "ch03/07c_exercises_3.7": {
+  "1": "Start by differentiating and factoring: $v(t) = 3t^2 - 24t + 36$ has a common factor of 3, and what remains factors nicely. The roots of $v$ are the rest times; use them to build a sign chart and to split $[0, 8]$ into pieces before adding up distances.",
+  "15": "Differentiate $S = 4\\pi r^2$ with respect to $r$, then evaluate at $r = 1, 2, 3$. Look at how the three answers compare with each other: what kind of growth do they show as $r$ increases?",
+  "19": "Current is the rate of flow of charge, so $I(t) = Q'(t)$. For the lowest current, notice that $Q'(t)$ is a quadratic opening upward, so its minimum is at the vertex (or where its own derivative is zero).",
+  "21": "Solve Boyle's Law for the volume first, $V = C/P$, and differentiate with respect to $P$. For (b), ask how the size of $dV/dP$ changes as $P$ grows; for (c), substitute both $V$ and $dV/dP$ into $\\beta = -\\frac{1}{V}\\frac{dV}{dP}$.",
+  "28": "Rewrite $f$ as a constant times a single power of the variable you are differentiating with respect to: for example, with $T$ and $\\rho$ fixed, $f = \\left(\\tfrac12\\sqrt{T/\\rho}\\right)L^{-1}$. Then use the Power Rule, and for part (b) only the sign of each derivative matters.",
+  "31": "Apply the Quotient Rule to $A(x) = p(x)/x$, then try to rewrite the numerator using $A(x)$ itself: factor out $\\frac{1}{x}$ and compare $p'(x)$ with $p(x)/x$.",
+  "35": "A stable population means it is not changing, so set both $dC/dt$ and $dW/dt$ equal to 0. Factor each right-hand side ($C$ out of the first, $W$ out of the second) and consider the cases that make each product zero."
+ },
+ "ch03/08c_exercises_3.8": {
+  "3": "Growth proportional to size means $P(t) = 100e^{kt}$. Use $P(1) = 420$ to get $e^{k} = 4.2$, so $k = \\ln 4.2$. For the rate of growth in (c), remember $dP/dt = kP$, and for (d) set $P(t) = 10{,}000$ and take $\\ln$ of both sides.",
+  "5": "Each part fits its own exponential through two table entries: put $t = 0$ at the earlier year, write $P(t) = P(0)e^{kt}$, and find $k$ from the later year (for example, $e^{50k} = 980/790$ in part (a)). Then evaluate at the target year and compare with the table; ask yourself whether the relative growth rate really stayed constant.",
+  "9": "Start from $m(t) = 100e^{kt}$ and use the half-life: $m(30) = 50$ gives $k = -\\frac{\\ln 2}{30}$. Equivalently $m(t) = 100\\cdot 2^{-t/30}$, which makes (b) quick; for (c) set $m(t) = 1$ and solve with a logarithm.",
+  "13": "Let $y = T - 75$, the gap between turkey and room; it obeys $dy/dt = ky$ with $y(0) = 110$. The half-hour reading gives $y(30) = 75$, which determines $k$ (keep time in minutes). Then evaluate at $t = 45$, and for (b) solve $75 + 110e^{kt} = 100$.",
+  "19": "For (a) use $A_0\\left(1 + \\frac{r}{n}\\right)^{nt}$ with $A_0 = 3000$, $r = 0.05$, $t = 5$, and $n = 1, 2, 12, 52, 365$; the continuous case is the limit $A_0e^{rt}$. For (b), differentiate $A(t) = 3000e^{0.05t}$ and express the derivative in terms of $A$ itself."
+ },
+ "ch03/09c_exercises_3.9": {
+  "12": "The snowball is a sphere, and the problem talks about its diameter, so write the surface area in terms of the diameter $D$ before differentiating: $S = 4\\pi r^2$ with $r = D/2$. Then differentiate with respect to $t$, and remember that a decreasing area means $dS/dt$ is negative.",
+  "15": "Put the starting point at the corner of a right triangle: after $t$ hours one car is $60t$ miles south and the other $25t$ miles west. Relate the distance $z$ between them to those two legs with the Pythagorean Theorem, differentiate with respect to $t$, and find $z$ at $t = 2$ from the undifferentiated equation.",
+  "19": "Start from $A = \\frac{1}{2}bh$. Both the base $b$ and the altitude $h$ change, so differentiating with respect to $t$ needs the Product Rule. Before substituting, use the snapshot $A = 100$, $h = 10$ to find the base at that moment.",
+  "25": "The volume is $10$ m times the area of the trapezoidal cross-section of the water, so first express the water's top width as a function of its depth $h$. Each slanted side moves out $25$ cm over the full $50$ cm height, so similar triangles give the width at depth $h$. Work in one unit (meters) throughout.",
+  "27": "The cone's base diameter equals its height, so its radius is $r = h/2$ at every moment. Substitute that into $V = \\frac{1}{3}\\pi r^2 h$ to get $V$ in terms of $h$ alone before you differentiate, just as in Example 3.",
+  "31": "Both $P$ and $V$ change with time while their product stays equal to the constant $C$. Differentiate $PV = C$ with the Product Rule to get a relation between $dP/dt$ and $dV/dt$, then substitute the snapshot values.",
+  "37": "Draw a right triangle: the horizontal leg is the fixed $4000$ ft, the vertical leg is the rocket's height $h$, and the hypotenuse is the camera-to-rocket distance. For (a), differentiate the Pythagorean relation. For (b), relate the angle of elevation to $h$ with $\\tan\\theta = h/4000$ and differentiate; you will need $\\cos\\theta$ at the moment $h = 3000$.",
+  "43": "Let $\\theta$ be the angle at the center of the track between the runner and the friend. The Law of Cosines gives the distance between them in terms of $\\theta$, with sides $100$ and $200$. The runner's speed tells you $d\\theta/dt$ (arc speed divided by radius), and the snapshot distance of $200$ m tells you $\\cos\\theta$."
+ },
+ "ch03/10c_exercises_3.10": {
+  "3": "You need just three numbers: $a = \\pi/2$, $f(\\pi/2)$ and $f'(\\pi/2)$. Recall that $\\cos(\\pi/2) = 0$ and $\\frac{d}{dx}\\cos x = -\\sin x$, then substitute into $L(x) = f(a) + f'(a)(x - a)$.",
+  "5": "First find $L(x)$ for $\\sqrt{1 - x}$ at $a = 0$ (Chain Rule for the derivative). Then work out which $x$ makes $\\sqrt{1 - x}$ equal $\\sqrt{0.9}$: it is $x = 0.1$, not $0.9$. Plug that $x$ into $L$.",
+  "9": "Write $f(x) = (1 + 2x)^{-4}$ and use the Chain Rule to get $f'(0)$; together with $f(0) = 1$ this confirms $1 - 8x$. For the accuracy part, graph $y = f(x) \\pm 0.1$ along with $y = 1 - 8x$ and find where the line leaves the band, as in Example 2.",
+  "13": "A differential is the derivative times the differential of the variable: $dy = f'(u)\\,du$ in (a) and $dy = f'(r)\\,dr$ in (b). Use the Quotient Rule for (a) and the Chain Rule for (b), and remember to attach $du$ or $dr$.",
+  "15": "Differentiate $e^{x/10}$ with the Chain Rule (the inner function is $x/10$) to get $dy = f'(x)\\,dx$. Then substitute $x = 0$ and $dx = 0.1$.",
+  "29": "Linearize $f(x) = \\sec x$ at $a = 0$. Find $f(0)$ and $f'(0) = \\sec 0\\,\\tan 0$; the slope there turns out to be special, so see what $L(0.08)$ becomes.",
+  "33": "Write $V = x^3$ and $S = 6x^2$ as functions of the edge length $x$. Then $dV = 3x^2\\,dx$ and $dS = 12x\\,dx$ with $x = 30$ and $dx = 0.1$. For the relative error, divide by $V$ or $S$ itself and watch the powers of $x$ cancel.",
+  "40": "Take the differential of $F = kR^4$ and divide by $F$: the constant $k$ and most of the powers of $R$ cancel, leaving $dF/F$ as a multiple of $dR/R$. Then put $dR/R = 0.05$ into that relation.",
+  "43": "The linearization needs only $f(1)$, which is given, and $f'(1)$, which you can read off the graph at $x = 1$. For part (b), ask whether $f'$ is increasing or decreasing; that tells you the concavity of $f$, which says whether the tangent line lies above or below the curve."
+ },
+ "ch03/11c_exercises_3.11": {
+  "9": "Write both $\\cosh x$ and $\\sinh x$ with their exponential definitions over the common denominator $2$ and add. Watch which of $e^{x}$ and $e^{-x}$ survives and which cancels.",
+  "15": "You could expand $\\sinh 2x$ in exponentials, but the addition formula for $\\sinh(x + y)$ (Exercise 11) gets there faster. Choose $y$ well.",
+  "17": "Use the exponential form $\\tanh u = \\dfrac{e^u - e^{-u}}{e^u + e^{-u}}$ with $u = \\ln x$, and simplify with $e^{\\ln x} = x$ and $e^{-\\ln x} = 1/x$. Then clear the small fractions by multiplying the top and bottom by $x$.",
+  "35": "This is $e^u$ with $u = \\cosh 3x$, so the Chain Rule is used twice: once for the exponential and once more for the $3x$ inside $\\cosh$. Remember that the derivative of $\\cosh$ is $+\\sinh$.",
+  "45": "Use the Product Rule on the first term, with $\\frac{d}{dx}\\sinh^{-1}u = \\frac{1}{\\sqrt{1 + u^2}}\\,u'$ and $u = x/3$. Rewrite $\\sqrt{1 + x^2/9}$ as $\\frac{1}{3}\\sqrt{9 + x^2}$ before comparing with the derivative of the second term. Some terms are designed to cancel.",
+  "51": "The right pole stands at $x = 7$, so the slope in (a) is $y'(7)$, found with the Chain Rule. For (b), the slope is the tangent of the angle the line makes with the horizontal. The pole is vertical, so the angle you want is the complement of that one.",
+  "53": "For (a), differentiate twice: each derivative swaps $\\sinh mx$ and $\\cosh mx$ and brings out a factor of $m$. For (b), read off $m$ from $y'' = 9y$, then use $\\sinh 0 = 0$ and $\\cosh 0 = 1$ so that each initial condition fixes one constant."
+ },
+ "ch04/01c_exercises_4.1": {
+  "9": "Notice that 2 has to be both the absolute minimum and a local minimum, so the lowest point of the whole graph must be an interior valley at x = 2. Then arrange a smaller valley at 4 and a peak at 3, and make sure the curve climbs at the end so the right endpoint 5 is higher than everything else.",
+  "11": "Start from one peak shape and change only how the graph behaves at x = 2: a smooth rounded top for (a), a sharp corner like an upside-down |x − 2| for (b), and for (c) a filled dot at x = 2 placed above where the two sides of the curve are heading.",
+  "13": "For (a), use the fact that a minimum can escape through an open dot: let the graph head toward its lowest height at a point where the function takes some other value. For (b), a single jump somewhere in the middle is enough, as long as the highest and lowest heights are actually reached at filled points.",
+  "25": "First find the domain of 1 − √x, and note that it has a closed end at 0 but no right end. The graph is y = √x reflected in the x-axis and shifted up 1, so ask which way it moves as x increases from 0.",
+  "39": "Differentiate with the Product Rule, then factor out the lowest powers, x^(−1/5) and (x − 4), so that f′ becomes a single fraction. Critical numbers come from the zeros of the numerator and from points in the domain where the denominator is zero.",
+  "41": "Differentiate and factor out −2 sin θ; what remains is (1 − cos θ). Each factor gives its own family of solutions, and you should check whether the two families overlap.",
+  "49": "The derivative 6x² − 6x − 12 factors as 6(x − 2)(x + 1). Check that both roots lie in (−2, 3), then evaluate f at those two roots and at both endpoints, and compare the four numbers.",
+  "67": "No interval is given, so the domain itself is the interval: solve x − x² ≥ 0 to get a closed interval. When you differentiate, put f′ over the common denominator √(x − x²) before you look for zeros, and remember that the endpoints are candidates too.",
+  "78": "The derivative of a cubic is the quadratic 3ax² + 2bx + c, so the number of critical numbers is set by its discriminant 4b² − 12ac. Choose a simple example for each sign of the discriminant, such as x³ − x, x³ and x³ + x."
+ },
+ "ch04/02b_exercises_4.2": {
+  "5": "The endpoint values match, so the trouble must lie in another hypothesis. Compute $f'(x)$ and ask where it fails to exist inside $(-1, 1)$.",
+  "11": "A polynomial meets both hypotheses automatically. Find the secant slope $\\frac{f(1)-f(-1)}{2}$ first, then set $f'(c)$ equal to it and keep only solutions inside $(-1,1)$.",
+  "19": "Suppose there were two roots in $[-2,2]$ and apply Rolle's Theorem between them. Then check the sign of $3x^2 - 15$ on that interval to see whether the derivative can vanish there.",
+  "23": "Write $f(4) - f(1) = f'(c)(4-1)$ for some $c$ between 1 and 4, then use the lower bound on $f'(c)$, just as Example 5 uses an upper bound.",
+  "25": "If such an $f$ existed, the MVT on $[0,2]$ would force $f'(c)$ to equal one specific secant slope for some $c$. Compute that slope and compare it with the given bound.",
+  "35": "The difference $f(t) = g(t) - h(t)$ is zero both at the start and at the finish. Which theorem about a function with equal endpoint values then applies, and what does $f'(c)=0$ say about the two speeds?"
+ },
+ "ch04/03c_exercises_4.3": {
+  "5": "The picture shows f′, not f, so look only at where the curve is above or below the x-axis. A crossing from below to above marks a valley of f, and a crossing from above to below marks a peak.",
+  "7": "An inflection point of f needs f″ to change sign. Go through each place where the graph meets the x-axis and ask whether it actually crosses there or only touches and turns back.",
+  "11": "Factor f′(x) = 4x³ − 4x as 4x(x − 1)(x + 1) and build a sign chart over the three critical numbers. For concavity, f″(x) = 12x² − 4 changes sign at x = ±1/√3.",
+  "17": "Write f(x) = (ln x)·x^(−1/2) and use the Product Rule. Putting the result over x^(3/2) shows that the sign of f′ is the sign of 2 − ln x. Treat f″ the same way, and remember the domain is x > 0.",
+  "25": "Start by placing the three horizontal tangents at x = 0, 2 and 4, and label each one peak or valley from the sign pattern of f′. Then bend the curve between them so the concavity switches at x = 1 and x = 3.",
+  "31": "Answer (a) and (b) from where the f′ graph sits above or below the axis. Answer (c) and (d) from where the f′ graph is rising or falling: its peaks and troughs are the inflection points of f.",
+  "39": "Differentiate x(x + 3)^(1/2) with the Product Rule and combine everything over a single factor of 2√(x + 3). Don't forget that the domain begins at x = −3, which affects both the sign chart and the sketch.",
+  "41": "Expand first to C(x) = x^(4/3) + 4x^(1/3) and differentiate term by term. Then factor out the lowest power of x. The critical numbers include a value where C′ does not exist, so look at how the graph behaves there.",
+  "51": "Let t = −1/(x + 1) and take the one-sided limits at x = −1 separately, because the two sides behave very differently. For f″, simplify until the sign depends on a single linear factor in x.",
+  "59": "Have the CAS compute f″ symbolically. Then graph it, or solve f″(x) = 0 numerically, and find where it changes sign. Zoom in on each crossing until you can read the first decimal place.",
+  "60": "Pay attention to the domain first: the denominator vanishes at x = −1, so the intervals of concavity are separated there as well as at the zeros of f″. Graph f″ on each side of −1 separately.",
+  "63": "Each difference is roughly the rate of learning during that hour. Ask whether an extra hour of study is worth more near the start or near the end of a long session, and then turn that answer into a statement about K′ and K″.",
+  "64": "With a constant inflow, the depth rises fastest where the mug is narrowest and slowest where it is widest. Follow the width from the bottom of the mug to the top, and this tells you whether the slope of the depth graph is increasing or decreasing at each stage.",
+  "67": "Turn the information into four equations: f(−2) = 3, f(1) = 0, f′(−2) = 0 and f′(1) = 0. Solve this linear system for a, b, c and d, then check with f″ that −2 really gives a maximum and 1 a minimum.",
+  "75": "Let f(x) = tan x − x, so f(0) = 0, and compute f′(x) = sec²x − 1 = tan²x. Since this is positive on (0, π/2), the I/D Test gives the inequality."
+ },
+ "ch04/04c_exercises_4.4": {
+  "1": "Substitute the limiting values of each piece and write down the resulting symbol (such as 0/0, 0/infinity, 1/infinity). Only 0/0 and infinity/infinity are indeterminate; every other quotient here has a definite value you can name.",
+  "21": "Check that top and bottom both vanish at 0, then differentiate. After one round you still have 0/0, so look at what is left before deciding to go again.",
+  "29": "This is 0/0, so one application of the rule turns it into a limit you already know from Chapter 2. Alternatively, multiply top and bottom by 1 + cos x and use sin^2 x = 1 - cos^2 x.",
+  "43": "Rewrite the product as a quotient with the exponential in the denominator: x^3 / e^{x^2}. Each round of the rule lowers the power of x upstairs while the exponential downstairs keeps its form, so simplify after every step.",
+  "48": "Both terms blow up, so write csc x and cot x in terms of sin x and cos x and combine them over the common denominator sin x. The resulting quotient is 0/0.",
+  "55": "Call the expression y and take the natural log: ln y = ln(1 - 2x)/x, which is 0/0. Find the limit of ln y first, and remember to exponentiate at the end.",
+  "69": "Start with n = 1 and n = 2 to see the pattern: each application of the rule lowers the power of x by one and leaves e^x unchanged. After n applications, what is in the denominator? (A short induction makes this rigorous.)",
+  "81": "Treat h as the variable and x as a constant; numerator and denominator both go to 0 as h goes to 0. When you differentiate with respect to h, watch the Chain Rule sign on f(x - h)."
+ },
+ "ch04/05c_exercises_4.5": {
+  "5": "Factor y = x^3(x + 4) for the intercepts, and factor y' = 4x^2(x + 3). One of the two critical numbers comes from a squared factor, so check whether y' really changes sign there before calling it an extremum.",
+  "9": "Divide the numerator and denominator by x to get the horizontal asymptote. Then work out the sign of x/(x - 1) on each side of x = 1 to see which way each branch heads near the vertical asymptote.",
+  "17": "The denominator x^2 + 3 is never zero, so there is no vertical asymptote, and the function is even. Work out y' and y'' and keep each one factored. The sign of y'' then comes down to the sign of a simple quadratic in x.",
+  "19": "Start with the domain: 5 - x must be nonnegative. Differentiate with the Product Rule, then put everything over the common denominator 2√(5 - x) so that the sign of y' depends on one linear numerator.",
+  "33": "x tan x is a product of two odd functions, so it is even. Next, look at what tan x does as x approaches ±π/2 from inside the interval; that gives you the asymptotes before you compute any derivatives.",
+  "41": "Find the limits as x → ∞ and as x → -∞ separately. Each one is a different horizontal asymptote. When you compute y'', write it as a fraction with e^{-x} factors and look for the one factor that changes sign.",
+  "57": "The numerator's degree is one more than the denominator's, so use polynomial long division of x^2 + 1 by x + 1. The quotient you get is the line, and the remainder term tends to 0."
+ },
+ "ch04/06c_exercises_4.6": {
+  "11": "The limit as x → 0⁺ is of the form 0 · (−∞); rewrite x² ln x as ln x divided by 1/x² so l'Hospital's Rule applies. For the exact minimum, factor x out of f′(x) and set the remaining factor to zero.",
+  "13": "List every factor with its power: even powers in the numerator mean the graph touches the axis there, odd powers mean it crosses. Even or odd powers in the denominator decide whether the two sides of a vertical asymptote go the same way or opposite ways. Compare the degrees of top and bottom to get the end behavior before you zoom anywhere.",
+  "23": "Write x^{1/x} as e^{(ln x)/x}. The limits at 0⁺ and at ∞ then reduce to limits of (ln x)/x, and differentiating the exponent shows where the function stops increasing.",
+  "30": "The domain depends on the sign of c. Ask when x² + c > 0 for every x and when it fails near x = 0. Then compute f′ and f″ as formulas in c and see where their signs change.",
+  "31": "Treat c = 0 separately. For c ≠ 0, substitute u = cx: the curve is a horizontally and vertically rescaled copy of y = u/(1 + u²), so locate that curve's extrema and inflection points and translate them back in terms of c.",
+  "34": "Set f′(t) = 0 and solve for t by taking logarithms of the ratio of the two exponentials. That gives the time of peak concentration as a formula in a and b, which you can then study as b grows."
+ },
+ "ch04/07c_exercises_4.7": {
+  "13": "Call the base side x and the height h; the material used is x^2 + 4xh = 1200. Solve that for h, substitute into V = x^2 h, and write down the interval of allowed x before you differentiate.",
+  "16": "In (a), fix the area A = xy, write the perimeter as a function of x alone, and show its only critical number is x = sqrt(A). For (b), do the reverse: fix the perimeter and write the area as a function of one side.",
+  "17": "Minimize the squared distance x^2 + y^2 rather than the distance, after replacing y by 4x + 7. That leaves a quadratic in x whose vertex gives the answer.",
+  "19": "Use the ellipse to write y^2 = 4 - 4x^2, so the squared distance to (1, 0) becomes a function of x only. Remember that x must stay in [-1, 1], and compare the critical value with the values at the endpoints.",
+  "22": "Put the corner of the rectangle in the first quadrant at (x, y), so its area is 4xy. Then solve the ellipse equation for y, or set x = a cos t, y = b sin t and use a double-angle identity.",
+  "30": "Let the rectangle have width 2r (so the semicircle has radius r) and height h. Count only the edges that are actually on the outside of the window in the 30-ft perimeter, use that to eliminate h, then maximize the rectangle's area plus the half-disc's area.",
+  "33": "If x metres go to the square, the side of the square is x/4 and the side of the triangle is (10 - x)/3. Write the total area on the closed interval 0 <= x <= 10, and remember that cutting nothing off is allowed, so check both endpoints.",
+  "49": "Put the weaker source at 0 and the stronger at 10, so the illumination at x is proportional to k/x^2 + 3k/(10 - x)^2. Setting the derivative to zero gives a ratio of cubes, so take cube roots.",
+  "50": "Write the line through (3, 5) with slope m < 0 and find its two intercepts in terms of m. The area of the triangle it cuts off is half their product; minimize that over m < 0.",
+  "53": "For (a), differentiate c(x) = C(x)/x with the Quotient Rule and set the numerator to zero; it rearranges directly into C'(x) = C(x)/x. For (b)(ii), use that same equation rather than differentiating c from scratch.",
+  "55": "The two (price, attendance) pairs give two points on a line; find attendance as a linear function of price, or price as a linear function of attendance. Then revenue = price times attendance is a quadratic, so find its vertex and check that the attendance there does not exceed 55,000.",
+  "63": "Put the surface on the x-axis, with A at height a above it and B at depth b below it, and let C = (x, 0). The time is the distance AC/v1 plus the distance CB/v2. When you set dT/dx = 0, each of the two fractions you get is the sine of one of the angles.",
+  "69": "If P is at distance x from A, then theta is pi minus the two angles that the lines to the far ends make with AB. Write each of those angles as an arctangent in x, then differentiate."
+ },
+ "ch04/08b_exercises_4.8": {
+  "4": "At each starting point, picture the tangent line to the curve and see where it meets the x-axis. Start by checking whether the tangent there is horizontal, because then it never meets the axis at all.",
+  "24": "Move everything to one side, so f(x) = x^2(4 - x^2) - 4/(x^2 + 1). f is even, so once you find the positive roots on a graph, the negative ones are their mirror images.",
+  "31": "Before you iterate, work out f'(1) for f(x) = x^3 - 3x + 6. Then ask what the tangent line at x = 1 looks like and where it would meet the x-axis.",
+  "37": "Inflection points are where y'' changes sign. Find y'' for y = e^{cos x}, factor out the exponential, which is never zero, and use Newton's method on the factor that is left.",
+  "41": "Put A = 18000, R = 375 and n = 60 into the annuity formula and clear the denominator and the negative power by multiplying through by x(1 + x)^60. For Newton's method, start from a small positive rate such as 1% a month, not from x = 0."
+ },
+ "ch04/09b_exercises_4.9": {
+  "13": "Divide each term of the numerator by u^2 before doing anything else, writing the root as a fractional power. You get two plain powers of u, and the power rule handles each one.",
+  "21": "Antidifferentiate term by term with the power rule, then put x = 0 into the result. Because every power term is zero there, the constant must equal the given value F(0).",
+  "23": "Antidifferentiate twice. The first constant becomes a linear term Cx after the second step, so the general answer has two arbitrary constants.",
+  "39": "Find f' first and use f'(0) to fix its constant before antidifferentiating again. Watch the signs: the antiderivative of sin is -cos, and the antiderivative of cos is sin.",
+  "49": "Look at the x-values where f crosses zero. An antiderivative must have a horizontal tangent at each of them, and it must rise wherever f is positive. See which candidate passes both tests.",
+  "53": "On each interval f' is constant, so f is a straight line there with that slope. Start at (0, -1) and join the segments end to end so that f stays continuous.",
+  "57": "Position is an antiderivative of velocity, so antidifferentiate each trig term (being careful with signs) and use s(0) to find the constant. Remember that cos 0 = 1, not 0.",
+  "65": "Use a = -9.8 to write v(t) and s(t) in terms of v0 and s0. Then expand both sides of the identity as polynomials in t and compare them.",
+  "73": "Convert both speeds to ft/s first (multiply mi/h by 22/15). With constant acceleration, v(t) = at + v0, so set v(5) equal to the final speed."
+ },
+ "ch05/01c_exercises_5.1": {
+  "2": "First read $f$ at $x = 0, 2, 4, \\dots, 12$ (and at the odd midpoints $1, 3, \\dots, 11$ for $M_6$); each sum is just $\\Delta x = 2$ times the sum of six heights. For (b) and (c), ask whether $f$ is increasing or decreasing: that alone decides which endpoint sits highest on each subinterval.",
+  "5": "Write down $\\Delta x = 3/n$ and the endpoints $x_i = -1 + i\\,\\Delta x$ before computing anything. Because $1 + x^2$ falls on $[-1, 0]$ and rises on $[0, 2]$, a sketch is the only reliable way to judge which rectangles overshoot and which fall short.",
+  "11": "Since her speed only increases, on each half-second interval the smallest velocity is at the start and the largest is at the end. Multiply each reading by $\\Delta t = 0.5$ s and add, once with the left readings and once with the right.",
+  "15": "Read the velocity off the graph at evenly spaced times (every second, say), then treat each rectangle's area, velocity times time, as a distance. The curve is decreasing, so left and right readings give an upper and a lower bound, and their average is a good estimate.",
+  "21": "Match the sum against $\\sum f(x_i)\\,\\Delta x$: decide which factor plays the role of $\\Delta x$, then read $x_i = a + i\\,\\Delta x$ off the argument of $\\tan$. That tells you $a$, $b$ and $f$."
+ },
+ "ch05/02c_exercises_5.2": {
+  "5": "With four subintervals on [0, 8] each width is 2, so you only need f at 0, 2, 4, 6, 8 (endpoints) or 1, 3, 5, 7 (midpoints). Read those heights off the grid, remembering that values below the axis are negative.",
+  "9": "Find Δx = (10 − 2)/4 first, then list the midpoints of the four subintervals. Evaluate √(x³ + 1) at each midpoint, add, and multiply the total by Δx.",
+  "19": "Compare the expression with Σ f(xᵢ*) Δx: whatever is multiplying Δx is f evaluated at the sample point. Replace xᵢ* by x to read off the integrand, and use the given interval for the limits.",
+  "23": "Set Δx = 2/n and xᵢ = 2i/n, then write f(xᵢ) = 2 − 4i²/n². Split the sum, pull the constants (including powers of n) out front, and use the formulas for Σ1 and Σi².",
+  "33": "Break each interval into pieces where the graph is a simple shape (rectangle, triangle, trapezoid). Count area above the x-axis as positive and area below it as negative, then add the pieces.",
+  "37": "Use linearity to split the integral into ∫1 dx plus ∫√(9 − x²) dx. The second graph is part of a circle of radius 3; decide which fraction of the disc lies over [−3, 0].",
+  "47": "First combine the two integrals with the same integrand over adjacent intervals using Property 5. Then, to subtract the integral over [−2, −1], think of which interval is left after removing that piece.",
+  "49": "Use Property 2 to split the integral of the sum, then Property 3 to move the constants 2 and 3 in front. Substitute the two given values.",
+  "53": "Find the smallest and largest values of √(1 + x²) on [−1, 1]; where does x² take its minimum and maximum there? Then apply Property 8, using the length of the interval."
+ },
+ "ch05/03c_exercises_5.3": {
+  "3": "Every piece of this graph is a rectangle, triangle or trapezoid, so add up the signed areas from 0 onward one grid square at a time. The function g goes up exactly where f is above the axis, so its largest value comes where f crosses from positive to negative.",
+  "9": "The integrand is continuous and the upper limit is just the variable y, so FTC1 applies directly. Swap the dummy variable t for y and you are done; no Chain Rule factor is needed.",
+  "13": "The upper limit is the composite 1/x, so treat the integral as an outer function of u = 1/x. Use FTC1 on the outer part, then multiply by du/dx.",
+  "17": "The variable sits in the lower limit, so first swap the limits and change the sign to put 1 − 3x on top. Then use FTC1 together with the Chain Rule, and keep careful track of the two minus signs.",
+  "51": "Use FTC2 with the antiderivative x^4/4. To interpret the answer, split the interval at x = 0, where x^3 changes sign: the part on [−1, 0] counts as negative and the part on [0, 2] as positive.",
+  "53": "Following the given hint, split the integral at 0 and flip the first piece so that each integral has a constant lower limit. Then differentiate each piece with FTC1 and the Chain Rule, remembering the inner derivatives 2 and 3.",
+  "62": "By FTC1, Si'(x) = (sin x)/x, so the local maxima of Si come where this derivative changes from positive to negative. Inflection points come where Si''(x), the derivative of (sin x)/x, changes sign.",
+  "63": "Since g' = f, the extrema of g happen at the zeros of f where it changes sign, and g is concave down where f is decreasing. For the absolute maximum, compare the signed areas of the humps to see which running total is biggest.",
+  "72": "Work out g interval by interval, and carry the total from the end of each interval into the next: for 1 < x ≤ 2, g(x) = g(1) + the integral of (2 − t) from 1 to x. Then look for corners: f has some, but g is smoother.",
+  "73": "Differentiate both sides with FTC1 to get an equation for f(x)/x^2, which tells you f. To find a, set x = a so that the integral is zero, and solve 6 = 2√a.",
+  "74": "Write each area as an integral of e^x and evaluate with FTC2: A = e^a − 1 and B = e^b − 1. Set B = 3A and solve for b with a logarithm."
+ },
+ "ch05/04c_exercises_5.4": {
+  "2": "Differentiate the right side term by term; the first term needs the Product Rule. See which pieces cancel and check that what is left is the integrand.",
+  "9": "There is no product rule for integrals, so multiply out the two factors first. That gives a polynomial in t that you can integrate one power at a time.",
+  "23": "Integrate the two terms separately using the power rule and the rule for e^x. Then evaluate at 0 and at -1, keeping track of e^0 = 1 and e^(-1).",
+  "31": "Write both roots as fractional powers and distribute the x, so the integrand becomes a sum of two powers of x. Then apply the power rule to each one.",
+  "43": "|x| follows a different formula on each side of 0, so split the integral at x = 0. Replace |x| by -x on [-1, 0] and by x on [0, 2].",
+  "48": "Solve y = x^(1/4) for x as a function of y. The region then lies between the y-axis and that curve for y from 0 to 1, as in Exercise 47.",
+  "51": "r(t) is a rate measured in gallons per minute. By the Net Change Theorem, integrating it over a time interval gives a total. Say what that total is, include its units, and name the time span it covers.",
+  "57": "For the displacement, integrate v directly. For the distance, first find where 3t - 5 changes sign, then split the interval there and integrate |v|.",
+  "59": "Antidifferentiate a(t) to get v(t) plus a constant, and use v(0) = 5 to find the constant. Before you integrate |v| for the distance, check whether v ever becomes negative on [0, 10]."
+ },
+ "ch05/05c_exercises_5.5": {
+  "3": "With u = x^3 + 1 you get du = 3x^2 dx, so the x^2 dx in the integrand is du/3. What is left is a power of u.",
+  "13": "Let u = 5 - 3x and watch the sign: du = -3 dx. The integral of du/u is a logarithm, so keep the absolute value.",
+  "19": "The factor 1/x is the derivative of ln x. Substitute u = ln x, and the integrand turns into a plain power of u.",
+  "21": "Let u equal the inner function, the square root of t. Its differential, dt/(2 sqrt t), is already in the integrand apart from a factor of 2.",
+  "25": "Take u to be the whole expression under the root, 1 + e^x. Its differential is e^x dx, which is exactly the remaining factor.",
+  "33": "Remember that the derivative of cot x is -csc^2 x. Substitute u = cot x and track the minus sign.",
+  "43": "Split the fraction into 1/(1 + x^2) plus x/(1 + x^2). The first piece is a standard inverse-trig integral; the second needs u = 1 + x^2.",
+  "59": "Let u = 1/x, so that du = -dx/x^2. Change the limits x = 1 and x = 2 into u-values and keep the order they come in.",
+  "64": "Substitute u = a^2 - x^2. Then x dx = -du/2, and the limits x = 0 and x = a become u = a^2 and u = 0.",
+  "67": "The factor dx/x points to u = ln x. Convert the limits e and e^4 with the logarithm before integrating u^(-1/2).",
+  "75": "Try to turn each integral into the same u-integral: u = sqrt x in the first, u = x^2 in the second, and u = sin x in the third (write sin 2x = 2 sin x cos x). Compare the integrands and the limits you get.",
+  "81": "Substitute u = 2x in the integral you are asked for. Find the new limits and the factor that dx contributes, and the given integral appears.",
+  "85": "Use the reflection u = 1 - x, which swaps the endpoints 0 and 1 and swaps the roles of x and 1 - x. Use the minus sign from du to put the limits back in increasing order."
+ },
+ "ch06/01b_exercises": {
+  "3": "Both boundary curves are already given as x in terms of y, and the region runs from y = -1 to y = 1, so slice horizontally: integrate (right curve minus left curve) dy.",
+  "9": "Find where 1/x and 1/x^2 meet first. Then check which one is larger between that point and x = 2, for example at x = 1.5, before you set up top minus bottom.",
+  "13": "Set 12 - x^2 equal to x^2 - 6 to get the x-limits. The region is symmetric about the y-axis, so you can integrate from 0 and double the result.",
+  "21": "Both curves are sideways parabolas in y, so integrate with respect to y. Set 1 - y^2 = y^2 - 1 to find the y-limits, then decide which one is the right-hand curve.",
+  "29": "Write the equation of each side of the triangle. A vertical slice changes its bottom side partway across, so split the x-interval at the x-coordinate of the middle vertex and add the two integrals.",
+  "45": "The area under a velocity curve from 0 to t is the distance that car has travelled. So compare the areas under A and B, not the heights of the curves at that moment. The shaded area is how much the two accumulated distances differ.",
+  "51": "The parabolas cross where x^2 - c^2 = c^2 - x^2, that is at x = plus or minus c. Write the enclosed area as an integral in x that depends on c, simplify it to a power of c, and set it equal to 576.",
+  "53": "Set mx = x/(x^2 + 1) and solve. Besides x = 0 you need x^2 = 1/m - 1, which has real nonzero solutions only for some values of m. That condition is your answer to the first question. Then use symmetry about the origin to set up the area."
+ },
+ "ch06/02c_exercises_6.2": {
+  "7": "Find where x^3 = x with x >= 0 to get the limits, then decide which curve is farther from the x-axis on that interval: that one gives the outer radius of the washer.",
+  "9": "The axis is vertical, so slice horizontally: write both curves as x in terms of y (x = y^2 and x = 2y), find where they meet, and decide which is farther from the y-axis between those heights.",
+  "11": "Radii are measured from the line y = 1, so each one has the form 1 minus a curve's height; the curve that is lower on [0, 1] is the farther one and gives the outer radius.",
+  "43": "Rewrite the integrand as pi times a difference of two squares, (y^2)^2 - (y^4)^2, and read off which variable you are slicing along and what the outer and inner radii are.",
+  "49": "Lay the cone on its side with the apex at the origin and the axis along the x-axis; similar triangles make the radius of the slice at x a constant multiple of x.",
+  "51": "Think of the cap as the part of the solid sphere x^2 + y^2 <= r^2 lying above the plane at height r - h, and integrate the disk areas in that variable from r - h up to r.",
+  "57": "Solve the ellipse equation for y to get the half-chord at position x; the full chord is the hypotenuse of the slice, so work out the legs of an isosceles right triangle from its hypotenuse.",
+  "63": "Rotate the disk (x - R)^2 + y^2 <= r^2 about the y-axis and slice horizontally: each slice is a washer whose outer and inner radii are R plus and minus the same square root.",
+  "67": "Put one center at the origin and the other at (r, 0); the common region is symmetric about x = r/2, so it is two equal spherical caps, each found by integrating disk areas."
+ },
+ "ch06/03b_exercises": {
+  "5": "The shell integrand is 2πx·e^{-x²}, and the factor x is exactly what a substitution u = x² needs. Without the shell method this function would have no elementary antiderivative.",
+  "13": "Find where the parabola x = 1 + (y − 2)² meets x = 2; those two y-values are your limits. A horizontal shell at height y has radius y and height 2 − [1 + (y − 2)²].",
+  "17": "Solve 4x − x² = 3 to get the x-limits, and check which curve is on top. The axis x = 1 is to the left of the whole region, so a shell's radius is x − 1.",
+  "25": "The axis y = 4 is horizontal, so use horizontal shells at height y between 0 and π. Each one is 4 − y from the axis, and its length is the x-value of the curve.",
+  "29": "Match 2πx^5 to 2π·(radius)·(height) with radius x. That tells you which curve is the height, which axis you rotate about, and which interval of x the region covers.",
+  "41": "Spinning this disk about the y-axis gives a sphere, so its two halves trace out the same solid. Use only the right half, 0 ≤ x ≤ 1, where a vertical shell has height 2√(1 − x²).",
+  "45": "Put the cone's axis on the y-axis with its apex up. Then a shell at radius x (0 ≤ x ≤ r) has the height of the slant line above it, a linear function of x that equals h at x = 0 and 0 at x = r."
+ },
+ "ch06/04b_exercises": {
+  "7": "Use the 10-lb, 4-in. data to find the spring constant k, but convert inches to feet first so the work comes out in foot-pounds. Then integrate kx from 0 to the 6-in. stretch, also written in feet.",
+  "9": "Here the data is a work, not a force: write the 2 J as the integral of kx from 0 to the stretch in meters (42 − 30 cm), and solve that equation for k. Once you have k, part (a) is an integral between two stretches and part (b) is the equation kx = 30.",
+  "13": "Measure x downward from the roof. A short piece of rope at depth x weighs 0.5 Δx and has to rise x feet. In (b) the top half is lifted exactly as in (a), but every piece of the bottom half rises only 25 ft, so split the integral into two parts.",
+  "17": "There are three parts: the bucket (constant weight), the rope (the part still hanging gets shorter as the bucket rises), and the water. The water's mass falls linearly from 36 kg at height 0 to 0 at height 12, so write it as a function of height x before you integrate.",
+  "19": "Take x to be depth from the top. Each layer is a 2 m by 1 m slab of thickness Δx, and it rises x meters. Only the top half has to be pumped out, so x runs from 0 to 0.5.",
+  "27": "Let x be the position of the piston, so the volume of the gas is V = πr²x and dV = πr² dx. Write the work as the integral of F dx with F = πr²P, then substitute to turn it into an integral in V."
+ },
+ "ch06/05b_exercises": {
+  "7": "Substitute u = cos x. The du = -sin x dx takes care of the sin x factor, and the limits 0 and pi turn into 1 and -1. Remember to divide by the length pi at the end.",
+  "9": "The interval has length 3, so f_ave is one third of the integral of (x - 3)^2 from 2 to 5. Then set (c - 3)^2 equal to that value and keep only the root that lies in [2, 5].",
+  "13": "Work out the average value of f on [1, 3] from the integral you are given, then apply the Mean Value Theorem for Integrals. Continuity is the hypothesis that makes it work.",
+  "17": "9 AM to 9 PM is t = 0 to t = 12, so divide the integral of T(t) over [0, 12] by 12. To integrate the sine term, substitute u = pi t/12.",
+  "23": "By the Fundamental Theorem, F is continuous on [a, b] and differentiable with F'(x) = f(x), so the ordinary MVT applies to it. Write F(b) - F(a) as an integral and F'(c) as f(c)."
+ },
+ "ch07/01c_exercises_7.1": {
+  "3": "The polynomial factor x gets simpler when you differentiate it, so take u = x and dv = cos 5x dx. Watch the factor 1/5 that appears when you integrate cos 5x.",
+  "15": "Treat the integrand as one function times dx: u = (ln x)^2, dv = dx. The new integral contains ln x alone, which needs one more round of parts, just like Example 2.",
+  "17": "Integrate by parts twice, keeping the exponential in the same role both times. The original integral comes back, so treat the result as an equation and solve it for the unknown integral.",
+  "20": "Let u = x^2 + 1 and dv = e^{-x} dx. A second round with u = x finishes the job. Evaluate every boundary term uv at both 0 and 1.",
+  "35": "Write θ^3 cos(θ^2) as θ^2 · cos(θ^2) · θ and substitute t = θ^2, which also changes the limits to π/2 and π. What is left is a product of t and cos t, a standard parts integral.",
+  "47": "Take u = (ln x)^n and dv = dx. When you differentiate u with the Chain Rule you get a factor 1/x, which cancels against v = x.",
+  "57": "A shell at radius x has height cos(πx/2), so the volume is the integral of 2πx cos(πx/2) from 0 to 1. Evaluate it by parts with u = x.",
+  "63": "The velocity t^2 e^{-t} is never negative, so the distance traveled equals the integral of v from 0 to t. Use a dummy variable inside the integral and integrate by parts twice.",
+  "66": "For (a), use u = f(x) and dv = dx. For (b), turn the leftover integral of x f'(x) dx into an integral in y by setting y = f(x), so that x = g(y) and dy = f'(x) dx, and change the limits to match."
+ },
+ "ch07/02c_exercises": {
+  "3": "Both powers are odd, so either strategy works; saving one cos x and converting cos^2 x to 1 - sin^2 x leaves a polynomial in u = sin x. Remember to change the limits to u-values.",
+  "7": "Both powers are even (sine has power 0), so replace cos^2 θ by the half-angle form (1 + cos 2θ)/2 before integrating.",
+  "13": "Combine the product first: sin x cos x = (1/2) sin 2x, so the integrand is (1/4) sin^2 2x, and one half-angle identity finishes it.",
+  "23": "There is no secant to save, so rewrite tan^2 x as sec^2 x - 1; both resulting pieces have antiderivatives you already know.",
+  "29": "The tangent power is odd: save a factor sec x tan x, write the leftover tan^2 x as sec^2 x - 1, and let u = sec x.",
+  "43": "The angles differ, so use the product-to-sum identity sin A cos B = (1/2)[sin(A - B) + sin(A + B)] with A = 8x and B = 5x.",
+  "55": "Average value is (1/(b - a)) times the integral over [a, b]. For the integral, the cosine power is odd, so save one cos x and substitute u = sin x; note what happens to the u-limits at x = -π and x = π.",
+  "61": "Use disks: the volume is the integral of π (sin x)^2 from π/2 to π, and the half-angle identity for sin^2 x makes that integral elementary."
+ },
+ "ch07/03c_exercises": {
+  "3": "After substituting, the integrand becomes a power of tangent times a power of secant. Save one factor of sec θ tan θ and write the remaining tan²θ as sec²θ − 1, so that u = sec θ finishes it.",
+  "7": "This is the constant-minus-square row, so put x = 5 sin θ. Simplify to a multiple of csc²θ, then use a triangle with opposite side x and hypotenuse 5 to turn cot θ back into x.",
+  "13": "Use x = 3 sec θ. You should arrive at a multiple of sin²θ, which the half-angle formula handles. When you convert back, sin 2θ = 2 sin θ cos θ, and the secant triangle gives both factors.",
+  "17": "Look at the numerator before reaching for the table: x dx is half the derivative of what sits under the root.",
+  "22": "The tangent substitution x = tan θ turns this into the integral of sec³θ, which you worked out in Section 7.2 using integration by parts. Change the limits to θ = 0 and θ = π/4 so you never have to convert back.",
+  "31": "For (a), x = a tan θ reduces the integral to the integral of sec θ; finish with a triangle and absorb the ln a into the constant. For (b), the identity 1 + sinh²t = cosh²t makes the integrand equal to 1."
+ },
+ "ch07/04c_exercises_7.4": {
+  "5": "In (a) the degrees are equal, so divide first; then factor x^4 − 1 completely as a difference of squares twice, noting which factor stays irreducible. In (b) the numerator is already of lower degree, so read off one term per power of each irreducible quadratic.",
+  "11": "Factor x^2 − 1 into two distinct linear factors and find the two constants by plugging in x = 1 and x = −1. Alternatively, this is Formula 6 with a = 1.",
+  "17": "The integrand is proper with three distinct linear factors in the denominator, so write A/y + B/(y+2) + C/(y−3). Substituting y = 0, −2 and 3 into the cleared equation gives each constant directly.",
+  "25": "x^2 + 9 is irreducible, so use A/(x−1) + (Bx+C)/(x^2+9). Setting x = 1 gives A at once; then compare the x^2 and constant coefficients to find B and C.",
+  "29": "The denominator is irreducible, so complete the square to get (x+1)^2 + 4 and substitute u = x + 1. Split the new numerator into a multiple of u (giving a logarithm) plus a constant (giving an inverse tangent).",
+  "31": "Factor x^3 − 1 as a difference of cubes; the quadratic factor has a negative discriminant. Decompose into A/(x−1) + (Bx+C)/(x^2+x+1), then handle the quadratic term by completing the square as in Example 6.",
+  "43": "Let u equal the cube root of x^2 + 1, so x^2 = u^3 − 1 and 2x dx = 3u^2 du. Write x^3 dx as x^2 · x dx and everything becomes a polynomial in u.",
+  "47": "Substitute u = e^x, so du = e^x dx and e^{2x} dx = u du. The denominator becomes u^2 + 3u + 2, which factors into two distinct linear factors.",
+  "55": "Complete the square: x^2 − 2x = (x − 1)^2 − 1. With u = x − 1 the integral has exactly the shape of Formula 6 with a = 1."
+ },
+ "ch07/05b_exercises": {
+  "7": "Look at the denominator 1 + y^2: it is the derivative of the function sitting in the exponent. Substitute for that function and remember to change the limits.",
+  "17": "Use a half-angle identity to replace sin^2 x by something linear in cos 2x first. What is left is a polynomial times a cosine, which is a job for integration by parts.",
+  "23": "The radical is the obstacle, so let u equal the whole expression 1 + sqrt(x) and solve for x to rewrite dx. Change the limits to the new variable as you go.",
+  "31": "Rather than rationalizing with a substitution, multiply the top and bottom inside the root by the factor that makes the numerator a perfect square. The result splits into two standard integrals.",
+  "41": "Rewrite tan^2 theta with a Pythagorean identity so that one piece is theta times sec^2 theta. That piece suits integration by parts with theta as the part you differentiate.",
+  "45": "Split x^5 as x^3 times x^2 and let u be the cube in the exponent; x^2 dx is then a constant multiple of du. The new integral is a power times an exponential.",
+  "49": "Set u equal to the square root, so x is a simple quadratic in u. The integrand becomes a rational function of u that partial fractions can handle.",
+  "57": "Let u be the cube root, so that x = u^3 - c. Both x and dx then become polynomials in u, and everything multiplies out.",
+  "61": "Substitute for sqrt(x), as in Example 2 of this section. You get a polynomial in the new variable times an exponential, which calls for integration by parts (more than once).",
+  "69": "Write e^{2x} as e^x times e^x and substitute u = e^x. The result is a rational function whose numerator degree equals its denominator degree, so divide first."
+ },
+ "ch07/06b_exercises_7.6": {
+  "10": "Pull a factor of sqrt(2) out of the root so the integrand looks like sqrt(u^2 - a^2)/u^2. Put u = sqrt(2) y, then find the table entry for that form under the sqrt(u^2 - a^2) heading.",
+  "17": "Complete the square inside the root: 6 + 4y - 4y^2 = 7 - (2y - 1)^2. Substitute u = 2y - 1, write y in terms of u, and split into a piece a simple substitution handles and a piece of the form sqrt(a^2 - u^2).",
+  "19": "cos x dx is the differential of sin x. With u = sin x the integral becomes one of the form u^n ln u, which is in the table under the logarithmic forms.",
+  "26": "Use the reduction formula for the integral of u^n e^(au) with a = -1. Each use lowers the power of x by one, so after four steps only an exponential is left; evaluate at 0 and 1 at the end.",
+  "27": "Let u = e^x, so dx = du/u and the integrand becomes sqrt(u^2 - 1)/u. That shape is a table entry in the sqrt(u^2 - a^2) section, with a = 1.",
+  "29": "Write x^10 as (x^5)^2 and notice that x^4 dx is one fifth of the differential of x^5. With u = x^5 the integral becomes a constant multiple of the integral of du/sqrt(u^2 - 2).",
+  "33": "For (a), differentiate the right-hand side of Formula 53 with the quotient and chain rules and simplify until you get back the integrand. For (b), with t = a + bu, write u = (t - a)/b and du = dt/b, so the integrand becomes a combination of powers of t that you can integrate term by term."
+ },
+ "ch07/07c_exercises_7.7": {
+  "1": "With n = 2 the subintervals are [0, 2] and [2, 4], so Δx = 2. Read f at 0, 1, 2, 3 and 4 off the grid. To decide over or under, check whether f is increasing (that settles L and R) and which way it is concave (that settles T and M).",
+  "3": "With n = 4, Δx = 0.25. T₄ uses x = 0, 0.25, 0.5, 0.75, 1 and M₄ uses the midpoints 0.125, 0.375, 0.625, 0.875. Then graph cos(x²) on [0, 1] and look at its concavity: chords lie on one side of the curve and tangents on the other, so the true value is caught between T₄ and M₄.",
+  "4": "On [0, 1] the function sin(x²/2) is increasing and concave up. Being increasing tells you which way L and R err; being concave up tells you which way T and M err. Use those two facts for the ordering before you compute anything in part (c).",
+  "33": "The increase in velocity is the integral of a(t) from 0 to 6. Read a(t) at t = 0, 1, …, 6 off the graph (n = 6, which is even) and put the values into Simpson's coefficients 1, 4, 2, 4, 2, 4, 1 with Δt = 1.",
+  "35": "Energy used is the integral of P(t) over the six hours. The readings are half an hour apart, so n = 12 and Δt = 0.5 h, which gives an answer in megawatt-hours. Apply Simpson's coefficients to the 13 tabulated values.",
+  "45": "Work on one subinterval first. Because f'' < 0, the chord joining the endpoints lies below the graph, so the trapezoid has less area than the region under the curve. The tangent line at the midpoint lies above the graph, and the trapezoid under that tangent has the same area as the midpoint rectangle. Then add over all the subintervals."
+ },
+ "ch07/08c_exercises_7.8": {
+  "1": "For each part ask two questions: is either limit of integration infinite, and does the integrand have a vertical asymptote anywhere in the closed interval? In (c), factor the denominator and see where its zeros fall relative to [0, 2].",
+  "7": "Replace the lower limit by t and let t go to negative infinity. The substitution u = 2 − w turns the integrand into a power of u; then decide how that antiderivative behaves as w becomes very negative.",
+  "13": "Split at 0 using Definition 1(c) and treat each half separately. The substitution u = −x² handles the antiderivative; check that each half has a finite limit before you add them.",
+  "21": "Write the integral as a limit as t → ∞ of the integral from 1 to t. The substitution u = ln x makes the antiderivative a simple power of ln x; ask what that does as t grows.",
+  "29": "The integrand blows up at the left endpoint x = −2, so use Definition 3(b) with t → −2⁺. With u = x + 2 the integrand is u to a fractional power you can integrate directly.",
+  "31": "Look for where 1/x⁴ is undefined: the point 0 lies inside [−2, 3], so the integral must be split there into two Type 2 pieces. Test one piece on its own; if it diverges you are done.",
+  "43": "The region has no restriction on x, so its area is an integral over the whole line; split at 0. Factor the 9 out of x² + 9 so the antiderivative is an arctangent of x/3.",
+  "49": "For large x the integrand behaves like x/x³ = 1/x², so compare with 1/x² on [1, ∞). Treat [0, 1] separately, where the integrand is continuous and the integral is ordinary.",
+  "57": "Handle p = 1 on its own using the logarithm. For p ≠ 1 integrate x^(−p) from t to 1 and examine what t^(1−p) does as t → 0⁺, which depends on the sign of 1 − p.",
+  "61": "For (a), Definition 1(c) needs each half to converge, so compute the integral of x from 0 to t and let t → ∞. For (b), the integrand is odd, so think about what the symmetric integral from −t to t equals for every t.",
+  "69": "Compute the improper integral from a to ∞ exactly in terms of an inverse tangent, using that arctan t → π/2. Then solve the resulting inequality for a, using the identity π/2 − arctan a = arctan(1/a) for a > 0."
+ },
+ "05_exercises_1.1": {
+  "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
+  "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",
+  "11": "Fix the two ends first. The water starts near freezing while the ice is melting, and in the long run it must settle at room temperature. Then decide whether the change between those two levels is fast or slow at first, and whether the curve should flatten out as it nears room temperature.",
+  "13": "Mark where the coolest and warmest times of a day fall, just before sunrise and mid-afternoon. Sketch a smooth curve on a 24-hour axis that passes through a low and a high at about those times.",
+  "23": "Compute $f(3+h)$ by substituting $3+h$ everywhere $x$ appears, expanding $(3+h)^2$ carefully. Compute $f(3)$ separately. In the numerator the constant terms should cancel, leaving every term with a factor of $h$ that you can divide out.",
+  "31": "Two restrictions stack here. An even (fourth) root needs a nonnegative inside, and because it sits in a denominator it also cannot be zero. So solve the strict inequality $x^2 - 5x > 0$, factoring first and checking the sign on each interval.",
+  "39": "Split into cases by the sign of $x$. For $x > 0$ replace $|x|$ by $x$, and for $x < 0$ replace it by $-x$, then simplify each fraction. Don't forget what happens at $x = 0$ itself.",
+  "43": "Graph each piece only on its own interval. Draw the line $y = x + 2$ for $x \\le -1$ and the parabola $y = x^2$ for $x > -1$. At the break point $x = -1$, evaluate both formulas to see where the solid dot and the open dot go.",
+  "47": "Solve the equation for $y$: first isolate $(y-1)^2$, then take a square root, which introduces a $\\pm$. The bottom half corresponds to one choice of sign. Also note which $x$-values make the expression under the root valid.",
+  "55": "Let the base side be $x$ and the height $h$. Write the surface area of an open box as one base plus four sides. Then use the volume condition $x^2 h = 2$ to replace $h$, so that only $x$ remains.",
+  "59": "The rate is a step function with three levels separated at \\$10,000 and \\$20,000. For the total tax, apply each rate only to the part of the income that falls inside its bracket, then add the pieces. Do not apply 15% to the whole income."
+ }
+});

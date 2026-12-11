@@ -13,7 +13,8 @@ const TOC = [
           { id: "01_section_1.1_opener",            title: "Opener & Definition" },
           { id: "02_representations_of_functions",  title: "Representations of Functions" },
           { id: "03_domains_vlt_piecewise",         title: "Domains, VLT & Piecewise" },
-          { id: "04_symmetry_monotonicity",         title: "Symmetry & Monotonicity" }
+          { id: "04_symmetry_monotonicity",         title: "Symmetry & Monotonicity" },
+          { id: "05_exercises_1.1",                 title: "Exercises 1.1" }
         ]
       },
       {
@@ -52,6 +53,7 @@ const TOC = [
       {
         title: "1.6 Inverse Functions & Logarithms",
         units: [
+          { id: "19_inverse_functions",             title: "Inverse Functions" },
           { id: "20_logarithmic_functions",         title: "Logarithmic Functions" },
           { id: "21_inverse_trig_functions",        title: "Inverse Trig Functions" },
           { id: "22_exercises_1.6",                 title: "Exercises 1.6" }
@@ -130,12 +132,13 @@ const TOC = [
       {
         title: "Chapter 2 Wrap-up",
         units: [
-          { id: "19_ch2_review_concept_exercises", title: "Concept Check, T/F, Review Exercises" }
+          { id: "19_ch2_review_concept_exercises", title: "Concept Check, T/F, Review Exercises 1–30" },
+          { id: "20_ch2_review_exercises_problems_plus", title: "Review Exercises 31– & Problems Plus" }
         ]
       }
     ]
   }
-];
+].concat(window.CALC_TOC_MORE || []);   // Chapters 3 onward: assets/toc-more.js, written by tools/merge-batch.js
 
 /* Flat list of all units with linkage metadata */
 const FLAT = (() => {

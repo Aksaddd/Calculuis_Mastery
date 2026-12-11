@@ -1,0 +1,744 @@
+// Written by tools/merge-batch.js from tools/notes-index.json: run it again rather than editing this file.
+window.CALC_TOC_MORE = [
+ {
+  "chapter": "Chapter 3 — Differentiation Rules",
+  "sections": [
+   {
+    "title": "3.1 Derivatives of Polynomials and Exponential Functions",
+    "units": [
+     {
+      "id": "ch03/01a_section_3.1_power_rule",
+      "title": "Section 3.1 (Part A): Chapter 3 Opener, the Power Rule, Tangent and Normal Lines"
+     },
+     {
+      "id": "ch03/01b_section_3.1_sum_rules_exponentials",
+      "title": "Section 3.1 (Part B): New Derivatives from Old, Exponential Functions, and the Number e"
+     },
+     {
+      "id": "ch03/01c_exercises_3.1",
+      "title": "Section 3.1 Exercises (1-80) and Applied Project: Building a Better Roller Coaster"
+     }
+    ]
+   },
+   {
+    "title": "3.2 The Product and Quotient Rules",
+    "units": [
+     {
+      "id": "ch03/02a_section_3.2_product_rule",
+      "title": "Section 3.2 — The Product and Quotient Rules (Part A): The Product Rule"
+     },
+     {
+      "id": "ch03/02b_section_3.2_quotient_rule",
+      "title": "Section 3.2 — The Product and Quotient Rules (Part B): The Quotient Rule and the Table of Differentiation Formulas"
+     },
+     {
+      "id": "ch03/02c_section_3.2_exercises",
+      "title": "Section 3.2 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.3 Derivatives of Trigonometric Functions",
+    "units": [
+     {
+      "id": "ch03/03a_section_3.3_sine_derivative",
+      "title": "Section 3.3 — Derivatives of Trigonometric Functions (Part A): The Derivative of Sine"
+     },
+     {
+      "id": "ch03/03b_section_3.3_trig_table_limits",
+      "title": "Section 3.3 — Derivatives of Trigonometric Functions (Part B): The Six Derivatives, Harmonic Motion, and Trigonometric Limits"
+     },
+     {
+      "id": "ch03/03c_exercises_3.3",
+      "title": "Section 3.3 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.4 The Chain Rule",
+    "units": [
+     {
+      "id": "ch03/04a_section_3.4_chain_rule",
+      "title": "Section 3.4 — The Chain Rule (Part A): The Rule, Its Meaning, and the Power Rule Combined with It"
+     },
+     {
+      "id": "ch03/04b_section_3.4_exponentials_longer_chains_proof",
+      "title": "Section 3.4 — The Chain Rule (Part B): Products of Compositions, a^x, Longer Chains, and the Proof"
+     },
+     {
+      "id": "ch03/04c_exercises_3.4",
+      "title": "Section 3.4 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.5 Implicit Differentiation",
+    "units": [
+     {
+      "id": "ch03/05a_section_3.5_implicit_differentiation",
+      "title": "Section 3.5 — Implicit Differentiation (Part A): Curves That Are Not Graphs, the Method, and Examples 1–4"
+     },
+     {
+      "id": "ch03/05b_section_3.5_inverse_trig_derivatives",
+      "title": "Section 3.5 — Implicit Differentiation (Part B): Derivatives of the Inverse Trigonometric Functions"
+     },
+     {
+      "id": "ch03/05c_exercises_3.5",
+      "title": "Section 3.5 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.6 Derivatives of Logarithmic Functions",
+    "units": [
+     {
+      "id": "ch03/06a_section_3.6_log_derivatives",
+      "title": "Section 3.6 — Derivatives of Logarithmic Functions (Part A): log_a x, ln x, the Chain Rule Form, and ln|x|"
+     },
+     {
+      "id": "ch03/06b_section_3.6_logarithmic_differentiation",
+      "title": "Section 3.6 — Derivatives of Logarithmic Functions (Part B): Logarithmic Differentiation, the General Power Rule, and e as a Limit"
+     },
+     {
+      "id": "ch03/06c_exercises_3.6",
+      "title": "Section 3.6 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.7 Rates of Change in the Natural and Social Sciences",
+    "units": [
+     {
+      "id": "ch03/07a_section_3.7_physics_rates",
+      "title": "Section 3.7 — Rates of Change in the Natural and Social Sciences (Part A): Average vs. Instantaneous Rates, and Physics"
+     },
+     {
+      "id": "ch03/07b_section_3.7_chemistry_biology_economics",
+      "title": "Section 3.7 — Rates of Change in the Natural and Social Sciences (Part B): Chemistry, Biology, Economics, and One Idea Behind Them All"
+     },
+     {
+      "id": "ch03/07c_exercises_3.7",
+      "title": "Section 3.7 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.8 Exponential Growth and Decay",
+    "units": [
+     {
+      "id": "ch03/08a_section_3.8_natural_growth_population_decay",
+      "title": "Section 3.8 — Exponential Growth and Decay (Part A): The Law of Natural Growth, Population Growth, and Radioactive Decay"
+     },
+     {
+      "id": "ch03/08b_section_3.8_cooling_continuous_interest",
+      "title": "Section 3.8 — Exponential Growth and Decay (Part B): Newton's Law of Cooling and Continuously Compounded Interest"
+     },
+     {
+      "id": "ch03/08c_exercises_3.8",
+      "title": "Section 3.8 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.9 Related Rates",
+    "units": [
+     {
+      "id": "ch03/09a_section_3.9_balloon_ladder_cone",
+      "title": "Section 3.9 — Related Rates (Part A): The Balloon, the Ladder, the Cone, and the Strategy"
+     },
+     {
+      "id": "ch03/09b_section_3.9_cars_searchlight",
+      "title": "Section 3.9 — Related Rates (Part B): Two Cars and a Searchlight"
+     },
+     {
+      "id": "ch03/09c_exercises_3.9",
+      "title": "Section 3.9 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.10 Linear Approximations and Differentials",
+    "units": [
+     {
+      "id": "ch03/10a_section_3.10_linear_approximations",
+      "title": "Section 3.10 — Linear Approximations and Differentials (Part A): Linearization, Its Accuracy, and Applications to Physics"
+     },
+     {
+      "id": "ch03/10b_section_3.10_differentials",
+      "title": "Section 3.10 — Linear Approximations and Differentials (Part B): Differentials, Δy versus dy, and Error Estimation"
+     },
+     {
+      "id": "ch03/10c_exercises_3.10",
+      "title": "Section 3.10 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "3.11 Hyperbolic Functions",
+    "units": [
+     {
+      "id": "ch03/11a_section_3.11_hyperbolic_functions",
+      "title": "Section 3.11 — Hyperbolic Functions (Part A): Definitions, Graphs, Identities, and Derivatives"
+     },
+     {
+      "id": "ch03/11b_section_3.11_inverse_hyperbolic_functions",
+      "title": "Section 3.11 — Hyperbolic Functions (Part B): Inverse Hyperbolic Functions"
+     },
+     {
+      "id": "ch03/11c_exercises_3.11",
+      "title": "Section 3.11 — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 3 Review",
+    "units": [
+     {
+      "id": "ch03/12a_chapter_3_review_concepts_exercises_1_61",
+      "title": "Chapter 3 Review — Concept Check, True-False Quiz, Exercises 1–61"
+     },
+     {
+      "id": "ch03/12b_chapter_3_review_exercises_62_112",
+      "title": "Chapter 3 Review — Exercises 62–112"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 3 Problems Plus",
+    "units": [
+     {
+      "id": "ch03/13a_problems_plus",
+      "title": "Chapter 3 — Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 4 — Applications of Differentiation",
+  "sections": [
+   {
+    "title": "4.1 Maximum and Minimum Values",
+    "units": [
+     {
+      "id": "ch04/01a_section_4.1_extreme_values",
+      "title": "4.1 Extreme values & EVT"
+     },
+     {
+      "id": "ch04/01b_section_4.1_fermat_closed_interval",
+      "title": "4.1 Fermat & Closed Interval Method"
+     },
+     {
+      "id": "ch04/01c_exercises_4.1",
+      "title": "4.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.2 The Mean Value Theorem",
+    "units": [
+     {
+      "id": "ch04/02a_section_4.2_mean_value_theorem",
+      "title": "4.2 Rolle & the Mean Value Theorem"
+     },
+     {
+      "id": "ch04/02b_exercises_4.2",
+      "title": "4.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.3 How Derivatives Affect the Shape of a Graph",
+    "units": [
+     {
+      "id": "ch04/03a_section_4.3_what_f_prime_says",
+      "title": "4.3 What f′ says about f"
+     },
+     {
+      "id": "ch04/03b_section_4.3_what_f_double_prime_says",
+      "title": "4.3 What f″ says about f"
+     },
+     {
+      "id": "ch04/03c_exercises_4.3",
+      "title": "4.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.4 Indeterminate Forms and l'Hospital's Rule",
+    "units": [
+     {
+      "id": "ch04/04a_section_4.4_lhospital_rule",
+      "title": "4.4 L'Hospital's Rule"
+     },
+     {
+      "id": "ch04/04b_section_4.4_other_indeterminate_forms",
+      "title": "4.4 Products, differences, powers"
+     },
+     {
+      "id": "ch04/04c_exercises_4.4",
+      "title": "4.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.5 Summary of Curve Sketching",
+    "units": [
+     {
+      "id": "ch04/05a_section_4.5_guidelines",
+      "title": "4.5 Curve-sketching guidelines; Examples 1–3"
+     },
+     {
+      "id": "ch04/05b_section_4.5_more_examples_slant_asymptotes",
+      "title": "4.5 Periodic, log sketches; slant asymptotes"
+     },
+     {
+      "id": "ch04/05c_exercises_4.5",
+      "title": "4.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.6 Graphing with Calculus and Calculators",
+    "units": [
+     {
+      "id": "ch04/06a_section_4.6_calculus_and_calculators",
+      "title": "4.6 Calculus and calculators"
+     },
+     {
+      "id": "ch04/06b_section_4.6_families_of_functions",
+      "title": "4.6 Periodic functions and families"
+     },
+     {
+      "id": "ch04/06c_exercises_4.6",
+      "title": "4.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.7 Optimization Problems",
+    "units": [
+     {
+      "id": "ch04/07a_section_4.7_optimization_strategy",
+      "title": "4.7 Optimization: strategy, Examples 1–3"
+     },
+     {
+      "id": "ch04/07b_section_4.7_more_examples_business",
+      "title": "4.7 Examples 4–6, business, can project"
+     },
+     {
+      "id": "ch04/07c_exercises_4.7",
+      "title": "4.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.8 Newton's Method",
+    "units": [
+     {
+      "id": "ch04/08a_section_4.8_newtons_method",
+      "title": "4.8 Newton's Method"
+     },
+     {
+      "id": "ch04/08b_exercises_4.8",
+      "title": "4.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "4.9 Antiderivatives",
+    "units": [
+     {
+      "id": "ch04/09a_section_4.9_antiderivatives",
+      "title": "4.9 Antiderivatives"
+     },
+     {
+      "id": "ch04/09b_exercises_4.9",
+      "title": "4.9 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 4 Review",
+    "units": [
+     {
+      "id": "ch04/10a_review_4_concept_check_true_false",
+      "title": "Review 4: Concept Check & True-False"
+     },
+     {
+      "id": "ch04/10b_review_4_exercises",
+      "title": "Review 4: Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 4 Problems Plus",
+    "units": [
+     {
+      "id": "ch04/11a_problems_plus",
+      "title": "Ch. 4 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 5 — Integrals",
+  "sections": [
+   {
+    "title": "5.1 Areas and Distances",
+    "units": [
+     {
+      "id": "ch05/01a_section_5.1_area_problem",
+      "title": "5.1 The area problem"
+     },
+     {
+      "id": "ch05/01b_section_5.1_general_area_distance",
+      "title": "5.1 General area & distance"
+     },
+     {
+      "id": "ch05/01c_exercises_5.1",
+      "title": "Exercises 5.1"
+     }
+    ]
+   },
+   {
+    "title": "5.2 The Definite Integral",
+    "units": [
+     {
+      "id": "ch05/02a_section_5.2_definite_integral",
+      "title": "5.2 The definite integral"
+     },
+     {
+      "id": "ch05/02b_section_5.2_midpoint_properties",
+      "title": "5.2 Midpoint Rule & properties"
+     },
+     {
+      "id": "ch05/02c_exercises_5.2",
+      "title": "Exercises 5.2"
+     }
+    ]
+   },
+   {
+    "title": "5.3 The Fundamental Theorem of Calculus",
+    "units": [
+     {
+      "id": "ch05/03a_section_5.3_ftc_part1",
+      "title": "5.3 FTC Part 1"
+     },
+     {
+      "id": "ch05/03b_section_5.3_ftc_part2",
+      "title": "5.3 FTC Part 2"
+     },
+     {
+      "id": "ch05/03c_exercises_5.3",
+      "title": "5.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "5.4 Indefinite Integrals and the Net Change Theorem",
+    "units": [
+     {
+      "id": "ch05/04a_section_5.4_indefinite_integrals",
+      "title": "5.4 Indefinite integrals"
+     },
+     {
+      "id": "ch05/04b_section_5.4_net_change_theorem",
+      "title": "5.4 Net Change Theorem"
+     },
+     {
+      "id": "ch05/04c_exercises_5.4",
+      "title": "5.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "5.5 The Substitution Rule",
+    "units": [
+     {
+      "id": "ch05/05a_section_5.5_substitution_rule",
+      "title": "5.5 The Substitution Rule"
+     },
+     {
+      "id": "ch05/05b_section_5.5_definite_symmetry",
+      "title": "5.5 Definite integrals & symmetry"
+     },
+     {
+      "id": "ch05/05c_exercises_5.5",
+      "title": "5.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 5 Review",
+    "units": [
+     {
+      "id": "ch05/06a_chapter_5_review_concepts",
+      "title": "Ch. 5 Review — Concept Check & True-False"
+     },
+     {
+      "id": "ch05/06b_exercises_chapter_5_review",
+      "title": "Ch. 5 Review — Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 5 Problems Plus",
+    "units": [
+     {
+      "id": "ch05/07a_problems_plus",
+      "title": "Ch. 5 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 6 — Applications of Integration",
+  "sections": [
+   {
+    "title": "6.1 Areas between Curves",
+    "units": [
+     {
+      "id": "ch06/01a_areas_between_curves",
+      "title": "6.1 Areas between Curves"
+     },
+     {
+      "id": "ch06/01b_exercises",
+      "title": "6.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "6.2 Volumes",
+    "units": [
+     {
+      "id": "ch06/02a_section_6.2_volumes_disks_washers",
+      "title": "6.2 Volumes: slicing, disks, washers"
+     },
+     {
+      "id": "ch06/02b_section_6.2_cross_sections",
+      "title": "6.2 Washer recipe and other cross-sections"
+     },
+     {
+      "id": "ch06/02c_exercises_6.2",
+      "title": "6.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "6.3 Volumes by Cylindrical Shells",
+    "units": [
+     {
+      "id": "ch06/03a_volumes_cylindrical_shells",
+      "title": "6.3 Cylindrical shells"
+     },
+     {
+      "id": "ch06/03b_exercises",
+      "title": "6.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "6.4 Work",
+    "units": [
+     {
+      "id": "ch06/04a_work",
+      "title": "6.4 Work"
+     },
+     {
+      "id": "ch06/04b_exercises",
+      "title": "6.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "6.5 Average Value of a Function",
+    "units": [
+     {
+      "id": "ch06/05a_average_value_of_a_function",
+      "title": "6.5 Average Value of a Function"
+     },
+     {
+      "id": "ch06/05b_exercises",
+      "title": "6.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 6 Review",
+    "units": [
+     {
+      "id": "ch06/06a_chapter6_review",
+      "title": "Chapter 6 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 6 Problems Plus",
+    "units": [
+     {
+      "id": "ch06/07a_problems_plus",
+      "title": "Ch. 6 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 7 — Techniques of Integration",
+  "sections": [
+   {
+    "title": "7.1 Integration by Parts",
+    "units": [
+     {
+      "id": "ch07/01a_section_7.1_integration_by_parts",
+      "title": "7.1 Integration by Parts: the formula"
+     },
+     {
+      "id": "ch07/01b_section_7.1_definite_reduction",
+      "title": "7.1 Definite integrals & reduction formulas"
+     },
+     {
+      "id": "ch07/01c_exercises_7.1",
+      "title": "7.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.2 Trigonometric Integrals",
+    "units": [
+     {
+      "id": "ch07/02a_powers_of_sine_and_cosine",
+      "title": "7.2 Powers of sine and cosine"
+     },
+     {
+      "id": "ch07/02b_tangent_secant_and_products",
+      "title": "7.2 Tangent, secant, products"
+     },
+     {
+      "id": "ch07/02c_exercises",
+      "title": "7.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.3 Trigonometric Substitution",
+    "units": [
+     {
+      "id": "ch07/03a_trig_substitution_basics",
+      "title": "7.3 Trig substitution: table, Ex. 1–4"
+     },
+     {
+      "id": "ch07/03b_secant_rescaling_completing_square",
+      "title": "7.3 Secant, rescaling, completing square"
+     },
+     {
+      "id": "ch07/03c_exercises",
+      "title": "7.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.4 Partial Fractions",
+    "units": [
+     {
+      "id": "ch07/04a_partial_fractions_linear_factors",
+      "title": "7.4 Partial fractions: linear factors"
+     },
+     {
+      "id": "ch07/04b_quadratic_factors_rationalizing",
+      "title": "7.4 Quadratic factors, rationalizing"
+     },
+     {
+      "id": "ch07/04c_exercises_7.4",
+      "title": "7.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.5 Strategy for Integration",
+    "units": [
+     {
+      "id": "ch07/05a_strategy_for_integration",
+      "title": "7.5 Strategy for Integration"
+     },
+     {
+      "id": "ch07/05b_exercises",
+      "title": "7.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.6 Tables and Computer Algebra Systems",
+    "units": [
+     {
+      "id": "ch07/06a_tables_and_cas",
+      "title": "7.6 Tables and CAS"
+     },
+     {
+      "id": "ch07/06b_exercises_7.6",
+      "title": "7.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.7 Approximate Integration",
+    "units": [
+     {
+      "id": "ch07/07a_trapezoid_midpoint_error_bounds",
+      "title": "7.7 Midpoint & Trapezoidal Rules"
+     },
+     {
+      "id": "ch07/07b_simpsons_rule",
+      "title": "7.7 Simpson's Rule"
+     },
+     {
+      "id": "ch07/07c_exercises_7.7",
+      "title": "7.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "7.8 Improper Integrals",
+    "units": [
+     {
+      "id": "ch07/08a_improper_integrals_infinite_intervals",
+      "title": "7.8 Improper integrals: Type 1"
+     },
+     {
+      "id": "ch07/08b_discontinuous_integrands_comparison",
+      "title": "7.8 Type 2 and comparison"
+     },
+     {
+      "id": "ch07/08c_exercises_7.8",
+      "title": "7.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 7 Review",
+    "units": [
+     {
+      "id": "ch07/09a_review_concepts_true_false",
+      "title": "Ch. 7 Review: Concept Check & True-False"
+     },
+     {
+      "id": "ch07/09b_review_exercises",
+      "title": "Ch. 7 Review: Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 7 Problems Plus",
+    "units": [
+     {
+      "id": "ch07/10a_problems_plus",
+      "title": "Ch. 7 Problems Plus"
+     }
+    ]
+   }
+  ]
+ }
+];
