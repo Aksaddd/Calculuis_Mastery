@@ -30,7 +30,7 @@ Theorem 6 says the whole family $r = \dfrac{ed}{1 + e\cos\theta}$ (with $e$ the 
 
 ```plot
 { "title": "Figure 6 (e ≥ 1) — r = e/(1 + e cos θ) for e = 1, 1.1, 1.4, 4", "width": 520, "height": 380,
-  "xRange": [-5, 2], "yRange": [-4, 4], "xStep": 1, "yStep": 1,
+  "xRange": [-5, 4.5], "yRange": [-4, 4], "xStep": 1, "yStep": 1,
   "curves": [{"polar": "1/(1 + cos(t))", "t": [-2.6, 2.6], "color": "#1f6fb2", "label": "e = 1"},
              {"polar": "1.1/(1 + 1.1*cos(t))", "t": [-2.55, 2.55], "color": "#2e7d32", "label": "e = 1.1"},
              {"polar": "1.1/(1 + 1.1*cos(t))", "t": [2.86, 3.42], "color": "#2e7d32"},
@@ -43,7 +43,7 @@ Theorem 6 says the whole family $r = \dfrac{ed}{1 + e\cos\theta}$ (with $e$ the 
   "annotations": [{"x": 1.05, "y": 3.6, "text": "directrix x = 1", "color": "#888"}] }
 ```
 
-In the second plot all four curves share the focus (origin) and the directrix $x = 1$. The vertex nearest the focus is at $x = \dfrac{e}{1+e}$, which creeps towards the directrix as $e$ grows, while the second branch (on the far side of the directrix) moves in from infinity: for $e = 1.1$ it is far out at $x \approx -11$ and barely visible, for $e = 4$ it is close.
+In the second plot all four curves share the focus (origin) and the directrix $x = 1$. The vertex nearest the focus is at $x = \dfrac{e}{1+e}$, which creeps towards the directrix as $e$ grows, while the second branch (traced with $r<0$, on the far side of the directrix) moves in from infinity: its vertex is at $x = \dfrac{e}{e-1}$, so it is at $x = 11$ (off this window) for $e = 1.1$, at $x = 3.5$ for $e = 1.4$, and at $x \approx 1.33$, hugging the directrix, for $e = 4$. For $e = 1$ there is no second branch at all: it has gone off to infinity, which is one more way to see the parabola as the boundary case.
 
 ---
 

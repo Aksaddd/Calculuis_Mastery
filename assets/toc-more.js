@@ -945,5 +945,126 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 10 — Parametric Equations and Polar Coordinates",
+  "sections": [
+   {
+    "title": "10.1 Curves Defined by Parametric Equations",
+    "units": [
+     {
+      "id": "ch10/01a_section_10.1_parametric_curves",
+      "title": "10.1 Parametric curves (Ex. 1–5)"
+     },
+     {
+      "id": "ch10/01b_section_10.1_cycloid_families",
+      "title": "10.1 Graphing, cycloid, families (Ex. 6–8)"
+     },
+     {
+      "id": "ch10/01c_exercises_10.1",
+      "title": "10.1 Exercises + Lab Project"
+     }
+    ]
+   },
+   {
+    "title": "10.2 Calculus with Parametric Curves",
+    "units": [
+     {
+      "id": "ch10/02a_tangents_and_areas",
+      "title": "10.2 Tangents and areas"
+     },
+     {
+      "id": "ch10/02b_arc_length_and_surface_area",
+      "title": "10.2 Arc length and surface area"
+     },
+     {
+      "id": "ch10/02c_exercises_10.2",
+      "title": "10.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "10.3 Polar Coordinates",
+    "units": [
+     {
+      "id": "ch10/03a_polar_coordinates_and_curves",
+      "title": "10.3 Polar coordinates and curves"
+     },
+     {
+      "id": "ch10/03b_symmetry_tangents_graphing",
+      "title": "10.3 Symmetry, tangents, graphing"
+     },
+     {
+      "id": "ch10/03c_exercises_10.3",
+      "title": "10.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "10.4 Areas and Lengths in Polar Coordinates",
+    "units": [
+     {
+      "id": "ch10/04a_areas_and_lengths_in_polar",
+      "title": "10.4 Polar area and arc length"
+     },
+     {
+      "id": "ch10/04b_exercises_10.4",
+      "title": "10.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "10.5 Conic Sections",
+    "units": [
+     {
+      "id": "ch10/05a_conic_sections",
+      "title": "10.5 Conic sections"
+     },
+     {
+      "id": "ch10/05b_exercises_10.5",
+      "title": "10.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "10.6 Conic Sections in Polar Coordinates",
+    "units": [
+     {
+      "id": "ch10/06a_focus_directrix_and_polar_equations",
+      "title": "10.6 Conics in polar form"
+     },
+     {
+      "id": "ch10/06b_eccentricity_and_keplers_laws",
+      "title": "10.6 Eccentricity and Kepler's Laws"
+     },
+     {
+      "id": "ch10/06c_exercises_10.6",
+      "title": "10.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 10 Review",
+    "units": [
+     {
+      "id": "ch10/07a_chapter_10_review_concepts_and_quiz",
+      "title": "Ch. 10 Review: Concept Check & Quiz"
+     },
+     {
+      "id": "ch10/07b_chapter_10_review_exercises",
+      "title": "Ch. 10 Review: Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 10 Problems Plus",
+    "units": [
+     {
+      "id": "ch10/08a_problems_plus",
+      "title": "Ch. 10 Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];

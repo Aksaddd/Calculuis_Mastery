@@ -476,6 +476,65 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "5": "Make a table of (species 1, species 2) pairs at several times, including each peak and trough, and plot those pairs in the plane with species 1 on the horizontal axis. Which species peaks first tells you the direction in which the loop is traced.",
   "7": "Factor W out of the numerator and R out of the denominator, then move all the W terms to one side and all the R terms to the other. Integrate each side term by term, and exponentiate both sides to turn the logarithms into powers."
  },
+ "ch10/01c_exercises_10.1": {
+  "4": "Make a table at t = -2, -1, 0, 1, 2 first; e^t and e^{-t} change fastest near the ends, so add a few in-between values there. Then join the points in order of increasing t and put an arrow on the curve.",
+  "9": "Squaring x = sqrt(t) gives t directly in terms of x; substitute that into y. Before you sketch, ask which values x can actually take when it is a square root.",
+  "13": "csc t is the reciprocal of sin t, so y can be written in terms of x straight away. Then use the interval 0 < t < pi/2 to decide which piece of that graph is actually traced.",
+  "21": "Divide by 5 and by 2 and use sin^2 + cos^2 = 1 to identify the curve. Then find the starting point and direction at t = -pi, and count how many full periods of length 2pi fit in the interval.",
+  "31": "For (a), check the values at t = 0 and t = 1, then eliminate t to see that the points lie on one line (or note that (x, y) moves by a fixed vector times t). For (b), substitute the two endpoints into the formula from (a).",
+  "33": "Start from x = 2cos t, y = 1 + 2sin t, the counterclockwise version centred at (0, 1). Swapping the sign of one trig term reverses the direction, and the length of the t-interval sets how many times the circle is traced. For (c), find the angle that corresponds to the starting point.",
+  "34": "Scale the unit circle differently in each direction: what multiplier on cos t makes x/a equal cos t, and likewise for y/b? Check your equations by substituting them into x^2/a^2 + y^2/b^2.",
+  "41": "Use right-triangle trigonometry on each circle separately. The point on the outer circle gives P its x-coordinate and the point on the inner circle gives its y-coordinate. Eliminate theta by solving for cos theta and sin theta and adding their squares.",
+  "47": "Since x = t^2 >= 0 and y changes sign when t is replaced by -t, the curve is symmetric about the x-axis. Find where it crosses the x-axis (y = 0) and see how that depends on whether c is positive, zero or negative before you start graphing.",
+  "49": "a and b only stretch the picture horizontally and vertically, so start with a = b = 1 and vary n. Count how many times x oscillates while y makes one full oscillation, and relate that to the number of lobes or crossings you see."
+ },
+ "ch10/02c_exercises_10.2": {
+  "5": "Find the point first by putting t = 1 into both equations. For the slope, differentiate each coordinate with respect to t; writing ln t² as 2 ln t makes dy/dt easier.",
+  "11": "Get dy/dx as (dy/dt)/(dx/dt) and simplify it before going on. Then differentiate that simplified slope with respect to t and divide by dx/dt again. Do not divide d²y/dt² by d²x/dt².",
+  "23": "Find the t-values where dx/dt = 0 and where dy/dt = 0. The points they give (vertical and horizontal tangents) tell you how big the window must be.",
+  "25": "Solve cos t = 0 and sin t cos t = 0 together to find every parameter value that lands on the origin. Then find the slope dy/dx separately at each of those values.",
+  "31": "Write the area as the integral of y dx with dx = −a sin θ dθ. Use the symmetry of the ellipse (one quarter, times 4) and watch which way θ moves as x increases, so the area comes out positive.",
+  "41": "Compute (dx/dt)² + (dy/dt)², factor out the common power of t, and look for a perfect square under the root, or a factor that makes a simple substitution work.",
+  "45": "Use the product rule for both derivatives. When you add their squares, the cross terms cancel and sin² + cos² = 1 does the rest, so the integrand becomes a constant times e^t.",
+  "61": "Use the formula S = ∫2πy ds. Factor (dx/dθ)² + (dy/dθ)² so that sin²θ + cos²θ appears. On [0, π/2] both sin θ and cos θ are nonnegative, so the square root simplifies cleanly, and a substitution u = sin θ finishes the integral.",
+  "65": "The rotation is about the y-axis, so the radius is x: use S = ∫2πx ds. Simplify the arc-length factor to t times a square root, then substitute for the expression inside that root."
+ },
+ "ch10/03c_exercises_10.3": {
+  "11": "Notice that 7π/3 is just π/3 plus a full turn, so the angle range runs from 5π/3 through 0 up to π/3. Draw the two rays first, then keep only the part of the annulus between radii 2 and 3 inside that wedge. Use dashed circles for the strict inequalities.",
+  "17": "Multiply both sides by r so that r sin θ appears, then replace r² with x² + y² and r sin θ with y. Completing the square in y will tell you the center and radius.",
+  "25": "The left side is already r², and 2cx is 2c times r cos θ. Substitute both, then divide by r. Check that dividing by r loses no point: the pole is still on the resulting curve.",
+  "35": "As θ increases, the distance from the pole equals the angle turned, so each full turn adds 2π to the radius. Plot r at θ = 0, π/2, π, 3π/2, 2π and so on, and join them into an outward spiral.",
+  "39": "First graph r = 2cos 4θ against θ in Cartesian axes and find where r = 0. The coefficient 4 is even, so expect the negative-r stretches to produce extra petals rather than retrace old ones. Count the petals that this predicts before you draw.",
+  "49": "Read the graph in quarter-turns: on each interval between zeros of r, note whether r grows or shrinks and which direction θ is facing. Since r never goes negative here, every piece lies in the quadrant of its own angle, and r = 0 at θ = 0, π, 2π means the curve passes through the pole along the horizontal axis.",
+  "55": "For (a), an inner loop needs r = 1 + c sin θ to change sign, so ask for which c the equation sin θ = −1/c has solutions, and then find the θ-interval where r < 0. For (b), look at y = r sin θ near the bottom point θ = 3π/2 (or near the top for negative c) and find when that point stops being a local extreme of y.",
+  "59": "Write dr/dθ = −1/θ² and substitute r and dr/dθ into the slope formula dy/dx = (r′ sin θ + r cos θ)/(r′ cos θ − r sin θ). At θ = π, sin θ = 0, which simplifies things a lot.",
+  "63": "Write x = 3cos²θ and y = 3 sin θ cos θ, then rewrite both with double-angle identities before differentiating. Set dy/dθ = 0 for horizontal tangents and dx/dθ = 0 for vertical ones, and remember that θ and θ + π give the same points on this circle.",
+  "69": "Multiply through by r to get r² = a·r sin θ + b·r cos θ, then convert to x and y. Completing the square in both x and y gives a circle; read off its center and radius."
+ },
+ "ch10/04b_exercises_10.4": {
+  "7": "The shaded right half is swept by the ray as θ runs from −π/2 to π/2. Square 4 + 3 sin θ, and replace sin²θ with the half-angle identity before you integrate.",
+  "11": "r² = 4 cos 2θ is real only where cos 2θ ≥ 0, so do not integrate over [0, 2π]. Find the area of one loop, for example over −π/4 ≤ θ ≤ π/4, and use symmetry for the rest. Formula 4 already contains r², so you never need to take a square root.",
+  "21": "The inner loop begins and ends at the pole, so start by solving 1 + 2 sin θ = 0. Those two angles are the limits for ½r².",
+  "27": "Set 3 cos θ = 1 + cos θ to find the angles where the circle leaves the cardioid. Then integrate ½[(outer)² − (inner)²] between them, using symmetry about the polar axis.",
+  "31": "Sketch both four-leaved roses. The common region is made of identical small pieces, and in each piece the boundary switches from one rose to the other where sin 2θ = cos 2θ. Find the area of one half-piece and multiply by the number of copies.",
+  "41": "Solve sin θ = sin 2θ by writing sin 2θ = 2 sin θ cos θ and factoring. Then check the pole separately, because each curve can pass through it at a different angle.",
+  "47": "With r = θ², the expression under the root, r² + (dr/dθ)², factors as θ²(θ² + 4). On this interval θ ≥ 0, so take θ out of the root and finish with the substitution u = θ² + 4."
+ },
+ "ch10/05b_exercises_10.5": {
+  "5": "Compare with x² = 4py after shifting: the vertex is where both brackets vanish. Set 4p equal to 8 to get the distance from the vertex to the focus, and measure it in the direction the parabola opens.",
+  "15": "Complete the square in x only (factor the 9 out of the x-terms first), then divide by the constant so the right side is 1. The larger denominator tells you whether the major axis is vertical or horizontal.",
+  "19": "The positive term is the x-term, so the branches open left and right with a² = 144 and b² = 25. For a hyperbola the foci use c² = a² + b², and the asymptotes come from replacing the 1 by 0.",
+  "27": "Move everything to one side and note that x² and y² now carry the same sign, so expect an ellipse. Complete the square in y (factor out the 2 first) and divide to get 1 on the right.",
+  "33": "The vertex lies halfway between the focus and the directrix, and the axis is horizontal because the directrix is vertical. Decide the sign of p from which side of the vertex the focus is on, then use the shifted form of y² = 4px.",
+  "37": "Foci and vertices are both on the x-axis and symmetric about the origin, so the center is (0, 0) and you can read c and a straight off. Get b² from the ellipse relation c² = a² − b².",
+  "47": "The vertices give a and tell you the branches open left and right, so the asymptotes have slope ±b/a. Set that slope equal to 2 to find b."
+ },
+ "ch10/06c_exercises_10.6": {
+  "3": "A vertical directrix to the left of the focus tells you which of the four forms in Theorem 6 to use (cosine, minus sign). Then the only numbers you need are e and the focus-to-directrix distance d.",
+  "13": "Divide the numerator and denominator by 6 so the denominator starts with 1. Then read e off the coefficient of cos θ, and get d from the fact that the new numerator equals ed.",
+  "21": "Follow the proof of Theorem 1, but with the directrix on the left. The distance from P(r, θ) to the line x = −d is now d + r cos θ. Set r = e times that distance and solve for r.",
+  "27": "Halve the major axis to get the semimajor axis a, then substitute a and e into Equation 7. The comet is farthest from the sun at aphelion, so use the aphelion formula from (8)."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",
