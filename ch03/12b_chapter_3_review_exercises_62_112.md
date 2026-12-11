@@ -202,6 +202,17 @@ $$C(x) = 920 + 2x - 0.02x^2 + 0.00007x^3$$
 
 > **Figure (Exercise 100) — The waterskier and the ramp.** A drawing (not a graph): a waterskier on the left, towed by a rope from the right, skims across light-blue water towards a wedge-shaped ramp. The ramp is a right triangle in profile, rising from left to right; its horizontal base is marked **15 ft** and its vertical back edge, at the right, is marked **4 ft**. She will leave the ramp at the top of the 4-ft edge.
 
+*Schematic of the ramp profile only (the skier and water are omitted): a right triangle with a 15-ft horizontal run and a 4-ft vertical rise, so its slope is $\tfrac{4}{15}$.*
+
+```plot
+{ "title": "Exercise 100 — ramp profile (schematic)", "width": 460, "height": 220,
+  "xRange": [-2, 18], "yRange": [-1, 6], "xStep": 5, "yStep": 1,
+  "fills": [{"polygon": [[0, 0], [15, 0], [15, 4]], "color": "#999"}],
+  "curves": [{"data": [[0, 0], [15, 4]], "mode": "line", "color": "#555", "width": 2}],
+  "points": [{"x": 15, "y": 4, "label": "takeoff point"}],
+  "annotations": [{"x": 7.5, "y": -0.6, "text": "15 ft"}, {"x": 16.3, "y": 2, "text": "4 ft"}] }
+```
+
 **101.** The angle of elevation of the sun is decreasing at a rate of 0.25 rad/h. How fast is the shadow cast by a 400-ft-tall building increasing when the angle of elevation of the sun is $\pi/6$?
 
 **Notes.** Section 3.9's strategy: draw and label, name the quantities that change with time, write the one equation that links them, differentiate with respect to $t$, and only then substitute the instant's numbers.
