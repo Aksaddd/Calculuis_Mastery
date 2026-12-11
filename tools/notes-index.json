@@ -4915,5 +4915,420 @@
    }
   ],
   "hints": []
+ },
+ "15.1": {
+  "units": [
+   {
+    "id": "ch15/01a_section_15.1_volumes_double_integrals",
+    "title": "15.1 Volumes and the double integral"
+   },
+   {
+    "id": "ch15/01b_section_15.1_midpoint_average_properties",
+    "title": "15.1 Midpoint Rule, average value, properties"
+   },
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "title": "15.1 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "exercise": "1",
+    "text": "With m = 3 and n = 2, the x-cuts fall at 2, 4, 6 and the y-cuts at 2, 4, so each subrectangle has area 4. List the six upper right corners in a small table and evaluate xy at each before you add anything."
+   },
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "exercise": "7",
+    "text": "Ask how f changes as x and y increase: the quantity 52 − x² − y² goes down as either variable goes up. So on each subrectangle, which corner gives the tallest column and which gives the shortest?"
+   },
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "exercise": "9",
+    "text": "The centers of the four 2-by-2 squares are (1, 1), (3, 1), (1, 3) and (3, 3). Estimate f at each by seeing which two contours it falls between, and remember that ΔA = 4. For part (b), divide by the area of R."
+   },
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "exercise": "13",
+    "text": "Sketch z = 4 − 2y over the unit square. The height depends only on y, so every cross-section parallel to the yz-plane is the same trapezoid. Find its area and multiply by the length of the solid in the x-direction."
+   },
+   {
+    "id": "ch15/01c_exercises_15.1",
+    "exercise": "17",
+    "text": "Go back to Definition 5. Every term of a Riemann sum for a constant function is k ΔA, whatever sample point you choose, so the double sum is k times the sum of all the subrectangle areas. What is that total area?"
+   }
+  ]
+ },
+ "15.2": {
+  "units": [
+   {
+    "id": "ch15/02a_section_15.2_iterated_integrals",
+    "title": "15.2 Iterated integrals & Fubini"
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "title": "15.2 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "3",
+    "text": "Work from the inside out: in the inner integral y is a constant, so 1 + 4xy is just a linear polynomial in x. Evaluate it at x = 0 and x = 1, then integrate the resulting function of y."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "9",
+    "text": "Split the integrand into x/y and y/x. Each piece is a product of a function of x and a function of y, so by Equation 5 each double integral becomes a product of two single integrals (logarithms will appear from 1/x and 1/y)."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "17",
+    "text": "The integrand factors as [x/(x^2 + 1)] times y^2, and the region is a rectangle, so write the double integral as a product of an x-integral and a y-integral. The x-integral yields to the substitution u = x^2 + 1."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "19",
+    "text": "Integrate with respect to y first: with x fixed, x sin(x + y) antidifferentiates to -x cos(x + y) at once. The outer x-integral then needs integration by parts."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "23",
+    "text": "The integrand is the height of the solid, so the top is the plane z = 4 - x - 2y and the base is the unit square in the xy-plane. Find the plane's height at the four corners of the square to see how it tilts."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "27",
+    "text": "Solve the equation for z to get the top surface z = 1 - x^2/4 - y^2/9, and check it stays nonnegative on the rectangle. The volume is the double integral of that height over [-1, 1] x [-2, 2], done in either order."
+   },
+   {
+    "id": "ch15/02b_exercises_15.2",
+    "exercise": "35",
+    "text": "First read off the rectangle from the vertices: R = [-1, 1] x [0, 5], with area 10. The average value is the double integral of x^2 y over R divided by that area, and the integrand is separable."
+   }
+  ]
+ },
+ "15.3": {
+  "units": [
+   {
+    "id": "ch15/03a_section_15.3_general_regions",
+    "title": "15.3 Double integrals over general regions"
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "title": "15.3 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "5",
+    "text": "The inner variable is r, and the integrand does not involve r at all, so the inner integral just multiplies by the length of the r-interval. What is left is a single integral in theta that a substitution u = sin(theta) handles."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "13",
+    "text": "Sketch the region: it lies under y = x^2 between x = 0 and x = 1. Integrating in y first gives an antiderivative of cos y evaluated at y = x^2, and the factor x already in the integrand sets up a substitution for the outer integral."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "17",
+    "text": "Before integrating anything, look at symmetry: the disk is symmetric about both axes, and the integrand is a sum of terms that are odd in x or odd in y. Decide what each term contributes over the whole disk."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "21",
+    "text": "Plot the three vertices and find the equation of the slanted edge through (4, 1) and (1, 2). Describing the triangle with horizontal arrows (x from 1 to that edge, y from 1 to 2) gives a single iterated integral."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "43",
+    "text": "Draw the region under y = ln x for 1 <= x <= 2. To integrate in x first, solve the curve for x in terms of y and note that y runs from 0 up to the largest value of ln x on the interval; a horizontal arrow starts on the curve and ends on the line x = 2."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "45",
+    "text": "As written, the inner integral needs an antiderivative of e^(x^2), which does not exist in elementary terms. Sketch the triangle described by the limits and describe it with x on the outside; the inner integral then produces a factor that makes a substitution possible."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "51",
+    "text": "Do not try to treat D as one region. Split it into its four corner triangles (or use symmetry: x^2 is even, and the four pieces are mirror images), and describe each triangle as a type I region using the diamond's edge lines."
+   },
+   {
+    "id": "ch15/03b_exercises_15.3",
+    "exercise": "58",
+    "text": "Draw each piece from its limits: the first is bounded by x = 0 and x = 2y for 0 <= y <= 1, the second by x = 0 and x = 3 - y for 1 <= y <= 3. Together they form one triangle; find its vertices, then describe it with vertical arrows."
+   }
+  ]
+ },
+ "15.4": {
+  "units": [
+   {
+    "id": "ch15/04a_section_15.4_polar_double_integrals",
+    "title": "15.4 Double Integrals in Polar Coordinates"
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "title": "15.4 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "1",
+    "text": "The boundary is one circle plus parts of two axes, so polar is the natural choice. Read off the radius range, then trace the angle counterclockwise from the positive x-axis to the point where the shading stops."
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "11",
+    "text": "Squaring x = √(4 − y²) shows the boundary is the right half of a circle of radius 2. The region is a half-disk with θ running from −π/2 to π/2. Once you have the extra factor r, the substitution u = r² makes the inner integral elementary."
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "13",
+    "text": "In the first quadrant, arctan(y/x) is the polar angle θ itself. The condition 0 ≤ y ≤ x becomes 0 ≤ θ ≤ π/4, so the integrand is just θ·r over a polar rectangle."
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "15",
+    "text": "Solve cos 3θ = 0 to find two consecutive angles where the curve passes through the origin with cos 3θ ≥ 0 between them. That gives one petal, with r running from 0 to cos 3θ."
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "25",
+    "text": "Set the cone and the sphere equal to find where they meet. This gives a circle whose radius bounds the shadow disk in the xy-plane. The height of the solid is the sphere's top minus the cone, both written in terms of r."
+   },
+   {
+    "id": "ch15/04b_exercises_15.4",
+    "exercise": "35",
+    "text": "Sketch the three pieces together. They fit into one part of a ring between two circles centered at the origin, cut off by the x-axis and one line through the origin. Identify those two radii and two angles."
+   }
+  ]
+ },
+ "15.5": {
+  "units": [
+   {
+    "id": "ch15/05a_section_15.5_mass_moments_inertia",
+    "title": "15.5 Mass, moments, inertia"
+   },
+   {
+    "id": "ch15/05b_section_15.5_probability_expected_values",
+    "title": "15.5 Probability & expected values"
+   },
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "title": "15.5 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "exercise": "1",
+    "text": "Use Q = ∬ σ dA on a rectangle, so the limits are constants: integrate 2xy + y² in y from 0 to 2 first, holding x fixed, then integrate in x from 1 to 3."
+   },
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "exercise": "5",
+    "text": "Sketch the triangle. The right-hand boundary changes at y = 1, so either split it into two type I pieces at x = 2, or describe it as type II with x running from 0 to the two slanted lines written as functions of y."
+   },
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "exercise": "15",
+    "text": "Put the right-angle vertex at the origin and the two equal sides on the axes, so the density is K(x² + y²) and the hypotenuse is x + y = a. The setup is symmetric in x and y, so once you have x̄ you also have ȳ."
+   },
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "exercise": "27",
+    "text": "Find C from the condition that the integral of f over the rectangle [0,1] × [0,2] equals 1. For (c), draw the line x + y = 1 inside that rectangle; the region below it is a triangle, so the inner limit depends on the outer variable."
+   },
+   {
+    "id": "ch15/05c_exercises_15.5",
+    "exercise": "29",
+    "text": "f factors as (0.5e^(−0.5x))(0.2e^(−0.2y)), which is a product of two exponential densities, so X and Y are independent. Each probability and each expected value then becomes a single-variable integral you already know how to do."
+   }
+  ]
+ },
+ "15.6": {
+  "units": [
+   {
+    "id": "ch15/06a_section_15.6_triple_integrals",
+    "title": "15.6 Triple Integrals"
+   },
+   {
+    "id": "ch15/06b_section_15.6_applications",
+    "title": "15.6 Applications of Triple Integrals"
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "title": "15.6 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "11",
+    "text": "The solid is type 1: the floor is z = 0 and the roof is z = 1 + x + y. Describe the shadow in the xy-plane as 0 ≤ x ≤ 1, 0 ≤ y ≤ √x, so the z-integral comes first and simply multiplies 6xy by the column height."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "19",
+    "text": "Find where the plane 2x + y + z = 4 meets each axis to get the vertices. Then integrate dz from 0 up to 4 − 2x − y over the triangle in the xy-plane bounded by the axes and the line 2x + y = 4."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "23",
+    "text": "Use the first-octant part of the cylinder to give z from 0 to √(1 − y²). The shadow in the xy-plane is the triangle between y = 0, y = x and x = 1, and for each x the variable y runs from 0 to x."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "27",
+    "text": "Read the limits from the outside in: the outer two describe a triangle in the xz-plane, bounded by z = 0, x = 0 and z = 1 − x. Over that triangle y rises from 0 to the plane y = 2 − 2z, so picture a solid of type 3."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "35",
+    "text": "Write the region as a set of inequalities: 0 ≤ z ≤ y ≤ x ≤ 1. Every one of the other orders is just a different way of reading off that chain, so sketch the shadow on each coordinate plane before writing the limits."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "39",
+    "text": "Both the cube and the density stay the same when you swap the variables, so the centre of mass has equal coordinates. On a box the integral of x² + y² + z² splits into three single-variable pieces."
+   },
+   {
+    "id": "ch15/06c_exercises_15.6",
+    "exercise": "51",
+    "text": "The volume of the cube is L³. Because xyz is a product of one-variable functions and the region is a box, the triple integral factors into three copies of the integral of t from 0 to L."
+   }
+  ]
+ },
+ "15.7": {
+  "units": [
+   {
+    "id": "ch15/07a_section_15.7_cylindrical_coordinates",
+    "title": "15.7 Cylindrical coordinates"
+   },
+   {
+    "id": "ch15/07b_exercises_15.7",
+    "title": "15.7 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/07b_exercises_15.7",
+    "exercise": "3",
+    "text": "Get r from r^2 = x^2 + y^2 first. Then, before you pick θ from tan θ = y/x, find which quadrant the point (x, y) is in, because arctan alone can give you an angle in the wrong quadrant."
+   },
+   {
+    "id": "ch15/07b_exercises_15.7",
+    "exercise": "9",
+    "text": "Wherever x^2 + y^2 appears, replace it with r^2, and replace a lone y with r sin θ. In part (b), once you have substituted, divide out a common factor of r."
+   },
+   {
+    "id": "ch15/07b_exercises_15.7",
+    "exercise": "17",
+    "text": "The cylinder becomes r = 4 and the integrand becomes r. Don't forget the extra factor r in dV. All the limits are constants, so the integral splits into a product of three one-variable integrals."
+   },
+   {
+    "id": "ch15/07b_exercises_15.7",
+    "exercise": "21",
+    "text": "Write the cone as z = 2r (take the upper half, since z ≥ 0). That makes the z-limits 0 to 2r. Then turn x^2 into r^2 cos^2 θ, include the Jacobian r, and use a half-angle identity for the θ-integral."
+   }
+  ]
+ },
+ "15.8": {
+  "units": [
+   {
+    "id": "ch15/08a_section_15.8_spherical_coordinates",
+    "title": "15.8 Spherical coordinates"
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "title": "15.8 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "1",
+    "text": "Read each triple as (rho, theta, phi) and substitute into x = rho sin(phi) cos(theta), y = rho sin(phi) sin(theta), z = rho cos(phi). Check your result: x^2 + y^2 + z^2 should equal rho^2."
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "5",
+    "text": "Fixing phi fixes the angle every point makes with the positive z-axis, while rho and theta are free. Ask which surface through the origin consists of all rays at one fixed angle from an axis, and which way it opens since pi/3 < pi/2."
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "17",
+    "text": "Read the solid off the limits first: rho up to 3 is a ball, theta from 0 to pi/2 keeps one quarter around the z-axis, and phi up to pi/6 keeps a narrow cone about the positive z-axis. All limits are constant, so the integral splits into a product of three one-variable integrals."
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "21",
+    "text": "Replace x^2 + y^2 + z^2 by rho^2, so the integrand becomes rho^4, and describe the ball with constant limits 0 <= rho <= 5, 0 <= theta <= 2pi, 0 <= phi <= pi. Do not forget the rho^2 sin(phi) from dV before splitting into three single integrals."
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "30",
+    "text": "Translate each boundary: the sphere is rho = 2, the cone z = sqrt(x^2 + y^2) is phi = pi/4, and the xy-plane is phi = pi/2. 'Below the cone and above the plane' means phi runs between those two values."
+   },
+   {
+    "id": "ch15/08b_exercises_15.8",
+    "exercise": "35",
+    "text": "In spherical coordinates the region is 0 <= rho <= 1, 0 <= phi <= pi/4, with theta going all the way around. Symmetry about the z-axis puts the centroid on that axis, so you only need the moment integral of z = rho cos(phi) divided by the volume."
+   }
+  ]
+ },
+ "15.9": {
+  "units": [
+   {
+    "id": "ch15/09a_section_15.9_transformations_jacobian",
+    "title": "15.9 Transformations and the Jacobian"
+   },
+   {
+    "id": "ch15/09b_section_15.9_change_of_variables_examples",
+    "title": "15.9 Change of variables: examples, triple integrals"
+   },
+   {
+    "id": "ch15/09c_exercises_15.9",
+    "title": "15.9 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch15/09c_exercises_15.9",
+    "exercise": "7",
+    "text": "The map is linear, so it sends the rectangle to a parallelogram. Map the four corners (0,0), (3,0), (3,2), (0,2) and join them in the same order."
+   },
+   {
+    "id": "ch15/09c_exercises_15.9",
+    "exercise": "13",
+    "text": "Substitute x = 2u, y = 3v into the ellipse equation: it becomes the unit circle u² + v² = 1. Find the (constant) Jacobian, then use polar coordinates in the uv-plane."
+   },
+   {
+    "id": "ch15/09c_exercises_15.9",
+    "exercise": "21",
+    "text": "Copy Example 3: let u = y − x and v = y + x. The four sides of the trapezoid then become u = ±v and v = 1, v = 2, and you should integrate in u first."
+   }
+  ]
+ },
+ "15R": {
+  "units": [
+   {
+    "id": "ch15/10a_chapter_15_review",
+    "title": "Chapter 15 Review"
+   }
+  ],
+  "hints": []
+ },
+ "15P": {
+  "units": [
+   {
+    "id": "ch15/11a_problems_plus",
+    "title": "Ch. 15 Problems Plus"
+   }
+  ],
+  "hints": []
  }
 }

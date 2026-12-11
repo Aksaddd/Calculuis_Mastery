@@ -1615,5 +1615,161 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 15 — Multiple Integrals",
+  "sections": [
+   {
+    "title": "15.1 Double Integrals over Rectangles",
+    "units": [
+     {
+      "id": "ch15/01a_section_15.1_volumes_double_integrals",
+      "title": "15.1 Volumes and the double integral"
+     },
+     {
+      "id": "ch15/01b_section_15.1_midpoint_average_properties",
+      "title": "15.1 Midpoint Rule, average value, properties"
+     },
+     {
+      "id": "ch15/01c_exercises_15.1",
+      "title": "15.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.2 Iterated Integrals",
+    "units": [
+     {
+      "id": "ch15/02a_section_15.2_iterated_integrals",
+      "title": "15.2 Iterated integrals & Fubini"
+     },
+     {
+      "id": "ch15/02b_exercises_15.2",
+      "title": "15.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.3 Double Integrals over General Regions",
+    "units": [
+     {
+      "id": "ch15/03a_section_15.3_general_regions",
+      "title": "15.3 Double integrals over general regions"
+     },
+     {
+      "id": "ch15/03b_exercises_15.3",
+      "title": "15.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.4 Double Integrals in Polar Coordinates",
+    "units": [
+     {
+      "id": "ch15/04a_section_15.4_polar_double_integrals",
+      "title": "15.4 Double Integrals in Polar Coordinates"
+     },
+     {
+      "id": "ch15/04b_exercises_15.4",
+      "title": "15.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.5 Applications of Double Integrals",
+    "units": [
+     {
+      "id": "ch15/05a_section_15.5_mass_moments_inertia",
+      "title": "15.5 Mass, moments, inertia"
+     },
+     {
+      "id": "ch15/05b_section_15.5_probability_expected_values",
+      "title": "15.5 Probability & expected values"
+     },
+     {
+      "id": "ch15/05c_exercises_15.5",
+      "title": "15.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.6 Triple Integrals",
+    "units": [
+     {
+      "id": "ch15/06a_section_15.6_triple_integrals",
+      "title": "15.6 Triple Integrals"
+     },
+     {
+      "id": "ch15/06b_section_15.6_applications",
+      "title": "15.6 Applications of Triple Integrals"
+     },
+     {
+      "id": "ch15/06c_exercises_15.6",
+      "title": "15.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.7 Triple Integrals in Cylindrical Coordinates",
+    "units": [
+     {
+      "id": "ch15/07a_section_15.7_cylindrical_coordinates",
+      "title": "15.7 Cylindrical coordinates"
+     },
+     {
+      "id": "ch15/07b_exercises_15.7",
+      "title": "15.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.8 Triple Integrals in Spherical Coordinates",
+    "units": [
+     {
+      "id": "ch15/08a_section_15.8_spherical_coordinates",
+      "title": "15.8 Spherical coordinates"
+     },
+     {
+      "id": "ch15/08b_exercises_15.8",
+      "title": "15.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "15.9 Change of Variables",
+    "units": [
+     {
+      "id": "ch15/09a_section_15.9_transformations_jacobian",
+      "title": "15.9 Transformations and the Jacobian"
+     },
+     {
+      "id": "ch15/09b_section_15.9_change_of_variables_examples",
+      "title": "15.9 Change of variables: examples, triple integrals"
+     },
+     {
+      "id": "ch15/09c_exercises_15.9",
+      "title": "15.9 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 15 Review",
+    "units": [
+     {
+      "id": "ch15/10a_chapter_15_review",
+      "title": "Chapter 15 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 15 Problems Plus",
+    "units": [
+     {
+      "id": "ch15/11a_problems_plus",
+      "title": "Ch. 15 Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];
