@@ -76,7 +76,7 @@
 
 **3.** Figure 1 was recorded by an instrument operated by the California Department of Mines and Geology at the University Hospital of the University of Southern California in Los Angeles. Use it to estimate the range of the vertical ground acceleration function at USC during the Northridge earthquake.
 
-*(Figure 1 is the seismograph trace drawn in the Section 1.1 opener: acceleration $a$ in cm/s² against time $t$ in seconds, oscillating with peaks near $+100$ and troughs near $-50$. The range is read off the vertical extent of the trace.)*
+*(Figure 1 is the seismograph trace drawn in the Section 1.1 opener: acceleration $a$ in cm/s² against time $t$ in seconds, oscillating wildly between about $t = 5$ and $t = 30$ s. The tallest spike climbs above the $100$ gridline and the deepest troughs fall well below the $-50$ gridline, so read the extremes carefully; the range is the vertical extent of the whole trace.)*
 
 **4.** In this section we discussed examples of ordinary, everyday functions: Population is a function of time, postage cost is a function of weight, water temperature is a function of time. Give three other examples of functions from everyday life that are described verbally. What can you say about the domain and range of each of your functions? If possible, sketch a rough graph of each function.
 
@@ -135,9 +135,13 @@
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"piecewise": [
-      {"fn": "x + 0.25*(x+3)*(-2-x)", "domain": [-3, -2], "endpoints": ["closed", "open"]},
-      {"fn": "3 - 0.3265*(x-1.5)*(x-1.5)", "domain": [-2, 2], "endpoints": ["closed", "closed"]}
-    ], "color": "#b04a2f", "width": 2.2}
+      {"fn": "x + 0.25*(x+3)*(-2-x)", "domain": [-3, -2], "endpoints": ["closed", "open"]}
+    ], "color": "#b04a2f", "width": 2.2},
+    {"data": [[-2,-1],[-1.75,-0.35],[-1.5,0.15],[-1.25,0.6],[-1,1],[-0.5,1.6],[0,2.05],[0.5,2.5],[1,2.82],[1.5,3],[1.75,2.92],[2,2.62]], "mode": "line", "color": "#b04a2f", "width": 2.2}
+  ],
+  "points": [
+    {"x": -2, "y": -1, "style": "filled", "color": "#b04a2f"},
+    {"x": 2, "y": 2.62, "style": "filled", "color": "#b04a2f"}
   ],
   "caption": "At x = −2 the open dot (−2, −2) is excluded and the solid dot (−2, −1) is included."
 }

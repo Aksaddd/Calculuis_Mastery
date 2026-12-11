@@ -297,7 +297,7 @@ If we put $a = e$ and, therefore, $f'(0) = 1$ in Equation 4, it becomes the foll
 
 Thus the exponential function $f(x) = e^x$ has the property that it is its own derivative. The geometrical significance of this fact is that the slope of a tangent line to the curve $y = e^x$ is equal to the $y$-coordinate of the point (see Figure 7).
 
-**Why $e$ is "natural".** For a general base, $\frac{d}{dx}(a^x) = (\text{const})\cdot a^x$ with an ugly constant. Base $e$ is the unique base making the constant $1$. That is the same reason $e$ appears in continuous compounding: $\left(1 + \frac{r}{n}\right)^{n} \to e^{r}$ (Section 3.6), in the normal density $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$, and in every solution of a linear differential equation. **Trap:** $\frac{d}{dx}(e^x) = e^x$, *not* $xe^{x-1}$. The Power Rule is for a variable base and constant exponent ($x^n$); here the base is constant and the exponent is variable. Exercise 1(b) contrasts $e^x$ with $x^e$ exactly on this point.
+**Why $e$ is "natural".** For a general base, $\frac{d}{dx}(a^x) = (\text{const})\cdot a^x$ with an ugly constant. Base $e$ is the unique base making the constant $1$. That is the same reason $e$ appears in continuous compounding: $\left(1 + \frac{r}{n}\right)^{n} \to e^{r}$ (Sections 3.6 and 3.8), in the normal density $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$, and in every solution of a linear differential equation. **Trap:** $\frac{d}{dx}(e^x) = e^x$, *not* $xe^{x-1}$. The Power Rule is for a variable base and constant exponent ($x^n$); here the base is constant and the exponent is variable. Exercise 2(b) contrasts $e^x$ with $x^e$ exactly on this point.
 
 ### Example 8 — $f(x) = e^x - x$: first and second derivatives
 

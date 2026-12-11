@@ -184,22 +184,20 @@ $$\lim_{h \to 0}\frac{(2 + h)^6 - 64}{h} = f'(a)$$
 
 **47.** The graph of $f$ is shown. State, with reasons, the numbers at which $f$ is not differentiable.
 
-*[Graph: $x$-axis marked at $-1, 0, 2, 4, 6$ with unit tick marks extending left to about $-5.5$. From the far left, an increasing arc crosses the $x$-axis near $-4.8$ and ends at an open circle above the axis at $x = -4$; a filled dot sits on the axis at $(-4, 0)$; a second branch starts at an open circle below the axis at $x = -4$ and rises through about $(-2, 0)$ to a sharp corner near $(-1, 1.9)$; the curve dips to a minimum at about $(0, 0.9)$, then climbs toward $+\infty$ as $x \to 2^-$ (vertical asymptote). To the right of $2$ it comes down from $+\infty$, crosses the axis near $2.7$, reaches a minimum near $(4, -2)$, rises to cross the axis at $x = 5$ with a vertical tangent, and levels off near $(6, 2.4)$.]*
+*[Graph: $x$-axis marked at $-1, 0, 2, 4, 6$ with unit tick marks extending left to about $-6$. From the far left, an increasing arc crosses the $x$-axis near $-4.8$ and ends at an open circle above the axis at $x = -4$; a filled dot sits on the axis at $(-4, 0)$; a second branch starts at an open circle below the axis at $x = -4$ and rises through about $(-2, 0)$ to a sharp corner near $(-1, 1.9)$; the curve dips to a minimum at about $(0, 0.9)$, then climbs toward $+\infty$ as $x \to 2^-$ (vertical asymptote). To the right of $2$ it comes down from $+\infty$, crosses the axis near $2.6$, reaches a minimum near $(4, -2.1)$, rises to cross the axis at $x = 5$ with a vertical tangent, and levels off near $(6, 2.5)$.]*
 
 ```plot
 {
   "title": "Exercise 47 — representative graph of f",
   "width": 520, "height": 320,
-  "xRange": [-6, 6.5], "yRange": [-3, 4],
+  "xRange": [-6.2, 6.5], "yRange": [-3, 4],
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"piecewise": [
-      {"fn": "1.3*sin(1.9*(x + 4.8))", "domain": [-5.6, -4], "endpoints": ["closed", "open"]},
-      {"fn": "0.4333*(x + 4)^2 - 0.2667*(x + 4) - 1.2", "domain": [-4, -1], "endpoints": ["open", "closed"]},
-      {"fn": "0.9 + x*x + 0.3*x*x/(2 - x)", "domain": [-1, 1.93], "endpoints": ["closed", "open"]},
-      {"fn": "0.6/(x - 2)^2 - 0.0667 + 2*cbrt(x - 5)", "domain": [2.35, 6], "endpoints": ["open", "closed"]}
-    ], "color": "#c2185b", "width": 2.2}
+    {"fn": "1.3*sin(1.9*(x + 4.8))", "domain": [-5.9, -4], "color": "#c2185b", "width": 2.2},
+    {"fn": "0.4667*(x + 4)^2 - 0.3333*(x + 4) - 1.2", "domain": [-4, -1], "color": "#c2185b", "width": 2.2},
+    {"fn": "0.9 + x*x + 0.3*x*x/(2 - x)", "domain": [-1, 1.97], "color": "#c2185b", "width": 2.2},
+    {"fn": "3.467/(x - 2) - 1.156 + 2.6*cbrt(x - 5)", "domain": [2.2, 6], "color": "#c2185b", "width": 2.2}
   ],
   "points": [
     {"x": -4, "y": 1.3, "style": "open"},
@@ -239,7 +237,7 @@ $$\lim_{h \to 0}\frac{(2 + h)^6 - 64}{h} = f'(a)$$
     {"fn": "(24*x*x - 16)/(2 + x*x)^3", "color": "#1aa3d9", "width": 2, "label": "b"},
     {"fn": "-8*x/(2 + x*x)^2", "color": "#f08c1a", "width": 2, "label": "c"}
   ],
-  "caption": "Here f(x) = 4/(2 + x²): a = f, c = f′ (zero where a peaks), b = f″ (zero where c peaks, negative where a is concave down)."
+  "caption": "Representative curves with the shapes and labels of the book's figure (built from 4/(2 + x²) and its first two derivatives). Deciding which label is f, f′ and f″ is the exercise."
 }
 ```
 
@@ -401,21 +399,21 @@ The following problems are meant to test and challenge your problem-solving skil
 
 ```plot
 {
-  "title": "Figure for Problem 4 — one position of P (P = (1, 1), so Q = (0, 1))",
+  "title": "Figure for Problem 4 — one position of P, with P = (0.8, 0.64)",
   "width": 400, "height": 320,
   "xRange": [-1.6, 1.6], "yRange": [-0.2, 2],
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "x*x", "domain": [-1.4, 1.4], "color": "#c2185b", "width": 2.2, "label": "y = x²"},
-    {"data": [[0,0],[1,1]], "mode": "line", "color": "#1aa3d9", "width": 1.8},
-    {"data": [[0.5,0.5],[0,1]], "mode": "line", "color": "#f08c1a", "width": 1.8}
+    {"data": [[0,0],[0.8,0.64]], "mode": "line", "color": "#1aa3d9", "width": 1.8},
+    {"data": [[0.4,0.32],[0,0.82]], "mode": "line", "color": "#f08c1a", "width": 1.8}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "label": "O"},
-    {"x": 1, "y": 1, "style": "filled", "label": "P"},
-    {"x": 0.5, "y": 0.5, "style": "open", "label": "midpoint"},
-    {"x": 0, "y": 1, "style": "filled", "label": "Q"}
+    {"x": 0.8, "y": 0.64, "style": "filled", "label": "P"},
+    {"x": 0.4, "y": 0.32, "style": "open", "label": "midpoint"},
+    {"x": 0, "y": 0.82, "style": "filled", "label": "Q"}
   ],
   "caption": "Blue: the chord OP. Orange: its perpendicular bisector, from the midpoint of OP to Q on the y-axis. Track Q as P slides toward O."
 }

@@ -184,7 +184,7 @@ Therefore we have the following geometric method for determining whether a funct
 
 **Compare with the Vertical Line Test (Section 1.1).** The VLT asks whether a *curve* is the graph of a function (each $x$ gives at most one $y$). The HLT asks whether a *function* is one-to-one (each $y$ comes from at most one $x$). They are mirror images, and the mirror is the line $y = x$, which is exactly the reflection that produces the graph of $f^{-1}$ at the end of this unit: a function passes the HLT precisely when its reflection passes the VLT.
 
-**A sufficient condition you'll use constantly.** If $f$ is **strictly increasing** or **strictly decreasing** on its domain (Section 1.1), it passes the HLT automatically: moving right always moves the graph strictly up (or strictly down), so it can never return to a height it already visited. In Chapter 3 you'll check monotonicity with the sign of $f'$; in Section 4.3, "$f' > 0$ on an interval" will be the standard certificate that a function is invertible there. The converse fails for functions with gaps in their domain: $f(x) = 1/x$ is one-to-one but not increasing or decreasing on its whole domain.
+**A sufficient condition you'll use constantly.** If $f$ is **strictly increasing** or **strictly decreasing** on its domain (Section 1.1), it passes the HLT automatically: moving right always moves the graph strictly up (or strictly down), so it can never return to a height it already visited. In Section 2.8 you'll see monotonicity read off from the sign of $f'$, and in Section 4.3 (the Increasing/Decreasing Test), "$f' > 0$ on an interval" becomes the standard certificate that a function is invertible there. The converse fails for functions with gaps in their domain: $f(x) = 1/x$ is one-to-one but not increasing or decreasing on its whole domain.
 
 ### Example 1 — Is $f(x) = x^3$ one-to-one?
 
@@ -620,7 +620,7 @@ So the graph of $f^{-1}$ is the right half of the parabola $y = -x^2 - 1$, and t
 | Recipe (Box 5) | $y = f(x)$, solve for $x$, swap $x$ and $y$ | Compute formulas for inverses |
 | Graph | Reflect the graph of $f$ about $y = x$ | Graph inverses without formulas |
 
-**Looking ahead.** Unit 2 applies all of this to $f(x) = a^x$ to define $\log_a x$; Unit 3 applies it, after restricting domains, to the trigonometric functions. In Section 3.6 the reflection picture becomes the formula for the derivative of an inverse function, which is how the derivatives of $\ln x$ and $\sin^{-1} x$ are found. And in probability, the same ideas give inverse-transform sampling: if $F$ is a continuous, strictly increasing CDF and $U$ is uniform on $(0, 1)$, then $F^{-1}(U)$ has distribution $F$ — the inverse function turns uniform random numbers into draws from any distribution you like.
+**Looking ahead.** Unit 2 applies all of this to $f(x) = a^x$ to define $\log_a x$; Unit 3 applies it, after restricting domains, to the trigonometric functions. In Chapter 3 the reflection picture underlies the derivatives of inverse functions: $\sin^{-1} x$ is differentiated in Section 3.5 and $\ln x$ in Section 3.6, both by differentiating the defining relation $f(y) = x$ implicitly. And in probability, the same ideas give inverse-transform sampling: if $F$ is a continuous, strictly increasing CDF and $U$ is uniform on $(0, 1)$, then $F^{-1}(U)$ has distribution $F$ — the inverse function turns uniform random numbers into draws from any distribution you like.
 
 ---
 
