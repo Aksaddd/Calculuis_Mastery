@@ -16,7 +16,7 @@ Use a graphing device to graph the curve $x = y^4 - 3y^2$.
 $$x = t^4 - 3t^2 \qquad y = t$$
 and graphing these parametric equations gives Figure 9. The alternative would be to solve $x = y^4 - 3y^2$ for $y$ — a quadratic in $y^2$, giving $y^2 = \tfrac{3 \pm \sqrt{9 + 4x}}{2}$ and hence four separate functions $y = \pm\sqrt{\cdot}$ — and graph each piece. The parametric route is far easier.
 
-> **Figure 9 — x = y⁴ − 3y².** Viewing rectangle $[-3, 3]$ by $[-3, 3]$. A curve symmetric about the $x$-axis that looks like a sideways "W": it passes through the origin (where it crosses itself vertically), bulges left to $x = -9/4$ at $y = \pm\sqrt{3/2} \approx \pm 1.22$, crosses the $y$-axis again at $y = \pm\sqrt 3 \approx \pm 1.73$, and then runs off to the right at the top and bottom.
+> **Figure 9 — x = y⁴ − 3y².** Viewing rectangle $[-3, 3]$ by $[-3, 3]$. A curve symmetric about the $x$-axis that looks like a sideways "W": it passes vertically through the origin, bulges left to $x = -9/4$ at $y = \pm\sqrt{3/2} \approx \pm 1.22$, crosses the $y$-axis again at $y = \pm\sqrt 3 \approx \pm 1.73$, and then runs off to the right at the top and bottom.
 
 ```plot
 { "title": "Figure 9 — x = t⁴ − 3t², y = t", "width": 360, "height": 360, "xRange": [-3, 3], "yRange": [-3, 3],
