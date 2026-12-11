@@ -1771,5 +1771,255 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 16 — Vector Calculus",
+  "sections": [
+   {
+    "title": "16.1 Vector Fields",
+    "units": [
+     {
+      "id": "ch16/01a_section_16.1_vector_fields",
+      "title": "16.1 Vector Fields"
+     },
+     {
+      "id": "ch16/01b_section_16.1_physical_gradient_fields",
+      "title": "16.1 Physical & Gradient Fields"
+     },
+     {
+      "id": "ch16/01c_exercises_16.1",
+      "title": "16.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.2 Line Integrals",
+    "units": [
+     {
+      "id": "ch16/02a_section_16.2_line_integrals_plane",
+      "title": "16.2 Line integrals in the plane"
+     },
+     {
+      "id": "ch16/02b_section_16.2_space_and_vector_fields",
+      "title": "16.2 Space curves, vector fields, work"
+     },
+     {
+      "id": "ch16/02c_exercises_16.2",
+      "title": "16.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.3 The Fundamental Theorem for Line Integrals",
+    "units": [
+     {
+      "id": "ch16/03a_section_16.3_fundamental_theorem",
+      "title": "16.3 Fundamental Theorem & Path Independence"
+     },
+     {
+      "id": "ch16/03b_section_16.3_conservative_test_energy",
+      "title": "16.3 Conservative Test & Energy"
+     },
+     {
+      "id": "ch16/03c_exercises_16.3",
+      "title": "16.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.4 Green's Theorem",
+    "units": [
+     {
+      "id": "ch16/04a_section_16.4_greens_theorem",
+      "title": "16.4 Green's Theorem"
+     },
+     {
+      "id": "ch16/04b_section_16.4_areas_and_extensions",
+      "title": "16.4 Areas, unions, holes"
+     },
+     {
+      "id": "ch16/04c_exercises_16.4",
+      "title": "16.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.5 Curl and Divergence",
+    "units": [
+     {
+      "id": "ch16/05a_section_16.5_curl",
+      "title": "16.5 Curl"
+     },
+     {
+      "id": "ch16/05b_section_16.5_divergence_green_vector_forms",
+      "title": "16.5 Divergence & vector Green"
+     },
+     {
+      "id": "ch16/05c_exercises_16.5",
+      "title": "16.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.6 Parametric Surfaces and Their Areas",
+    "units": [
+     {
+      "id": "ch16/06a_section_16.6_parametric_surfaces",
+      "title": "16.6 Parametric surfaces & tangent planes"
+     },
+     {
+      "id": "ch16/06b_section_16.6_surface_area",
+      "title": "16.6 Surface area"
+     },
+     {
+      "id": "ch16/06c_exercises_16.6",
+      "title": "16.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.7 Surface Integrals",
+    "units": [
+     {
+      "id": "ch16/07a_section_16.7_parametric_surfaces_graphs",
+      "title": "16.7 Surface integrals: scalar"
+     },
+     {
+      "id": "ch16/07b_section_16.7_oriented_surfaces_flux",
+      "title": "16.7 Oriented surfaces and flux"
+     },
+     {
+      "id": "ch16/07c_exercises_16.7",
+      "title": "16.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.8 Stokes' Theorem",
+    "units": [
+     {
+      "id": "ch16/08a_section_16.8_stokes_theorem",
+      "title": "16.8 Stokes' Theorem"
+     },
+     {
+      "id": "ch16/08b_exercises_16.8",
+      "title": "16.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "16.9 The Divergence Theorem",
+    "units": [
+     {
+      "id": "ch16/09a_section_16.9_divergence_theorem",
+      "title": "16.9 The Divergence Theorem"
+     },
+     {
+      "id": "ch16/09b_section_16.9_gauss_law_sources_sinks",
+      "title": "16.9 Gauss's Law, sources & sinks"
+     },
+     {
+      "id": "ch16/09c_exercises_16.9",
+      "title": "16.9 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 16 Review",
+    "units": [
+     {
+      "id": "ch16/10a_review_16",
+      "title": "Chapter 16 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 16 Problems Plus",
+    "units": [
+     {
+      "id": "ch16/11a_problems_plus",
+      "title": "Ch. 16 Problems Plus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "chapter": "Chapter 17 — Second-Order Differential Equations",
+  "sections": [
+   {
+    "title": "17.1 Second-Order Linear Equations",
+    "units": [
+     {
+      "id": "ch17/01a_section_17.1_auxiliary_equation",
+      "title": "17.1 Linear equations & auxiliary equation"
+     },
+     {
+      "id": "ch17/01b_section_17.1_initial_boundary_value",
+      "title": "17.1 Initial- & boundary-value problems"
+     },
+     {
+      "id": "ch17/01c_exercises_17.1",
+      "title": "17.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "17.2 Nonhomogeneous Linear Equations",
+    "units": [
+     {
+      "id": "ch17/02a_undetermined_coefficients",
+      "title": "17.2 Undetermined coefficients"
+     },
+     {
+      "id": "ch17/02b_variation_of_parameters",
+      "title": "17.2 Modification rule & variation of parameters"
+     },
+     {
+      "id": "ch17/02c_exercises_17.2",
+      "title": "17.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "17.3 Applications",
+    "units": [
+     {
+      "id": "ch17/03a_section_17.3_vibrating_springs",
+      "title": "17.3 Vibrating springs"
+     },
+     {
+      "id": "ch17/03b_section_17.3_electric_circuits",
+      "title": "17.3 Electric circuits"
+     },
+     {
+      "id": "ch17/03c_exercises_17.3",
+      "title": "17.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "17.4 Series Solutions",
+    "units": [
+     {
+      "id": "ch17/04a_section_17.4_series_solutions",
+      "title": "17.4 Series Solutions"
+     },
+     {
+      "id": "ch17/04b_exercises_17.4",
+      "title": "17.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 17 Review",
+    "units": [
+     {
+      "id": "ch17/05a_review_17",
+      "title": "Chapter 17 Review"
+     }
+    ]
+   }
+  ]
  }
 ];

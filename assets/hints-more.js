@@ -874,6 +874,112 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "13": "Substitute x = 2u, y = 3v into the ellipse equation: it becomes the unit circle u² + v² = 1. Find the (constant) Jacobian, then use polar coordinates in the uv-plane.",
   "21": "Copy Example 3: let u = y − x and v = y + x. The four sides of the trapezoid then become u = ±v and v = 1, v = 2, and you should integrate in u first."
  },
+ "ch16/01c_exercises_16.1": {
+  "5": "The denominator is exactly the length of the numerator vector, so every arrow has length 1 and only its direction matters. Find the direction at a few points on the axes and on the lines y = x and y = -x.",
+  "11": "Look at the signs of the components quadrant by quadrant. In the first quadrant both are positive; in the second, y > 0 but x < 0. Then ask which plot changes direction in that way.",
+  "17": "The k-component is the constant 3, so every arrow rises at the same rate. The horizontal part is the position vector (x, y), which points away from the z-axis and gets longer the farther you are from it.",
+  "23": "Write f as (x² + y² + z²)^(1/2) and use the Chain Rule for each partial derivative. Then simplify the gradient in terms of the position vector x and its length |x|.",
+  "29": "Compute the gradient first. Then decide where it points relative to the position vector (x, y) and how its length changes with distance from the origin.",
+  "35": "For (b), the velocity of the particle is (dx/dt, dy/dt), and it must equal F at the particle's position. Each resulting equation is separable, and the condition at (1, 1) fixes the constants. Eliminating t then gives a relation between x and y."
+ },
+ "ch16/02c_exercises_16.2": {
+  "3": "Parametrize the circle of radius 4 as x = 4 cos t, y = 4 sin t and pick the t-interval that gives x ≥ 0, namely −π/2 ≤ t ≤ π/2. The speed is then the constant 4, and the remaining integral of cos t sin⁴ t yields to the substitution u = sin t.",
+  "7": "Split C into its two segments and parametrize each one separately. On the first segment y = 0, so dy = 0 and most terms vanish. Use r(t) = (1 − t)r₀ + t r₁ on the second, then add the two results.",
+  "11": "Write the segment as x = t, y = 2t, z = 3t, 0 ≤ t ≤ 1. The speed is the constant √14, and the integrand becomes t e^{6t²}, which a simple u-substitution handles.",
+  "17": "You don't need a formula. Look at the sign of F · T along each path. Going up the line x = −3, check whether the arrows have an upward or a downward component. On the circle, compare the way the field swirls with the counterclockwise direction of travel.",
+  "21": "Substitute x = t³, y = −t², z = t into F, find r′(t) = ⟨3t², −2t, 1⟩, and take the dot product. Each of the three terms can then be integrated by an elementary substitution.",
+  "33": "Parametrize the right half of the circle of radius 2 with t from −π/2 to π/2, so that ds = 2 dt. Symmetry about the x-axis tells you ȳ = 0 before you integrate anything, so only the mass and the x-moment need computing.",
+  "39": "Work is the integral of F(r(t)) · r′(t) dt. Here r′(t) = ⟨1 − cos t, sin t⟩, so substitute x and y from the cycloid into F, expand the dot product, and integrate term by term over [0, 2π].",
+  "43": "Gravity on the man and the can is a constant downward force F = −(160 + 25) k. Parametrize the helix, or notice that F · dr involves only dz, so the work depends only on the vertical rise and not on the number of turns."
+ },
+ "ch16/03c_exercises_16.3": {
+  "7": "Name P = ye^x + sin y and Q = e^x + x cos y, and compare dP/dy with dQ/dx. If they agree on all of R^2, integrate P in x and let the 'constant' be a function g(y), then pin g down using Q.",
+  "11": "For (a), check whether <2xy, x^2> is the gradient of some simple function of x and y, and recall what Theorem 2 says about gradient fields. For (b), you then only need that function at the two shared endpoints.",
+  "15": "Integrate the i-component yz in x to get xyz + g(y, z), then match the j- and k-components to determine g. Once you have f, the segment itself is irrelevant: evaluate f at (4, 6, 3) and at (1, 0, -2).",
+  "23": "Picture a small closed loop around the origin traversed counterclockwise and ask whether the arrows along it tend to point with the direction of travel. A loop integral that is clearly nonzero rules out a conservative field (Theorem 3).",
+  "27": "Assume F = grad f, so P = f_x, Q = f_y and R = f_z. Each claimed equality is then a pair of mixed second partials of f, and Clairaut's Theorem applies because those partials are continuous.",
+  "29": "Treat each property in turn: around any point of the open first quadrant, can you fit a small disk that stays inside? Can any two points be joined by a segment within the set? Can a simple closed curve in the set surround a point that is not in it?",
+  "33": "For (b), parametrize the upper half as (cos t, sin t), 0 <= t <= pi, and the lower half as (cos t, -sin t) over the same t-interval; the denominator becomes 1 on the circle. To decide about Theorem 6, look at whether the domain of F, which excludes the origin, satisfies the theorem's hypotheses."
+ },
+ "ch16/04c_exercises_16.4": {
+  "3": "For part (b), compute Q_x - P_y first; with P = xy and Q = x^2y^3 it is a simple polynomial. Then describe the triangle as a type I region: for 0 ≤ x ≤ 1, y runs from the x-axis up to the line through (0,0) and (1,2).",
+  "7": "Do not try to integrate e^{√x} or cos(y^2): see what happens to them when you form ∂Q/∂x − ∂P/∂y. Then sketch the two parabolas to find where they meet, which gives the limits of the double integral.",
+  "9": "Form Q_x − P_y from P = y^3 and Q = −x^3; the result is a multiple of x^2 + y^2, which suggests switching to polar coordinates over the disk of radius 2.",
+  "17": "Work is the line integral of F·dr around the given path, and the path is a closed triangle traversed counterclockwise. Identify P and Q from F, compute Q_x − P_y, and integrate it over the triangle under y = 1 − x.",
+  "21": "For (a), parametrize the segment as x = x1 + t(x2 − x1), y = y1 + t(y2 − y1) for 0 ≤ t ≤ 1 and simplify x y' − y x'. For (b), the boundary of the polygon is the union of its edges, so apply the third area formula in (5) one edge at a time.",
+  "27": "If C does not enclose the origin, then the region it bounds does not contain the origin, so F has continuous partial derivatives there and Green's Theorem applies directly. Reuse the computation of Q_x − P_y from Example 5."
+ },
+ "ch16/05c_exercises_16.5": {
+  "1": "Identify P = xyz, Q = 0, R = -x^2 y, then expand the del-cross-F determinant along its top row, remembering the minus sign on the j term. For the divergence, differentiate each component only with respect to its own variable.",
+  "11": "Write the field as F = P(y) i with P increasing in y (positive above the middle row, negative below). Since P depends only on y, compute dP/dx for the divergence and -dP/dy for the k-component of the curl, then picture which way a paddle wheel would turn.",
+  "15": "Check the domain (all of R^3) and compute curl F; if it vanishes, Theorem 4 applies. Then integrate the i-component with respect to x, adding an unknown g(y, z), and match the remaining components one at a time.",
+  "19": "If the field were curl G, Theorem 11 would force its divergence to be zero everywhere. So compute the divergence of the given field and see whether it is identically 0.",
+  "21": "Irrotational means curl F = 0. In each component of the curl, notice that you are differentiating a function of one variable with respect to a different variable.",
+  "31": "Write r = (x^2 + y^2 + z^2)^(1/2) and first find the partial dr/dx = x/r (by symmetry the others follow). Then use the chain rule: the gradient of any function g(r) is g'(r) times the gradient of r."
+ },
+ "ch16/06c_exercises_16.6": {
+  "3": "Every component is linear in u and v, so this has the form r0 + u a + v b. Read off the base point and the two direction vectors, then decide what kind of surface that form always describes.",
+  "13": "Look at what x² + y² equals in terms of u, and how z relates to the polar angle of (x, y). Then ask which graph has a height that climbs steadily as you go around the axis.",
+  "19": "A plane through a point P0 that contains vectors a and b is r0 + u a + v b. Put in the given point and the two given vectors, then write the result in components.",
+  "23": "Use spherical coordinates with ρ = 2 and the two angles as parameters. The cone z = √(x² + y²) is a surface where φ stays constant, so first work out that angle; it is the bound on φ.",
+  "26": "The surface is a graph over the unit disk, so describe the disk in polar coordinates and write z in terms of r and θ.",
+  "33": "Before you differentiate, find which (u, v) gives (2, 3, 0). Solving x and z together for u and v is the quickest way. Then evaluate r_u × r_v at those values to get the normal.",
+  "37": "Write the plane as z = f(x, y) and use the graph area formula. Since the integrand is constant, the area is that constant times the area of the triangle the plane's shadow cuts out of the first quadrant.",
+  "41": "With z = xy, the integrand √(1 + z_x² + z_y²) depends only on x² + y², and the region is a disk. Switch to polar coordinates and keep the factor r.",
+  "47": "Find r_u and r_v, then take the cross product. Its length simplifies to a perfect square, so the square root disappears before you integrate.",
+  "55": "For (a), substitute into (x/a)² + (y/b)² + (z/c)² and use sin² + cos² = 1 twice. For (c), the double integral is |r_u × r_v| over the rectangle [0, π] × [0, 2π].",
+  "57": "Complete the square to see that the sphere is centred at (0, 0, 2). Then intersect it with the paraboloid by substituting x² + y² = z, which gives the height of the boundary circle and decides which cap of the sphere lies inside."
+ },
+ "ch16/07c_exercises_16.7": {
+  "4": "On the sphere of radius 2, the distance from the origin is always 2, so f takes one value at every point of S. Once you know that value, the integral is that constant times the surface area.",
+  "5": "Treat S as the graph of g(x, y) = 1 + 2x + 3y over the rectangle and use Formula 4. Because the plane is flat, the square-root factor is a constant you can pull out. Remember to replace z with 1 + 2x + 3y in the integrand.",
+  "15": "Factor the integrand as (x^2 + y^2)z. Then parametrize the hemisphere with spherical angles (radius 2, phi from 0 to pi/2), where x^2 + y^2 = 4 sin^2(phi) and the stretching factor is 4 sin(phi).",
+  "19": "S is a graph z = g(x, y) with upward orientation, so Formula 10 applies directly over the unit square. Find P, Q, R, write z as 4 - x^2 - y^2 in R, then integrate -P g_x - Q g_y + R.",
+  "25": "The surface is closed, so use outward normals and handle the two pieces separately. The paraboloid is a graph y = h(x, z) whose outward normal points toward negative y. On the disk y = 1 the outward normal is simply j.",
+  "37": "By symmetry the center of mass has x-bar = y-bar = 0, so only z-bar needs computing. The mass is the density times the area 2 pi a^2. Find the integral of z dS with spherical parameters, where z = a cos(phi) and dS = a^2 sin(phi) dphi dtheta.",
+  "45": "The heat flow is F = -K grad u. On the cylinder y^2 + z^2 = 6, the inward unit normal is -(y j + z k)/sqrt(6). Check whether F · n is constant on the surface; if it is, the flux is that constant times the lateral area."
+ },
+ "ch16/08b_exercises_16.8": {
+  "1": "Look at where each surface meets the xy-plane. Stokes' Theorem turns each surface integral into a line integral around its edge, so ask whether the two edges are the same curve with the same orientation.",
+  "5": "The open box (top plus four sides) has the same boundary as the missing bottom face: the square at z = -1. Use Equation 3 to swap the five faces for that single flat square, oriented to match, or go straight to the line integral around the square.",
+  "7": "The triangle lies in the plane x + y + z = 1. Use the flat triangular piece of that plane, oriented upward, as S. Compute curl F, then write the surface integral as a double integral over the triangle's shadow in the xy-plane.",
+  "15": "The boundary is the unit circle in the xz-plane (y = 0). Before you parametrize it, use the right-hand rule with the normal pointing along +y to work out which way to go around. Compute the line integral one way and the flux of curl F through the hemisphere the other way.",
+  "19": "Cut the sphere along a circle (the equator, say) into two hemispheres. Apply Stokes' Theorem to each one and compare the orientations that their outward normals induce on the shared circle."
+ },
+ "ch16/09c_exercises_16.9": {
+  "1": "Find div F first, since the triple integral over the unit cube is quick. For the surface side, take the six faces one at a time: on each face one coordinate is fixed and the outward normal is ±i, ±j or ±k, so only one component of F matters there.",
+  "7": "The solid is a cylinder lying along the x-axis, so after finding the divergence, use polar coordinates in the yz-plane (y = r cos θ, z = r sin θ) and let x run from −1 to 2.",
+  "9": "Before setting up any integral, compute the divergence term by term. Each component is differentiated with respect to a variable it may not contain, so see what is left.",
+  "19": "Use Equation 8: at each point, compare the arrows coming into a small neighbourhood with the arrows leaving it. Along each axis direction, check whether the arrows get longer or shorter as they move in their own direction.",
+  "25": "Treat a·n dS as the flux of the constant vector field F = a and apply the Divergence Theorem. Then ask what the divergence of a constant field is."
+ },
+ "ch17/01c_exercises_17.1": {
+  "1": "Write the auxiliary equation by replacing y'' with r^2, y' with r and y with 1, then factor the quadratic. Two different real roots put you in Case I.",
+  "9": "The auxiliary equation r^2 - 4r + 13 = 0 has a negative discriminant, so use the quadratic formula to get roots of the form alpha ± i beta. The real part goes in the exponential and the imaginary part goes inside cosine and sine.",
+  "11": "The independent variable here is t, but the method is the same: 2r^2 + 2r - 1 = 0. It doesn't factor, so use the quadratic formula and check the sign of the discriminant to identify the case.",
+  "17": "First find the general solution from the roots of 2r^2 + 5r + 3 = 0, then differentiate it. Setting x = 0 in y and y' gives two linear equations for c1 and c2.",
+  "21": "The general solution is a combination of cos 4x and sin 4x. At x = π/4 the angle 4x equals π, so each of the two conditions involves only one constant.",
+  "23": "The roots of r^2 + 2r + 2 = 0 are complex, so y = e^{-x}(c1 cos x + c2 sin x). Use the Product Rule carefully to get y', then substitute x = 0.",
+  "30": "The auxiliary equation is a perfect square, so the general solution is c1 e^{3x} + c2 x e^{3x}. The condition at 0 gives c1 directly; then use the condition at x = 1 to solve for c2."
+ },
+ "ch17/02c_exercises_17.2": {
+  "5": "Find the auxiliary roots first: they are complex (2 ± i), so e^{-x} is not a complementary solution and the plain trial Ae^{-x} is legal. Substituting it multiplies A by the auxiliary polynomial evaluated at r = -1.",
+  "9": "The auxiliary roots are 0 and 1, so e^x already solves the complementary equation. Multiply the natural trial (Ax + B)e^x by x before substituting, and impose the initial conditions only on the full solution y_c + y_p.",
+  "16": "Factor the auxiliary polynomial r^2 + 3r - 4 and check whether r = 1 is a root. The forcing is a cubic times e^x, so start from a general cubic times e^x and decide whether it needs an extra factor of x.",
+  "18": "Split the right side by superposition and treat e^{3x} and x sin 2x separately. The complementary solutions are cos 2x and sin 2x, so compare the second piece's natural trial (Ax + B)cos 2x + (Cx + D)sin 2x against them before writing the final form.",
+  "21": "The auxiliary equation has the double root r = 1, so y_1 = e^x and y_2 = xe^x; since e^{2x} is not among them, part (a) needs no modification. For part (b), set up the two equations for u_1' and u_2' and note that the Wronskian of e^x and xe^x is e^{2x}.",
+  "25": "Use y_1 = e^x and y_2 = e^{2x} from the roots 1 and 2, and solve the 2x2 system for u_1' and u_2'. Rewriting 1/(1 + e^{-x}) as e^x/(e^x + 1) makes the resulting integrals yield to the substitution w = e^x."
+ },
+ "ch17/03c_exercises_17.3": {
+  "3": "First get k from Hooke's Law using the 0.5 m stretch. Then plug m, c and k into the auxiliary equation mr^2 + cr + k = 0 and look at the sign of the discriminant to see which damping case you are in.",
+  "9": "Try x_p = A cos(ω0 t) + B sin(ω0 t) in m x'' + k x = F0 cos(ω0 t). The sine coefficient has to vanish. Divide by m and use k/m = ω^2 to make A look like Equation 6.",
+  "13": "Work out 1/C first, then write L Q'' + R Q' + Q/C = 12. A constant voltage only needs a constant particular solution. Use Q(0) = 0 and Q'(0) = I(0) = 0 to fix the two constants.",
+  "17": "Expand A cos(ωt + δ) with the cosine addition formula. Then match the coefficients of cos ωt and sin ωt with c1 and c2, and see what that forces A and δ to be."
+ },
+ "ch17/04b_exercises_17.4": {
+  "3": "Substitute y = Σ c_n x^n and shift indices so both sides carry x^n; comparing the lowest powers of x separately tells you that some early coefficients must be zero, and the recursion then jumps in steps of three.",
+  "9": "Use y(0) and y'(0) to set c_0 and c_1 before doing anything else. Notice that xy' + y is the derivative of xy; the recursion you get should simplify a lot, and the odd coefficients drop out."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",
