@@ -836,5 +836,114 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 9 — Differential Equations",
+  "sections": [
+   {
+    "title": "9.1 Modeling with Differential Equations",
+    "units": [
+     {
+      "id": "ch09/01a_section_9.1_modeling_with_des",
+      "title": "9.1 Modeling with DEs"
+     },
+     {
+      "id": "ch09/01b_exercises_9.1",
+      "title": "9.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "9.2 Direction Fields and Euler's Method",
+    "units": [
+     {
+      "id": "ch09/02a_direction_fields",
+      "title": "9.2 Direction fields"
+     },
+     {
+      "id": "ch09/02b_eulers_method",
+      "title": "9.2 Euler's method"
+     },
+     {
+      "id": "ch09/02c_exercises_9.2",
+      "title": "9.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "9.3 Separable Equations",
+    "units": [
+     {
+      "id": "ch09/03a_separable_equations",
+      "title": "9.3 Separable Equations"
+     },
+     {
+      "id": "ch09/03b_exercises_9.3",
+      "title": "9.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "9.4 Models for Population Growth",
+    "units": [
+     {
+      "id": "ch09/04a_natural_growth_and_logistic",
+      "title": "9.4 Natural growth & logistic model"
+     },
+     {
+      "id": "ch09/04b_comparing_and_other_models",
+      "title": "9.4 Comparing models; other models"
+     },
+     {
+      "id": "ch09/04c_exercises_9.4",
+      "title": "9.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "9.5 Linear Equations",
+    "units": [
+     {
+      "id": "ch09/05a_linear_equations",
+      "title": "9.5 Linear Equations"
+     },
+     {
+      "id": "ch09/05b_exercises_9.5",
+      "title": "9.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "9.6 Predator-Prey Systems",
+    "units": [
+     {
+      "id": "ch09/06a_predator_prey_systems",
+      "title": "9.6 Predator-prey systems"
+     },
+     {
+      "id": "ch09/06b_exercises_9.6",
+      "title": "9.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 9 Review",
+    "units": [
+     {
+      "id": "ch09/07a_chapter_9_review",
+      "title": "Chapter 9 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 9 Problems Plus",
+    "units": [
+     {
+      "id": "ch09/08a_problems_plus",
+      "title": "Chapter 9 — Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];

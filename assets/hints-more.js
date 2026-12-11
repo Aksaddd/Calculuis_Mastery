@@ -427,6 +427,55 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "8": "Everything here is the area of a triangle or trapezoid under a straight-line graph. Start by writing f as a two-piece linear formula, (0.2/6)x on [0, 6] and a falling line on [6, 10]. You need that formula for the mean integral in (c).",
   "13": "Write the probability as the integral of the normal density with mu = 9.4 and sigma = 4.2, from 10 up to infinity. Then cut the upper limit off at a value several standard deviations above the mean before you integrate numerically."
  },
+ "ch09/01b_exercises_9.1": {
+  "3": "Substitute y = e^{rx}, y' = re^{rx}, y'' = r^2 e^{rx} into the equation and factor out e^{rx}. Since e^{rx} is never zero, what remains is a quadratic in r.",
+  "7": "The right side -y^2 is never positive, so think about what that says about the direction of every solution curve. For (c), look for a constant function that makes both sides zero; for (d), set x = 0 in y = 1/(x + C) and match 0.5.",
+  "9": "The right side is a product of 1.2P and (1 - P/4200); for a positive population, its sign is decided by the second factor alone. Equilibria are the values of P that make the right side zero.",
+  "11": "Look at the sign of e^t(y - 1)^2: can dy/dt ever be negative? Then ask what the slope of a solution must be at any moment when y = 1, and compare with each graph.",
+  "13": "Think about how much room for improvement a beginner has compared with someone near their limit M. The quantity M - P measures that remaining room, so ask what it means for the rate to be proportional to it."
+ },
+ "ch09/02c_exercises_9.2": {
+  "3": "The right side has no x in it, so every horizontal row of segments in the correct field must look the same. Then ask where the slope is zero and what sign it has above and below that height.",
+  "11": "First find the line along which y − 2x = 0: the segments are horizontal there. Above that line the slopes are positive and below it negative; start at (1, 0) and see which side of the line you are on.",
+  "13": "Factor the right side as y(1 + x). The slope is zero along y = 0 and along x = −1, so those two lines split the plane into four regions of constant sign. Check which region contains (0, 1) before you start drawing.",
+  "18": "For an autonomous equation, the zeros of f are the equilibrium heights. Between two zeros the sign of f tells you whether solutions rise or fall, so work out which equilibria attract nearby solutions and which repel them.",
+  "19": "Here F(x, y) = y, so each Euler step just multiplies the current value by (1 + h). Write each estimate as a power of (1 + h) and compare it with e^0.4; the convexity of e^x tells you which side the tangent steps fall on.",
+  "21": "The starting point is x₀ = 1, y₀ = 0, not the origin, so x₁ = 1.5, x₂ = 2, and so on. Make a table with columns n, xₙ, yₙ and F(xₙ, yₙ) = yₙ − 2xₙ, and fill it in one row at a time.",
+  "23": "Write the right side as y(1 + x) to make each step easier: y_n = y_{n−1}[1 + 0.1(1 + x_{n−1})]. You need five steps to get from x = 0 to x = 0.5."
+ },
+ "ch09/03b_exercises_9.3": {
+  "10": "Split the exponential as e^t e^z, move it to the right side, then divide by e^z so the z's sit on the left as e^{-z} dz.",
+  "15": "Multiply both sides by 2u and integrate: the left gives u^2, the right needs an antiderivative of 2t + sec^2 t. When you take the square root at the end, the initial value u(0) = -5 decides which sign to keep.",
+  "25": "Separate as sin y dy = sin x dx; both sides integrate to a negative cosine. Use y(0) = pi/2 (where cos y = 0) to fix the constant, then decide whether you can solve for y or must leave the relation implicit.",
+  "31": "Differentiate y = k/x and eliminate k using k = xy, which gives a slope formula with no k in it. The orthogonal family has the negative reciprocal of that slope; separate and integrate.",
+  "35": "The equation is autonomous, so separate as dP/(M - P) = k dt; the inner derivative of M - P is -1, which supplies a minus sign in the logarithm. For the limit, look at what the exponential term does as t grows when k > 0.",
+  "39": "Divide by r - kC and integrate; the antiderivative is -(1/k) ln|r - kC|. Fix the constant with C(0) = C0, and for part (b) note which term vanishes as t grows and what equilibrium value C = r/k means for the patient.",
+  "45": "First solve m' = km to get m as an exponential. Then expand (mv)' = m'v + mv' with the product rule, substitute m' = km and divide by m: what is left is a separable (autonomous) equation for v alone."
+ },
+ "ch09/04c_exercises_9.4": {
+  "1": "Factor the right-hand side as 0.05P(1 - P/100) and line it up term by term with kP(1 - P/K). The equilibria are where the right side is zero, and the slope is largest where the quadratic in P has its vertex.",
+  "3": "This is the logistic equation, so go straight to Equation 7. Compute A = (K - y0)/y0 from the given numbers first; then (a) is one evaluation, and (b) means setting the formula equal to 4 x 10^7 and isolating the exponential.",
+  "7": "If y is the fraction who have heard the rumor, the fraction who have not is 1 - y, so the equation is a logistic equation with carrying capacity 1. Measure t in hours from 8 AM and use the two data points to find first A and then k.",
+  "9": "Differentiate both sides of dP/dt = kP - (k/K)P^2 with respect to t, remembering that P depends on t (chain rule), then replace the dP/dt that appears by the right side of the logistic equation. For (b), ask where the growth rate dP/dt has its maximum, that is, where the second derivative changes sign.",
+  "12": "After subtracting the baseline, enter the year offsets (from 1955 or 1975) and the reduced populations into the calculator's exponential and logistic regression routines. Remember to add the baseline back to each fitted formula before you compare it with the data.",
+  "14": "Separate variables: integrate y^(-1-c) dy, which gives a negative power of y, not a logarithm. Once y is written explicitly, look for the value of t at which the denominator becomes zero.",
+  "15": "Set the right side equal to zero and solve the quadratic in P to get the equilibria. The sign of the right side between and beyond those roots tells you which way the solutions move. For (e), factor the quadratic before you use partial fractions.",
+  "17": "Simplify kP(1 - m/P) to k(P - m), so the right side becomes k(1 - P/K)(P - m). The sign of each factor on the intervals 0 < P < m and m < P < K settles part (a), and the same factored form sets up the partial fractions in (c)."
+ },
+ "ch09/05b_exercises_9.5": {
+  "5": "The equation is already in standard form with P(x) = 2, so the integrating factor is e^{2x}. After multiplying, the right side becomes a single exponential that integrates in one step.",
+  "9": "Before computing any integrating factor, look at the left side xy' + y: it is already the derivative of a product. Rewrite it that way and integrate both sides directly.",
+  "19": "Move y to the left and divide by x to get standard form; P(x) = -1/x gives an integrating factor of 1/x on x > 0. The resulting right side is x sin x, which calls for integration by parts before you apply y(pi) = 0.",
+  "25": "This is a Bernoulli equation with n = 3, so set u = y^{-2}. Rewrite the equation in terms of u and du/dx, which makes it linear, and only then find an integrating factor.",
+  "31": "Bring the P term to the left to get dP/dt + kP = kM, which is linear with constant coefficient k. The integrating factor is e^{kt}; once you have the general solution, ask what happens as t grows.",
+  "33": "Begin with the volume: it rises by 5 - 3 = 2 L each minute, so V(t) = 100 + 2t. Rate in is (0.4)(5) kg/min and rate out is 3 times the concentration y/V(t). Take the integrating factor from P(t) = 3/(100 + 2t)."
+ },
+ "ch09/06b_exercises_9.6": {
+  "1": "Look at the sign of the xy term in each equation: the variable whose equation gains from encounters is the predator, and the one that loses is the prey. Then check what each variable does when the other is zero, and whether there is an x² term that caps growth.",
+  "3": "Follow the loop from t = 0 in the direction of the arrow and note where R and F each reach their highest and lowest values. Those four turning points, in that order, become the peaks and troughs of your two time graphs.",
+  "5": "Make a table of (species 1, species 2) pairs at several times, including each peak and trough, and plot those pairs in the plane with species 1 on the horizontal axis. Which species peaks first tells you the direction in which the loop is traced.",
+  "7": "Factor W out of the numerator and R out of the denominator, then move all the W terms to one side and all the R terms to the other. Integrate each side term by term, and exponentiate both sides to turn the logarithms into powers."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",
