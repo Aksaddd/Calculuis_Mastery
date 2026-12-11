@@ -1264,5 +1264,160 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 14 — Partial Derivatives",
+  "sections": [
+   {
+    "title": "14.1 Functions of Several Variables",
+    "units": [
+     {
+      "id": "ch14/01a_section_14.1_functions_graphs",
+      "title": "14.1 Functions of two variables and graphs"
+     },
+     {
+      "id": "ch14/01b_section_14.1_level_curves",
+      "title": "14.1 Level curves and level surfaces"
+     },
+     {
+      "id": "ch14/01c_exercises_14.1",
+      "title": "Exercises 14.1"
+     }
+    ]
+   },
+   {
+    "title": "14.2 Limits and Continuity",
+    "units": [
+     {
+      "id": "ch14/02a_section_14.2_limits_continuity",
+      "title": "14.2 Limits and continuity"
+     },
+     {
+      "id": "ch14/02b_exercises_14.2",
+      "title": "14.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.3 Partial Derivatives",
+    "units": [
+     {
+      "id": "ch14/03a_section_14.3_partial_derivatives",
+      "title": "14.3 Partial derivatives"
+     },
+     {
+      "id": "ch14/03b_section_14.3_higher_derivatives_pdes",
+      "title": "14.3 Higher partials, PDEs, Cobb-Douglas"
+     },
+     {
+      "id": "ch14/03c_exercises_14.3",
+      "title": "14.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.4 Tangent Planes and Linear Approximations",
+    "units": [
+     {
+      "id": "ch14/04a_section_14.4_tangent_planes",
+      "title": "14.4 Tangent planes & linear approximation"
+     },
+     {
+      "id": "ch14/04b_section_14.4_differentials",
+      "title": "14.4 Differentials"
+     },
+     {
+      "id": "ch14/04c_exercises_14.4",
+      "title": "14.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.5 The Chain Rule",
+    "units": [
+     {
+      "id": "ch14/05a_section_14.5_chain_rule_cases",
+      "title": "14.5 Chain Rule: Cases 1 and 2"
+     },
+     {
+      "id": "ch14/05b_section_14.5_general_chain_rule_implicit",
+      "title": "14.5 General Chain Rule; implicit differentiation"
+     },
+     {
+      "id": "ch14/05c_exercises_14.5",
+      "title": "14.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.6 Directional Derivatives and the Gradient",
+    "units": [
+     {
+      "id": "ch14/06a_section_14.6_directional_derivatives",
+      "title": "14.6 Directional derivatives & gradient"
+     },
+     {
+      "id": "ch14/06b_section_14.6_gradient_max_tangent_planes",
+      "title": "14.6 Max rate, tangent planes"
+     },
+     {
+      "id": "ch14/06c_exercises_14.6",
+      "title": "14.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.7 Maximum and Minimum Values",
+    "units": [
+     {
+      "id": "ch14/07a_section_14.7_critical_points_second_derivatives_test",
+      "title": "14.7 Critical points & 2nd Derivatives Test"
+     },
+     {
+      "id": "ch14/07b_section_14.7_absolute_extrema",
+      "title": "14.7 Absolute extrema on closed sets"
+     },
+     {
+      "id": "ch14/07c_exercises_14.7",
+      "title": "14.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "14.8 Lagrange Multipliers",
+    "units": [
+     {
+      "id": "ch14/08a_section_14.8_lagrange_one_constraint",
+      "title": "14.8 Lagrange multipliers: one constraint"
+     },
+     {
+      "id": "ch14/08b_section_14.8_two_constraints",
+      "title": "14.8 Two constraints and projects"
+     },
+     {
+      "id": "ch14/08c_exercises_14.8",
+      "title": "14.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 14 Review",
+    "units": [
+     {
+      "id": "ch14/09a_chapter_14_review",
+      "title": "Chapter 14 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 14 Problems Plus",
+    "units": [
+     {
+      "id": "ch14/10a_problems_plus",
+      "title": "Ch. 14 Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];

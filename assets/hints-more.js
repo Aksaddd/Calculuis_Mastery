@@ -636,6 +636,87 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "31": "Let s(t) be the position, so s'(0) is the given speed and s''(0) is the given acceleration. The second-degree Taylor polynomial of s at 0 then gives the distance after t = 1. For the minute, think about whether the acceleration is likely to stay constant for that long.",
   "33": "Factor q/D² out of both terms so that the second becomes (1 + d/D)^{-2}. Expand that with the binomial series in powers of d/D and see which term survives first after the subtraction."
  },
+ "ch14/01c_exercises_14.1": {
+  "5": "Read the table as a function of two inputs: fix the row for the wind speed and the column for the duration. For (b) and (c), freeze one input and follow how the entries change along the row or column that remains.",
+  "13": "A logarithm needs a strictly positive argument, so solve 9 - x^2 - 9y^2 > 0. Dividing by 9 shows this is the inside of an ellipse, and the boundary is not included.",
+  "17": "There are two separate conditions. The square root needs y - x^2 >= 0, which is on or above a parabola, and the denominator rules out the two vertical lines where x^2 = 1.",
+  "23": "Write z = 10 - 4x - 5y in the form 4x + 5y + z = 10, which is a plane. Find its three intercepts by setting two of the variables to zero each time, then join them to get the first-octant triangle.",
+  "30": "Use features that pin each graph down: which functions are zero along both axes, which are periodic, which are smooth versus creased (absolute values make creases), and which stay bounded as you go far from the origin.",
+  "33": "Find the closed contour loops near the summit and compare how tightly the contours are packed around each point. Packed contours mean steep ground, and spread-out contours mean gentle ground.",
+  "43": "Set y e^x = k and solve for y, which gives y = k e^{-x}. Each level curve is a vertically scaled copy of a decaying exponential, and k = 0 gives the x-axis.",
+  "55": "The function sin(xy) is constant wherever xy is constant, so its level curves are hyperbolas xy = c. Look for the contour map made of hyperbolas, then find the graph whose oscillations speed up as you move away from the axes.",
+  "61": "A level surface is x + 3y + 5z = k for a constant k. Every one of these has the same normal vector, so think about what family of surfaces that describes.",
+  "65": "Each change acts on the output z = f(x, y) only, so the surface moves or stretches vertically. Compare this with shifting and scaling y = f(x) in one variable."
+ },
+ "ch14/02b_exercises_14.2": {
+  "9": "Before anything clever, restrict the function to each coordinate axis in turn. Compare the two constants you get.",
+  "13": "Paths all suggest 0, so try to prove it. Use |x| ≤ sqrt(x² + y²) to bound the absolute value of the fraction by |y|, then squeeze.",
+  "21": "Look for a path where the terms in the denominator have comparable size. Setting x = y and seeing what survives as both go to 0 (with z = 0) is a good first test.",
+  "25": "Substitute f(x, y) in for t in g. The square root needs a nonnegative input, so the question becomes for which (x, y) the expression 2x + 3y − 6 is at least 0, which is a half-plane.",
+  "28": "A rational function fails to be continuous only where its denominator is zero. Ask which points make 1 − x² − y² = 0 and what shape that set is.",
+  "37": "Away from the origin this is a rational function whose denominator never vanishes. At the origin, bound |x²y³/(2x² + y²)| by a multiple of |y|³ to find the limit, then compare it with the value assigned there, 1.",
+  "39": "Put x = r cos θ and y = r sin θ. The denominator becomes r², so the expression reduces to r times a bounded function of θ."
+ },
+ "ch14/03c_exercises_14.3": {
+  "1": "Each partial derivative asks what happens to temperature when you move in one direction only: east-west, north-south, or forward in time. For (b), note that x is longitude measured west, so increasing x means moving west, toward the warm air.",
+  "5": "Through the point above (1, 2), follow the surface along a line parallel to the x-axis and then along one parallel to the y-axis. Check whether the height goes up or down as each coordinate increases.",
+  "9": "Find the places where one surface has horizontal tangents in the x-direction. The graph of f_x must cross zero exactly there, so check which other surface is zero along those lines, and do the same for y.",
+  "21": "Use the Quotient Rule twice, once treating y as a constant and once treating x as a constant. Simplify each numerator before writing the final answer.",
+  "31": "The derivative of ln of an inside expression is (derivative of the inside) divided by the inside. Only the coefficient of the variable you are differentiating survives in the numerator.",
+  "50": "Treat f and g as unknown one-variable functions and use the one-variable Chain Rule. Each inner expression (xy or x/y) contributes its own partial derivative as a factor.",
+  "69": "Along the row x = 3, the change in f with x comes from comparing the rows above and below at the same y. Averaging the forward and backward difference quotients gives f_x. For f_xy, estimate how f_x changes as y moves from 2.0 to 2.2 or 1.8.",
+  "81": "Differentiate both sides of the equation with respect to R_1, holding R_2 and R_3 fixed and treating R as a function of R_1. Then solve for the partial derivative of R.",
+  "87": "If such an f existed and had continuous second partials, Clairaut's Theorem would apply. Compute (f_x)_y and (f_y)_x from the given formulas and compare them."
+ },
+ "ch14/04c_exercises_14.4": {
+  "11": "Compute f_x and f_y and note where they are continuous; y = 4 lies safely inside the region where √y is differentiable, so Theorem 8 applies. Then plug f(1, 4) and the two partials at (1, 4) into the linearization formula (3).",
+  "21": "Linearize f at (3, 2, 6), where the square root is a whole number, using the three-variable formula; each partial has the form (coordinate)/f. Then evaluate L at (3.02, 1.97, 5.99), using the small changes 0.02, −0.03 and −0.01.",
+  "31": "Write dz = 10x dx + 2y dy and evaluate at (1, 2) with dx = 0.05 and dy = 0.1. For Δz, compute f(1.05, 2.1) − f(1, 2) exactly and set the two numbers side by side.",
+  "35": "The amount of tin is the change in the volume V = πr²h of the closed can when the radius grows by the thickness and the height grows by twice the thickness (top and bottom). So estimate ΔV with dV, taking r = 4, h = 12, dr = 0.04 and dh = 0.08.",
+  "37": "The area of paint is the change in the area A = xy when each dimension of the rectangle grows by twice the stripe width. Convert 3 in. to feet first, then estimate ΔA with dA = y dx + x dy.",
+  "43": "Expand Δz = f(a + Δx, b + Δy) − f(a, b) algebraically and pick out the terms 2aΔx + 2bΔy. What is left over is (Δx)² + (Δy)²; write it as ε₁Δx + ε₂Δy and identify each ε.",
+  "45": "Start from the expression for Δz in Definition 7 and let (Δx, Δy) → (0, 0). Every term on the right is a product with a factor that tends to 0, so Δz → 0. Then translate that statement into the required limit."
+ },
+ "ch14/05c_exercises_14.5": {
+  "5": "w depends on three intermediate variables, so Case 1 needs three terms: w_x x'(t) + w_y y'(t) + w_z z'(t). When you find w_z, remember that y/z = y·z^(-1), so the z-derivative of the exponent is -y/z^2.",
+  "11": "Draw the tree z → (r, θ) → (s, t). The partials of θ = √(s² + t²) are s/θ and t/θ, which keeps the algebra short.",
+  "17": "Put u at the top, x and y in the middle row, and r, s, t under each of them. Each of ∂u/∂r, ∂u/∂s, ∂u/∂t has two paths, so each formula has two terms.",
+  "32": "Move everything to one side so that F(x, y, z) = xyz − cos(x + y + z) = 0. Differentiating the cosine gives a sine with a plus sign, which shows up in each of F_x, F_y, F_z. Then use ∂z/∂x = −F_x/F_z.",
+  "35": "First check that the bug is at (2, 3) when t = 3, because that is where the given partials of T apply. Then compute dx/dt and dy/dt at t = 3 and put them into Case 1.",
+  "39": "Write each quantity as a function of ℓ, w, h: V = ℓwh, S = 2(ℓw + ℓh + wh), and diagonal L = √(ℓ² + w² + h²). Each rate is then a three-term Case 1 sum, using dh/dt = −3.",
+  "45": "Case 2 gives z_r = z_x cos θ + z_y sin θ and z_θ = −z_x r sin θ + z_y r cos θ. For part (b), expand the right side and use sin²θ + cos²θ = 1. The cross terms cancel.",
+  "47": "Let u = x − y, so z = f(u) is a function of a single variable. Then ∂z/∂x = f'(u)·∂u/∂x and ∂z/∂y = f'(u)·∂u/∂y. Compare the two inner derivatives."
+ },
+ "ch14/06c_exercises_14.6": {
+  "1": "Read the pressure at K and at S off the isobars (interpolate if a city sits between two curves). The directional derivative is approximately the pressure difference divided by the 300 km between them, so the units are millibars per kilometre.",
+  "11": "Compute f_x and f_y, then evaluate them at (3, 4). Before taking the dot product, divide v by its length, which is 5 here, to get a unit vector.",
+  "19": "The direction is the vector from P to Q, namely Q minus P. Normalize it, then dot it with the gradient of sqrt(xy) evaluated at (2, 8).",
+  "23": "By Theorem 15 the answer is the gradient at the point (direction) together with its length (rate). Differentiate sin(xy) with the chain rule, then substitute x = 1, y = 0 before simplifying.",
+  "27": "Write D_u f as |grad f| cos(theta) and ask which angle makes cos(theta) as small as possible. For part (b), evaluate the gradient at (2, -3) and reverse its sign.",
+  "29": "The direction of fastest change is the gradient, so you need grad f to be a positive multiple of <1, 1>. Set its two components equal to each other and check that they are positive.",
+  "33": "Find all three partial derivatives of V and evaluate them at (3, 4, 5). Part (a) needs v normalized; parts (b) and (c) are the gradient and its length.",
+  "43": "Move everything to one side, for example F(x, y, z) = x e^y cos z - z, so that the surface is a level surface of F. Its gradient at (1, 0, 0) is the normal vector for both the plane and the line.",
+  "57": "Use F = sqrt(x) + sqrt(y) + sqrt(z) to write the tangent plane at (x0, y0, z0), then multiply through by 2 to tidy it up. Set two variables to zero at a time to read off each intercept, and use the fact that the point lies on the surface when you add them.",
+  "63": "Each known value gives one linear equation, grad f . u = D_u f and grad f . v = D_v f, in the two unknown components of the gradient. Ask what nonparallel u and v guarantee about that 2-by-2 system."
+ },
+ "ch14/07c_exercises_14.7": {
+  "1": "Compute D = f_xx f_yy − (f_xy)² from the given numbers in each part. Its sign, then the sign of f_xx, tells you which case of the Second Derivatives Test applies.",
+  "3": "Look for points that nested closed ovals shrink toward, and for a point where a level curve crosses itself. Check which way the labels increase around each one. Then solve f_x = 3x² − 3y = 0 and f_y = 3y² − 3x = 0 together by substituting y = x² into the second equation.",
+  "13": "Since e^x is never zero, f_x = e^x cos y = 0 forces cos y = 0. Check what that does to f_y = −e^x sin y before you look for any critical points at all.",
+  "31": "Find the interior critical points first, then handle the four sides x = ±1 and y = ±1 one at a time. Each side gives a one-variable function on [−1, 1], so check its critical numbers and its endpoints (the corners).",
+  "41": "Minimize the squared distance (x − 4)² + (y − 2)² + z² rather than the distance itself, and use the cone equation to replace z² with x² + y². That leaves a function of x and y only.",
+  "43": "Call the numbers x, y and 100 − x − y, so the product is a function of two variables. Set both partial derivatives of xy(100 − x − y) to zero, remembering that x and y must be positive.",
+  "51": "Write the volume constraint xyz = 32,000 and solve it for z. Substitute into the cardboard area xy + 2xz + 2yz so the area depends on x and y alone, then follow the pattern of Example 6."
+ },
+ "ch14/08c_exercises_14.8": {
+  "1": "Trace the curve g(x, y) = 8 and note the highest- and lowest-labelled level curves of f it reaches. At an extreme the constraint curve only touches a contour, it does not cross it, so look for those points of tangency and estimate their values from the nearby labels.",
+  "3": "Write the system 2x = λy, 2y = λx and xy = 1, and use the first two equations to show that x² = y². Before you call any candidate a maximum, check whether points on the hyperbola can go arbitrarily far from the origin.",
+  "11": "The Lagrange equations take the form 2x = 4λx³, and the same for y and z. Factor each one as x(1 − 2λx²) = 0 rather than dividing, so that each variable is either 0 or has square 1/(2λ). Then work through the cases by how many of the variables are nonzero.",
+  "19": "First find the critical points of e^{−xy} inside the ellipse. On the boundary, use the fact that e^{−xy} is monotone in xy, so it is enough to find the extremes of xy on x² + 4y² = 1 with a multiplier. Then compare every candidate value.",
+  "25": "Let the sides be x and y. Maximize A = xy subject to 2x + 2y = p; the two gradient equations each give λ in terms of one side, so compare them.",
+  "35": "The box has its opposite vertex (x, y, z) on the plane, so maximize V = xyz subject to x + 2y + 3z = 6. Multiplying each Lagrange equation by its missing variable, as in Example 1, makes the left sides equal.",
+  "45": "The n-th root is increasing, so you can maximize the product x₁x₂⋯xₙ instead (or its logarithm, a sum). Each Lagrange equation then says that the product divided by xᵢ equals λ, and this forces every xᵢ to be equal."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",

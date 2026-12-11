@@ -3896,5 +3896,488 @@
    }
   ],
   "hints": []
+ },
+ "14.1": {
+  "units": [
+   {
+    "id": "ch14/01a_section_14.1_functions_graphs",
+    "title": "14.1 Functions of two variables and graphs"
+   },
+   {
+    "id": "ch14/01b_section_14.1_level_curves",
+    "title": "14.1 Level curves and level surfaces"
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "title": "Exercises 14.1"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "5",
+    "text": "Read the table as a function of two inputs: fix the row for the wind speed and the column for the duration. For (b) and (c), freeze one input and follow how the entries change along the row or column that remains."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "13",
+    "text": "A logarithm needs a strictly positive argument, so solve 9 - x^2 - 9y^2 > 0. Dividing by 9 shows this is the inside of an ellipse, and the boundary is not included."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "17",
+    "text": "There are two separate conditions. The square root needs y - x^2 >= 0, which is on or above a parabola, and the denominator rules out the two vertical lines where x^2 = 1."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "23",
+    "text": "Write z = 10 - 4x - 5y in the form 4x + 5y + z = 10, which is a plane. Find its three intercepts by setting two of the variables to zero each time, then join them to get the first-octant triangle."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "30",
+    "text": "Use features that pin each graph down: which functions are zero along both axes, which are periodic, which are smooth versus creased (absolute values make creases), and which stay bounded as you go far from the origin."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "33",
+    "text": "Find the closed contour loops near the summit and compare how tightly the contours are packed around each point. Packed contours mean steep ground, and spread-out contours mean gentle ground."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "43",
+    "text": "Set y e^x = k and solve for y, which gives y = k e^{-x}. Each level curve is a vertically scaled copy of a decaying exponential, and k = 0 gives the x-axis."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "55",
+    "text": "The function sin(xy) is constant wherever xy is constant, so its level curves are hyperbolas xy = c. Look for the contour map made of hyperbolas, then find the graph whose oscillations speed up as you move away from the axes."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "61",
+    "text": "A level surface is x + 3y + 5z = k for a constant k. Every one of these has the same normal vector, so think about what family of surfaces that describes."
+   },
+   {
+    "id": "ch14/01c_exercises_14.1",
+    "exercise": "65",
+    "text": "Each change acts on the output z = f(x, y) only, so the surface moves or stretches vertically. Compare this with shifting and scaling y = f(x) in one variable."
+   }
+  ]
+ },
+ "14.2": {
+  "units": [
+   {
+    "id": "ch14/02a_section_14.2_limits_continuity",
+    "title": "14.2 Limits and continuity"
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "title": "14.2 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "9",
+    "text": "Before anything clever, restrict the function to each coordinate axis in turn. Compare the two constants you get."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "13",
+    "text": "Paths all suggest 0, so try to prove it. Use |x| ≤ sqrt(x² + y²) to bound the absolute value of the fraction by |y|, then squeeze."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "21",
+    "text": "Look for a path where the terms in the denominator have comparable size. Setting x = y and seeing what survives as both go to 0 (with z = 0) is a good first test."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "25",
+    "text": "Substitute f(x, y) in for t in g. The square root needs a nonnegative input, so the question becomes for which (x, y) the expression 2x + 3y − 6 is at least 0, which is a half-plane."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "28",
+    "text": "A rational function fails to be continuous only where its denominator is zero. Ask which points make 1 − x² − y² = 0 and what shape that set is."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "37",
+    "text": "Away from the origin this is a rational function whose denominator never vanishes. At the origin, bound |x²y³/(2x² + y²)| by a multiple of |y|³ to find the limit, then compare it with the value assigned there, 1."
+   },
+   {
+    "id": "ch14/02b_exercises_14.2",
+    "exercise": "39",
+    "text": "Put x = r cos θ and y = r sin θ. The denominator becomes r², so the expression reduces to r times a bounded function of θ."
+   }
+  ]
+ },
+ "14.3": {
+  "units": [
+   {
+    "id": "ch14/03a_section_14.3_partial_derivatives",
+    "title": "14.3 Partial derivatives"
+   },
+   {
+    "id": "ch14/03b_section_14.3_higher_derivatives_pdes",
+    "title": "14.3 Higher partials, PDEs, Cobb-Douglas"
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "title": "14.3 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "1",
+    "text": "Each partial derivative asks what happens to temperature when you move in one direction only: east-west, north-south, or forward in time. For (b), note that x is longitude measured west, so increasing x means moving west, toward the warm air."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "5",
+    "text": "Through the point above (1, 2), follow the surface along a line parallel to the x-axis and then along one parallel to the y-axis. Check whether the height goes up or down as each coordinate increases."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "9",
+    "text": "Find the places where one surface has horizontal tangents in the x-direction. The graph of f_x must cross zero exactly there, so check which other surface is zero along those lines, and do the same for y."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "21",
+    "text": "Use the Quotient Rule twice, once treating y as a constant and once treating x as a constant. Simplify each numerator before writing the final answer."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "31",
+    "text": "The derivative of ln of an inside expression is (derivative of the inside) divided by the inside. Only the coefficient of the variable you are differentiating survives in the numerator."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "50",
+    "text": "Treat f and g as unknown one-variable functions and use the one-variable Chain Rule. Each inner expression (xy or x/y) contributes its own partial derivative as a factor."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "69",
+    "text": "Along the row x = 3, the change in f with x comes from comparing the rows above and below at the same y. Averaging the forward and backward difference quotients gives f_x. For f_xy, estimate how f_x changes as y moves from 2.0 to 2.2 or 1.8."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "81",
+    "text": "Differentiate both sides of the equation with respect to R_1, holding R_2 and R_3 fixed and treating R as a function of R_1. Then solve for the partial derivative of R."
+   },
+   {
+    "id": "ch14/03c_exercises_14.3",
+    "exercise": "87",
+    "text": "If such an f existed and had continuous second partials, Clairaut's Theorem would apply. Compute (f_x)_y and (f_y)_x from the given formulas and compare them."
+   }
+  ]
+ },
+ "14.4": {
+  "units": [
+   {
+    "id": "ch14/04a_section_14.4_tangent_planes",
+    "title": "14.4 Tangent planes & linear approximation"
+   },
+   {
+    "id": "ch14/04b_section_14.4_differentials",
+    "title": "14.4 Differentials"
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "title": "14.4 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "11",
+    "text": "Compute f_x and f_y and note where they are continuous; y = 4 lies safely inside the region where √y is differentiable, so Theorem 8 applies. Then plug f(1, 4) and the two partials at (1, 4) into the linearization formula (3)."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "21",
+    "text": "Linearize f at (3, 2, 6), where the square root is a whole number, using the three-variable formula; each partial has the form (coordinate)/f. Then evaluate L at (3.02, 1.97, 5.99), using the small changes 0.02, −0.03 and −0.01."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "31",
+    "text": "Write dz = 10x dx + 2y dy and evaluate at (1, 2) with dx = 0.05 and dy = 0.1. For Δz, compute f(1.05, 2.1) − f(1, 2) exactly and set the two numbers side by side."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "35",
+    "text": "The amount of tin is the change in the volume V = πr²h of the closed can when the radius grows by the thickness and the height grows by twice the thickness (top and bottom). So estimate ΔV with dV, taking r = 4, h = 12, dr = 0.04 and dh = 0.08."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "37",
+    "text": "The area of paint is the change in the area A = xy when each dimension of the rectangle grows by twice the stripe width. Convert 3 in. to feet first, then estimate ΔA with dA = y dx + x dy."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "43",
+    "text": "Expand Δz = f(a + Δx, b + Δy) − f(a, b) algebraically and pick out the terms 2aΔx + 2bΔy. What is left over is (Δx)² + (Δy)²; write it as ε₁Δx + ε₂Δy and identify each ε."
+   },
+   {
+    "id": "ch14/04c_exercises_14.4",
+    "exercise": "45",
+    "text": "Start from the expression for Δz in Definition 7 and let (Δx, Δy) → (0, 0). Every term on the right is a product with a factor that tends to 0, so Δz → 0. Then translate that statement into the required limit."
+   }
+  ]
+ },
+ "14.5": {
+  "units": [
+   {
+    "id": "ch14/05a_section_14.5_chain_rule_cases",
+    "title": "14.5 Chain Rule: Cases 1 and 2"
+   },
+   {
+    "id": "ch14/05b_section_14.5_general_chain_rule_implicit",
+    "title": "14.5 General Chain Rule; implicit differentiation"
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "title": "14.5 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "5",
+    "text": "w depends on three intermediate variables, so Case 1 needs three terms: w_x x'(t) + w_y y'(t) + w_z z'(t). When you find w_z, remember that y/z = y·z^(-1), so the z-derivative of the exponent is -y/z^2."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "11",
+    "text": "Draw the tree z → (r, θ) → (s, t). The partials of θ = √(s² + t²) are s/θ and t/θ, which keeps the algebra short."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "17",
+    "text": "Put u at the top, x and y in the middle row, and r, s, t under each of them. Each of ∂u/∂r, ∂u/∂s, ∂u/∂t has two paths, so each formula has two terms."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "32",
+    "text": "Move everything to one side so that F(x, y, z) = xyz − cos(x + y + z) = 0. Differentiating the cosine gives a sine with a plus sign, which shows up in each of F_x, F_y, F_z. Then use ∂z/∂x = −F_x/F_z."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "35",
+    "text": "First check that the bug is at (2, 3) when t = 3, because that is where the given partials of T apply. Then compute dx/dt and dy/dt at t = 3 and put them into Case 1."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "39",
+    "text": "Write each quantity as a function of ℓ, w, h: V = ℓwh, S = 2(ℓw + ℓh + wh), and diagonal L = √(ℓ² + w² + h²). Each rate is then a three-term Case 1 sum, using dh/dt = −3."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "45",
+    "text": "Case 2 gives z_r = z_x cos θ + z_y sin θ and z_θ = −z_x r sin θ + z_y r cos θ. For part (b), expand the right side and use sin²θ + cos²θ = 1. The cross terms cancel."
+   },
+   {
+    "id": "ch14/05c_exercises_14.5",
+    "exercise": "47",
+    "text": "Let u = x − y, so z = f(u) is a function of a single variable. Then ∂z/∂x = f'(u)·∂u/∂x and ∂z/∂y = f'(u)·∂u/∂y. Compare the two inner derivatives."
+   }
+  ]
+ },
+ "14.6": {
+  "units": [
+   {
+    "id": "ch14/06a_section_14.6_directional_derivatives",
+    "title": "14.6 Directional derivatives & gradient"
+   },
+   {
+    "id": "ch14/06b_section_14.6_gradient_max_tangent_planes",
+    "title": "14.6 Max rate, tangent planes"
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "title": "14.6 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "1",
+    "text": "Read the pressure at K and at S off the isobars (interpolate if a city sits between two curves). The directional derivative is approximately the pressure difference divided by the 300 km between them, so the units are millibars per kilometre."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "11",
+    "text": "Compute f_x and f_y, then evaluate them at (3, 4). Before taking the dot product, divide v by its length, which is 5 here, to get a unit vector."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "19",
+    "text": "The direction is the vector from P to Q, namely Q minus P. Normalize it, then dot it with the gradient of sqrt(xy) evaluated at (2, 8)."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "23",
+    "text": "By Theorem 15 the answer is the gradient at the point (direction) together with its length (rate). Differentiate sin(xy) with the chain rule, then substitute x = 1, y = 0 before simplifying."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "27",
+    "text": "Write D_u f as |grad f| cos(theta) and ask which angle makes cos(theta) as small as possible. For part (b), evaluate the gradient at (2, -3) and reverse its sign."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "29",
+    "text": "The direction of fastest change is the gradient, so you need grad f to be a positive multiple of <1, 1>. Set its two components equal to each other and check that they are positive."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "33",
+    "text": "Find all three partial derivatives of V and evaluate them at (3, 4, 5). Part (a) needs v normalized; parts (b) and (c) are the gradient and its length."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "43",
+    "text": "Move everything to one side, for example F(x, y, z) = x e^y cos z - z, so that the surface is a level surface of F. Its gradient at (1, 0, 0) is the normal vector for both the plane and the line."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "57",
+    "text": "Use F = sqrt(x) + sqrt(y) + sqrt(z) to write the tangent plane at (x0, y0, z0), then multiply through by 2 to tidy it up. Set two variables to zero at a time to read off each intercept, and use the fact that the point lies on the surface when you add them."
+   },
+   {
+    "id": "ch14/06c_exercises_14.6",
+    "exercise": "63",
+    "text": "Each known value gives one linear equation, grad f . u = D_u f and grad f . v = D_v f, in the two unknown components of the gradient. Ask what nonparallel u and v guarantee about that 2-by-2 system."
+   }
+  ]
+ },
+ "14.7": {
+  "units": [
+   {
+    "id": "ch14/07a_section_14.7_critical_points_second_derivatives_test",
+    "title": "14.7 Critical points & 2nd Derivatives Test"
+   },
+   {
+    "id": "ch14/07b_section_14.7_absolute_extrema",
+    "title": "14.7 Absolute extrema on closed sets"
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "title": "14.7 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "1",
+    "text": "Compute D = f_xx f_yy − (f_xy)² from the given numbers in each part. Its sign, then the sign of f_xx, tells you which case of the Second Derivatives Test applies."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "3",
+    "text": "Look for points that nested closed ovals shrink toward, and for a point where a level curve crosses itself. Check which way the labels increase around each one. Then solve f_x = 3x² − 3y = 0 and f_y = 3y² − 3x = 0 together by substituting y = x² into the second equation."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "13",
+    "text": "Since e^x is never zero, f_x = e^x cos y = 0 forces cos y = 0. Check what that does to f_y = −e^x sin y before you look for any critical points at all."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "31",
+    "text": "Find the interior critical points first, then handle the four sides x = ±1 and y = ±1 one at a time. Each side gives a one-variable function on [−1, 1], so check its critical numbers and its endpoints (the corners)."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "41",
+    "text": "Minimize the squared distance (x − 4)² + (y − 2)² + z² rather than the distance itself, and use the cone equation to replace z² with x² + y². That leaves a function of x and y only."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "43",
+    "text": "Call the numbers x, y and 100 − x − y, so the product is a function of two variables. Set both partial derivatives of xy(100 − x − y) to zero, remembering that x and y must be positive."
+   },
+   {
+    "id": "ch14/07c_exercises_14.7",
+    "exercise": "51",
+    "text": "Write the volume constraint xyz = 32,000 and solve it for z. Substitute into the cardboard area xy + 2xz + 2yz so the area depends on x and y alone, then follow the pattern of Example 6."
+   }
+  ]
+ },
+ "14.8": {
+  "units": [
+   {
+    "id": "ch14/08a_section_14.8_lagrange_one_constraint",
+    "title": "14.8 Lagrange multipliers: one constraint"
+   },
+   {
+    "id": "ch14/08b_section_14.8_two_constraints",
+    "title": "14.8 Two constraints and projects"
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "title": "14.8 Exercises"
+   }
+  ],
+  "hints": [
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "1",
+    "text": "Trace the curve g(x, y) = 8 and note the highest- and lowest-labelled level curves of f it reaches. At an extreme the constraint curve only touches a contour, it does not cross it, so look for those points of tangency and estimate their values from the nearby labels."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "3",
+    "text": "Write the system 2x = λy, 2y = λx and xy = 1, and use the first two equations to show that x² = y². Before you call any candidate a maximum, check whether points on the hyperbola can go arbitrarily far from the origin."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "11",
+    "text": "The Lagrange equations take the form 2x = 4λx³, and the same for y and z. Factor each one as x(1 − 2λx²) = 0 rather than dividing, so that each variable is either 0 or has square 1/(2λ). Then work through the cases by how many of the variables are nonzero."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "19",
+    "text": "First find the critical points of e^{−xy} inside the ellipse. On the boundary, use the fact that e^{−xy} is monotone in xy, so it is enough to find the extremes of xy on x² + 4y² = 1 with a multiplier. Then compare every candidate value."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "25",
+    "text": "Let the sides be x and y. Maximize A = xy subject to 2x + 2y = p; the two gradient equations each give λ in terms of one side, so compare them."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "35",
+    "text": "The box has its opposite vertex (x, y, z) on the plane, so maximize V = xyz subject to x + 2y + 3z = 6. Multiplying each Lagrange equation by its missing variable, as in Example 1, makes the left sides equal."
+   },
+   {
+    "id": "ch14/08c_exercises_14.8",
+    "exercise": "45",
+    "text": "The n-th root is increasing, so you can maximize the product x₁x₂⋯xₙ instead (or its logarithm, a sum). Each Lagrange equation then says that the product divided by xᵢ equals λ, and this forces every xᵢ to be equal."
+   }
+  ]
+ },
+ "14R": {
+  "units": [
+   {
+    "id": "ch14/09a_chapter_14_review",
+    "title": "Chapter 14 Review"
+   }
+  ],
+  "hints": []
+ },
+ "14P": {
+  "units": [
+   {
+    "id": "ch14/10a_problems_plus",
+    "title": "Ch. 14 Problems Plus"
+   }
+  ],
+  "hints": []
  }
 }

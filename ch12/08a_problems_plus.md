@@ -119,22 +119,22 @@ Is this reasonable? Does it make sense when $\theta = \theta_s$? As $\theta \to 
 $$h_{\max} = mg\tan(\theta + \theta_s).$$
 Is this reasonable? Explain.
 
-> **Figure for Problem 5 — Block on an inclined plane.** A right-triangle wedge whose sloping face falls from upper left to lower right; the angle $\theta$ of the incline is marked at the lower right corner. A small block sits on the slope. Three arrows start at the block: $\mathbf{N}$ perpendicular to the slope, pointing away from it; $\mathbf{F}$ parallel to the slope, pointing up the slope; $\mathbf{W}$ straight down. (Drawn below with $\theta = 30^\circ$.)
+> **Figure for Problem 5 — Block on an inclined plane.** A right-triangle wedge whose sloping face rises from lower left to upper right; the angle $\theta$ of the incline is marked at the lower left corner. A small block sits on the slope. Three arrows start at the block: $\mathbf{N}$ perpendicular to the slope, pointing away from it (up and to the left); $\mathbf{F}$ parallel to the slope, pointing up the slope (up and to the right); $\mathbf{W}$ straight down. (Drawn below with $\theta = 30^\circ$.)
 
 ```plot
 { "title": "Figure for Problem 5 — forces on a block on an incline (θ = 30°)", "width": 480, "height": 320,
   "xRange": [-0.5, 6.5], "yRange": [-0.5, 4.2], "xStep": 1, "yStep": 1,
   "fills": [
-    {"polygon": [[0, 0], [6, 0], [0, 3.464]], "color": "#c9b38f", "opacity": 0.35},
-    {"polygon": [[3.3, 1.559], [2.78, 1.859], [3.08, 2.379], [3.6, 2.079]], "color": "#c0603a", "opacity": 0.85}
+    {"polygon": [[0, 0], [6, 0], [6, 3.464]], "color": "#c9b38f", "opacity": 0.35},
+    {"polygon": [[2.7, 1.559], [3.22, 1.859], [2.92, 2.379], [2.4, 2.079]], "color": "#c0603a", "opacity": 0.85}
   ],
-  "curves": [{"fn": "3.464 - 0.5774*x", "domain": [0, 6], "color": "#555"}],
+  "curves": [{"fn": "0.5774*x", "domain": [0, 6], "color": "#555"}],
   "arrows": [
-    {"from": [3.19, 1.97], "to": [3.89, 3.18], "color": "#1f6fb2", "label": "N"},
-    {"from": [3.19, 1.97], "to": [1.98, 2.67], "color": "#2e8b57", "label": "F"},
-    {"from": [3.19, 1.97], "to": [3.19, 0.6], "color": "#b04a2f", "label": "W"}
+    {"from": [2.81, 1.97], "to": [2.11, 3.18], "color": "#1f6fb2", "label": "N"},
+    {"from": [2.81, 1.97], "to": [4.02, 2.67], "color": "#2e8b57", "label": "F"},
+    {"from": [2.81, 1.97], "to": [2.81, 0.6], "color": "#b04a2f", "label": "W"}
   ],
-  "annotations": [{"x": 5.1, "y": 0.2, "text": "θ"}] }
+  "annotations": [{"x": 0.9, "y": 0.2, "text": "θ"}] }
 ```
 
 *Strategy.* Every part is the same move: **pick axes along and perpendicular to the plane**, so that $\mathbf{N}$ and $\mathbf{F}$ each have only one nonzero component and only $\mathbf{W}$ (and later $\mathbf{H}$) need to be resolved, then set the sum of the forces to $\mathbf{0}$ componentwise (equilibrium, as in Example 7 of Section 12.2 on tension in ropes).
