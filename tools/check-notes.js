@@ -3,9 +3,10 @@
 // every note listed in the table of contents (assets/app.js) exists, and every note file is listed.
 //   node tools/check-notes.js            all notes
 //   node tools/check-notes.js ch05       only files whose path starts with ch05
+//   add --plots-only to check only the plot blocks (for notes not yet in the table of contents)
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const ROOT = path.resolve(__dirname, ".."), only = process.argv[2] || "";
+const ROOT = path.resolve(__dirname, ".."), argv = process.argv.slice(2), plotsOnly = argv.includes("--plots-only"), only = argv.find(a => !a.startsWith("--")) || "";
 global.window = {}; vm.runInThisContext(fs.readFileSync(path.join(ROOT, "assets/plot.js"), "utf8"));
 const render = window.CalcPlot.render;
 const files = [];
@@ -25,6 +26,7 @@ for (const f of files.filter(f => f.startsWith(only))) {
   }
 }
 // table of contents against the files
+if (!plotsOnly) {
 const app = fs.readFileSync(path.join(ROOT, "assets/app.js"), "utf8");
 const ids = [...app.matchAll(/\{\s*id:\s*"([^"]+)"/g)].map(m => m[1]);
 for (const id of ids) if (id.startsWith(only) && !fs.existsSync(path.join(ROOT, id + ".md"))) { console.log(`TOC lists ${id} but ${id}.md is missing`); bad++ }
@@ -32,5 +34,6 @@ for (const f of files) { const id = f.replace(/\.md$/, ""); if (id.startsWith(on
 // hints point at notes that exist
 global.window.CalcHints = null; vm.runInThisContext(fs.readFileSync(path.join(ROOT, "assets/hints.js"), "utf8"));
 for (const k of Object.keys(window.CalcHints || {})) if (!fs.existsSync(path.join(ROOT, k + ".md"))) { console.log(`hints for ${k}, which has no note`); bad++ }
+}
 console.log(`${files.filter(f => f.startsWith(only)).length} notes, ${plots} plots, ${bad} problem(s)`);
 process.exit(bad ? 1 : 0);
