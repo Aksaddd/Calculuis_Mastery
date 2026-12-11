@@ -75,7 +75,7 @@ $$= \frac{-x^4 - 2x^3 + 6x^2 + 12x + 6}{(x^3 + 6)^2}$$
 
 *Margin note: We can use a graphing device to check that the answer to Example 4 is plausible. Figure 3 shows the graphs of the function of Example 4 and its derivative. Notice that when $y$ grows rapidly (near $-2$), $y'$ is large. And when $y$ grows slowly, $y'$ is near 0.*
 
-> **Figure 3 — $y = \dfrac{x^2 + x - 2}{x^3 + 6}$ and its derivative $y'$.** Viewing window $[-4, 4]$ by $[-1.5, 1.5]$. The blue curve $y$ has a vertical asymptote at $x = -\sqrt[3]{6} \approx -1.82$: to the left of it, $y$ rises slowly from about $0.17$ at $x = -4$ and shoots up off the top as $x \to -1.82^-$; to the right, it comes up from far below, crosses the $x$-axis at $x = 1$, reaches a low hump (maximum about $0.4$ near $x \approx 2.3$), then decays slowly toward $0$. The pink curve $y'$ is small and positive at the far left, shoots up as $x$ approaches $-1.82$ from both sides (both branches of $y$ are rising steeply there), then falls, crosses $0$ at $y$'s hump, and stays slightly negative, approaching $0$. Labels "$y$" and "$y'$" are next to the curves.
+> **Figure 3 — $y = \dfrac{x^2 + x - 2}{x^3 + 6}$ and its derivative $y'$.** Viewing window $[-4, 4]$ by $[-1.5, 1.5]$. The blue curve $y$ has a vertical asymptote at $x = -\sqrt[3]{6} \approx -1.82$. To the left of it, $y$ starts at about $-0.17$ at $x = -4$, sags to a shallow minimum of about $-0.19$ near $x \approx -2.9$, crosses the $x$-axis at $x = -2$ and shoots up off the top as $x \to -1.82^-$. To the right of the asymptote it comes up from far below, crosses the $x$-axis at $x = 1$, reaches a low hump (maximum about $0.31$ near $x \approx 2.55$), then decays slowly toward $0$. The pink curve $y'$ hugs the $x$-axis at the far left (slightly negative, then slightly positive after $x \approx -2.9$), shoots up as $x$ approaches $-1.82$ from either side (both branches of $y$ climb steeply there — the "near $-2$" of the margin note), then falls back, crosses $0$ at $y$'s hump and stays slightly negative, approaching $0$. Labels "$y$" and "$y'$" are next to the curves.
 
 ```plot
 {
@@ -87,13 +87,14 @@ $$= \frac{-x^4 - 2x^3 + 6x^2 + 12x + 6}{(x^3 + 6)^2}$$
   "curves": [
     {"fn": "(x*x + x - 2)/(x*x*x + 6)", "domain": [-4, -1.86], "color": "#1f9bd1", "width": 2.2, "label": "y"},
     {"fn": "(x*x + x - 2)/(x*x*x + 6)", "domain": [-1.74, 4], "color": "#1f9bd1", "width": 2.2},
-    {"fn": "(-x^4 - 2*x^3 + 6*x*x + 12*x + 6)/((x*x*x + 6)^2)", "domain": [-4, -1.93], "color": "#c2185b", "width": 2.2, "label": "y′"},
-    {"fn": "(-x^4 - 2*x^3 + 6*x*x + 12*x + 6)/((x*x*x + 6)^2)", "domain": [-1.68, 4], "color": "#c2185b", "width": 2.2}
+    {"fn": "(-(x^4) - 2*x^3 + 6*x*x + 12*x + 6)/((x*x*x + 6)^2)", "domain": [-4, -1.93], "color": "#c2185b", "width": 2.2, "label": "y′"},
+    {"fn": "(-(x^4) - 2*x^3 + 6*x*x + 12*x + 6)/((x*x*x + 6)^2)", "domain": [-1.68, 4], "color": "#c2185b", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": -1.8171, "color": "#aaa", "dash": "4 4"}
   ],
   "points": [
+    {"x": -2, "y": 0, "style": "filled", "color": "#1f9bd1", "label": "(−2, 0)", "labelDx": -50, "labelDy": 16},
     {"x": 1, "y": 0, "style": "filled", "color": "#1f9bd1", "label": "(1, 0)", "labelDy": 16}
   ],
   "caption": "Dashed line: the vertical asymptote x = −∛6 ≈ −1.82. Where y climbs steeply, y′ is large; where y is flat, y′ ≈ 0."
@@ -128,7 +129,7 @@ This means that the tangent line at $\left(1, \tfrac{1}{2}e\right)$ is horizonta
 
 Here $\left.\dfrac{dy}{dx}\right|_{x=1}$ means "the derivative evaluated at $x = 1$."
 
-> **Figure 4 — $y = \dfrac{e^x}{1 + x^2}$ and its horizontal tangent $y = \tfrac12 e$.** Viewing window $[-2, 3.5]$ by $[0, 2.5]$. The blue curve rises from near $0$ at $x = -2$, passes through $(0, 1)$, flattens out at $\left(1, \tfrac12 e\right) \approx (1, 1.36)$, and then rises again, leaving the top of the window near $x = 3.3$. The pink horizontal line $y = \tfrac12 e$ touches the curve at $x = 1$ — the curve is *below* it on the left and *above* it on the right, so the curve crosses its own tangent there. Labels: "$y = \dfrac{e^x}{1 + x^2}$" on the curve, "$y = \tfrac12 e$" on the line.
+> **Figure 4 — $y = \dfrac{e^x}{1 + x^2}$ and its horizontal tangent $y = \tfrac12 e$.** Viewing window $[-2, 3.5]$ by $[0, 2.5]$. The blue curve rises from near $0$ at $x = -2$, passes through $(0, 1)$, flattens out at $\left(1, \tfrac12 e\right) \approx (1, 1.36)$, and then rises again, reaching the top corner of the window (about $2.5$) at $x = 3.5$. The pink horizontal line $y = \tfrac12 e$ touches the curve at $x = 1$ — the curve is *below* it on the left and *above* it on the right, so the curve crosses its own tangent there. Labels: "$y = \dfrac{e^x}{1 + x^2}$" on the curve, "$y = \tfrac12 e$" on the line.
 
 ```plot
 {

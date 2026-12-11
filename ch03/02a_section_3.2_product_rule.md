@@ -177,7 +177,7 @@ which is the same formula with $k$ replaced by $k + 1$. Since it holds for $k = 
 
 *Margin note: Figure 2 shows the graphs of the function $f$ of Example 1 and its derivative $f'$. Notice that $f'(x)$ is positive when $f$ is increasing and negative when $f$ is decreasing.*
 
-> **Figure 2 — $f(x) = xe^x$ and $f'(x) = (x + 1)e^x$.** Viewing window $[-3, 1.5]$ by $[-1, 3]$. The blue curve $f$ starts just below the $x$-axis at the left, dips to a minimum of about $-0.37$ at $x = -1$, passes through the origin, and rises steeply on the right, leaving the top of the window near $x \approx 0.9$. The pink curve $f'$ starts slightly below the axis, has a shallow minimum of about $-0.14$ near $x = -2$, crosses the $x$-axis exactly at $x = -1$ (where $f$ has its minimum), and climbs more steeply than $f$, leaving the window near $x \approx 0.6$. Labels "$f$" and "$f'$" sit next to the two curves.
+> **Figure 2 — $f(x) = xe^x$ and $f'(x) = (x + 1)e^x$.** Viewing window $[-3, 1.5]$ by $[-1, 3]$. The blue curve $f$ starts just below the $x$-axis at the left, dips to a minimum of about $-0.37$ at $x = -1$, passes through the origin, and rises steeply on the right, leaving the top of the window near $x \approx 1.05$. The pink curve $f'$ starts slightly below the axis, has a shallow minimum of about $-0.14$ near $x = -2$, crosses the $x$-axis exactly at $x = -1$ (where $f$ has its minimum), and climbs more steeply than $f$, leaving the window near $x \approx 0.6$. Labels "$f$" and "$f'$" sit next to the two curves.
 
 ```plot
 {
@@ -187,7 +187,7 @@ which is the same formula with $k$ replaced by $k + 1$. Since it holds for $k = 
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*exp(x)", "domain": [-3, 0.95], "color": "#1f9bd1", "width": 2.2, "label": "f(x) = xeˣ"},
+    {"fn": "x*exp(x)", "domain": [-3, 1.05], "color": "#1f9bd1", "width": 2.2, "label": "f(x) = xeˣ"},
     {"fn": "(x + 1)*exp(x)", "domain": [-3, 0.62], "color": "#c2185b", "width": 2.2, "label": "f′(x) = (x + 1)eˣ"}
   ],
   "points": [
