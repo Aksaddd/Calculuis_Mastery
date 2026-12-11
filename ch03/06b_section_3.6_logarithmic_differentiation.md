@@ -135,7 +135,7 @@ $$y' = y\left(\frac{1}{\sqrt{x}} + \frac{\ln x}{2\sqrt{x}}\right) = x^{\sqrt{x}}
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "pow(x, sqrt(x))", "domain": [0.0001, 2.4], "color": "#c2185b", "width": 2.2, "label": "f"},
-    {"fn": "pow(x, sqrt(x))*(2 + log(x))/(2*sqrt(x))", "domain": [0.056, 2.4], "color": "#1f9bd1", "width": 2.2, "label": "f′"}
+    {"fn": "pow(x, sqrt(x))*(2 + log(x))/(2*sqrt(x))", "domain": [0.0541, 2.4], "color": "#1f9bd1", "width": 2.2, "label": "f′"}
   ],
   "points": [
     {"x": 1, "y": 1, "style": "filled", "label": "(1, 1)"},
@@ -196,7 +196,7 @@ Formula 5 is illustrated by the graph of the function $y = (1 + x)^{1/x}$ in Fig
 
 $$e \approx 2.7182818$$
 
-> **Figure 4 — $y = (1 + x)^{1/x}$.** Axes $x$ and $y$ with origin $0$ and $y$-tick labels $1$, $2$, $3$. Two dashed asymptotes: the vertical line $x = -1$ (the left end of the domain) and the horizontal line $y = 1$. The pink curve, labelled $y = (1 + x)^{1/x}$, comes down from high up just to the right of $x = -1$ (about $4.9$ at $x \approx -0.63$, rising without bound as $x \to -1^+$), passes through an **open circle at $(0, e)$** on the $y$-axis (the function is undefined at $x = 0$, but the limit there is $e \approx 2.718$, just below the tick $3$), and continues to decrease slowly toward the asymptote $y = 1$ as $x$ increases (about $1.43$ at $x = 5$).
+> **Figure 4 — $y = (1 + x)^{1/x}$.** Axes $x$ and $y$ with origin $0$ and $y$-tick labels $1$, $2$, $3$. Two dashed asymptotes: the vertical line $x = -1$ (the left end of the domain) and the horizontal line $y = 1$. The pink curve, labelled $y = (1 + x)^{1/x}$, comes down from high up just to the right of $x = -1$ (about $5$ at $x \approx -0.65$, rising without bound as $x \to -1^+$), passes through an **open circle at $(0, e)$** on the $y$-axis (the function is undefined at $x = 0$, but the limit there is $e \approx 2.718$, just below the tick $3$), and continues to decrease slowly toward the asymptote $y = 1$ as $x$ increases (about $1.43$ at $x = 5$).
 
 ```plot
 {
@@ -206,7 +206,7 @@ $$e \approx 2.7182818$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(1 + x, 1/x)", "domain": [-0.63, -0.001], "color": "#c2185b", "width": 2.2},
+    {"fn": "pow(1 + x, 1/x)", "domain": [-0.648, -0.001], "color": "#c2185b", "width": 2.2},
     {"fn": "pow(1 + x, 1/x)", "domain": [0.001, 5], "color": "#c2185b", "width": 2.2, "label": "y = (1 + x)^(1/x)"}
   ],
   "lines": [

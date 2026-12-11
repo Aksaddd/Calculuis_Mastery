@@ -120,7 +120,7 @@
 - **Quotient or power-of-a-quotient (as in Example 5):** 21, 25–28, 30, 36. For 26, the Quotient Rule works but rewriting as $(y-1)^4(y^2+2y)^{-5}$ and using the Product Rule is cleaner.
 - **Three or more layers (as in Examples 8 and 9):** 32, 33, 35, 37, 39–46. Count layers and make sure your answer has one factor per layer. In 43, $r, a, n, p$ are constants.
 - **Exercise 28** is the hyperbolic tangent $\tanh u$ (Section 3.11): the answer simplifies to $4/(e^u + e^{-u})^2$, which is $\operatorname{sech}^2 u$. It is also the activation function of many neural networks.
-- **Exercise 34** is the function that famously makes the "divide by $\Delta u$" proof fail at $0$; here you only need its derivative for $x \neq 0$.
+- **Exercise 34**, $x\sin(1/x)$, is a close cousin of $x^2\sin(1/x)$, the function that makes the "divide by $\Delta u$" argument fail at $0$ (see Part A). The formula has no value at $x = 0$, so you only need its derivative for $x \neq 0$.
 
 ---
 

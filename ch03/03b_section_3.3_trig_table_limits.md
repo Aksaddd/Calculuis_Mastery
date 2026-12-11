@@ -64,7 +64,7 @@ The derivatives of the remaining trigonometric functions, $\csc$, $\sec$, and $\
 *Margin note: When you memorize this table, it is helpful to notice that the minus signs go with the derivatives of the "cofunctions," that is, cosine, cosecant, and cotangent.*
 
 **More memory structure.** Read across the rows:
-- Row 2 vs. Row 3 of the right column are "co-versions" of each other: $(\sec x)' = \sec x\tan x$ and $(\csc x)' = -\csc x\cot x$ (swap every function for its cofunction and add a minus sign). Likewise $(\tan x)' = \sec^2 x$ and $(\cot x)' = -\csc^2 x$, and $(\sin x)' = \cos x$ and $(\cos x)' = -\sin x$.
+- The formulas come in cofunction pairs: $(\sec x)' = \sec x\tan x$ and $(\csc x)' = -\csc x\cot x$ (swap every function for its cofunction and add a minus sign). Likewise $(\tan x)' = \sec^2 x$ and $(\cot x)' = -\csc^2 x$, and $(\sin x)' = \cos x$ and $(\cos x)' = -\sin x$.
 - So you really only need three formulas ($\sin$, $\tan$, $\sec$), plus the rule "co-function: swap to cofunctions, add a minus."
 
 **Quick derivation of $(\sec x)'$** (this is Exercise 18): $\sec x = \frac{1}{\cos x}$, so by the Quotient Rule (numerator $1$, denominator $\cos x$)
@@ -119,10 +119,11 @@ Since $\sec x$ is never 0, we see that $f'(x) = 0$ when $\tan x = 1$, and this o
     {"x": -2.3562, "y": -0.7071, "style": "filled", "label": "x = −3π/4"},
     {"x": 0.7854, "y": 0.7071, "style": "filled", "label": "x = π/4"},
     {"x": 3.927, "y": -0.7071, "style": "filled", "label": "x = 5π/4"},
+    {"x": -1.5708, "y": -1, "style": "open"},
     {"x": 1.5708, "y": 1, "style": "open"},
     {"x": 4.7124, "y": -1, "style": "open"}
   ],
-  "caption": "f′(x) = 0 where tan x = 1: x = π/4 + nπ. Open dots: f is undefined at π/2 + nπ (sec x undefined), though the graph has only a hole there."
+  "caption": "f′(x) = 0 where tan x = 1: x = π/4 + nπ. Open dots (not in the book): f is undefined at π/2 + nπ (sec x undefined), so the graph has a hole there."
 }
 ```
 

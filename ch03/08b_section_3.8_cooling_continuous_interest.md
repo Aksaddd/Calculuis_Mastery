@@ -1,6 +1,6 @@
 # Section 3.8 — Exponential Growth and Decay (Part B): Newton's Law of Cooling and Continuously Compounded Interest
 
-*Covers pp. 237–239 of the book (PDF pp. 265–267), from the check of Example 2 (top of p. 237) through Example 4, ending just before the Section 3.8 exercises. Newton's Law of Cooling and the change of variable that reduces it to $dy/dt = ky$ (Example 3, Figure 3), then compound interest and its continuous limit $A(t) = A_0e^{rt}$ (Example 4).*
+*Covers pp. 237–239 of the book (PDF pp. 265–267), from the start of Newton's Law of Cooling (p. 237, just after the graphical check of Example 2) through Example 4, ending just before the Section 3.8 exercises. Newton's Law of Cooling and the change of variable that reduces it to $dy/dt = ky$ (Example 3, Figure 3), then compound interest and its continuous limit $A(t) = A_0e^{rt}$ (Example 4).*
 
 ---
 
@@ -121,7 +121,7 @@ which is to be expected. The graph of the temperature function is shown in Figur
 
 **Never reaching $44^\circ$.** The model says the soda gets arbitrarily close to $44^\circ$F but never equals it in finite time. Physically, after a few hours the difference is far below what a thermometer can measure. Mathematically, this is a horizontal asymptote (Section 2.6), and the practical stand-in for "reaches equilibrium" is a few multiples of the time constant $1/|k| \approx 60$ minutes.
 
-**Forensic application.** Exercises 13–16 run the same template. Investigators use exactly this model in reverse to estimate time of death from two body-temperature readings; the same model, with the same two-logarithm solution, returns in Section 9.4 and its exercises.
+**Forensic application.** Exercises 13–16 run the same template. Investigators use exactly this model in reverse to estimate time of death from two body-temperature readings; the same model, with the same two-logarithm solution, returns in the exercises of Sections 9.1 and 9.2 (the cooling cup of coffee).
 
 ---
 

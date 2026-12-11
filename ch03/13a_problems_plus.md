@@ -429,7 +429,7 @@ where $m_1$ and $m_2$ are the slopes of $L_1$ and $L_2$, respectively.
   - (i) $y = x^2$ and $y = (x - 2)^2$
   - (ii) $x^2 - y^2 = 3$ and $x^2 - 4x + y^2 + 3 = 0$
 
-*Strategy.* (a) Each line makes an angle $\phi_i$ with the $x$-axis, where $\tan\phi_i = m_i$; the angle between them is $\phi_2 - \phi_1$. Apply $\tan(x - y) = \dfrac{\tan x - \tan y}{1 + \tan x\tan y}$. (b) Find the intersection points first (in (ii) subtract the equations to eliminate $y^2$), then the two slopes at each point (implicit differentiation in (ii)), then $\alpha$. Take the absolute value to get the acute angle. Part (ii) has a pleasant surprise.
+*Strategy.* (a) Each line makes an angle $\phi_i$ with the $x$-axis, where $\tan\phi_i = m_i$; the angle between them is $\phi_2 - \phi_1$. Apply $\tan(x - y) = \dfrac{\tan x - \tan y}{1 + \tan x\tan y}$. (b) Find the intersection points first (in (ii) **add** the equations to eliminate $y^2$, and discard any root that gives $y^2 < 0$), then the two slopes at each point (implicit differentiation in (ii)), then $\alpha$. Take the absolute value to get the acute angle.
 
 ### Reflecting mirrors (Problems 18–19)
 

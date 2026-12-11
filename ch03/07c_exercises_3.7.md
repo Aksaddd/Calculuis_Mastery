@@ -91,13 +91,13 @@
 {
   "title": "Exercise 6(b) — a position graph",
   "width": 340, "height": 260,
-  "xRange": [-0.3, 4.3], "yRange": [-8, 17],
-  "xStep": 1, "yStep": 4,
+  "xRange": [-0.3, 4.3], "yRange": [-7.5, 9.5],
+  "xStep": 1, "yStep": 2,
   "xLabel": "t", "yLabel": "s",
   "curves": [
-    {"fn": "(x - 2)*(x - 4)*(x + 2)", "domain": [0, 4], "color": "#c2185b", "width": 2.2}
+    {"fn": "(x - 2)*(x - 4)*(1 - 0.32*x + 1.68*x^2 - 0.34*x^3)", "domain": [0, 4], "color": "#c2185b", "width": 2.2}
   ],
-  "caption": "Approximate shape: crosses at t = 2, minimum near t = 3, back to 0 at t = 4."
+  "caption": "Shape only: concave up at first, a less steep 'shoulder' (concave down) around t = 1 to 2, crosses at t = 2, minimum near t = 3, back to 0 at t = 4."
 }
 ```
 

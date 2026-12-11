@@ -27,8 +27,8 @@ If we sketch the graph of the function $f(x) = \sin x$ and use the interpretatio
 *Margin note: TEC Visual 3.3 shows an animation of Figure 1.*
 
 > **Figure 1 — The graph of $\sin x$ and the graph of its slope.** Two stacked graphs sharing the same horizontal scale.
-> - **Top panel:** the blue curve $y = f(x) = \sin x$, drawn from about $x = -2.2\pi$ to $x = 2.2\pi$, with tick marks at $\frac{\pi}{2}$, $\pi$, $2\pi$. Short horizontal (pink) tangent segments sit at the peaks and troughs: at $x = -\frac{3\pi}{2}$ and $x = \frac{\pi}{2}$ (maxima, height 1) and at $x = -\frac{\pi}{2}$ and $x = \frac{3\pi}{2}$ (minima, height $-1$).
-> - Thin vertical guide lines drop from each of those four points down to the second panel.
+> - **Top panel:** the blue curve $y = f(x) = \sin x$, drawn from about $x = -2.2\pi$ to $x = 2.2\pi$, with tick marks at $\frac{\pi}{2}$, $\pi$, $2\pi$. Short horizontal (pink) tangent segments sit at the peaks and troughs: at $x = -\frac{3\pi}{2}$ and $x = \frac{\pi}{2}$ (maxima, height 1) and at $x = -\frac{\pi}{2}$ and $x = \frac{3\pi}{2}$ (minima, height $-1$). Three more short pink tangent segments lie along the curve where it crosses the axis: at $x = -\pi$ and $x = \pi$ (slope $-1$) and at $x = 0$ (slope $1$).
+> - Thin vertical guide lines drop from each of the four horizontal-tangent points and from $x = \pm\pi$ down to the second panel.
 > - **Bottom panel:** the pink curve $y = f'(x)$, the graph of the slopes of the top curve. It crosses the $x$-axis exactly where the guide lines land (where the sine curve has horizontal tangents), is highest (value 1) at $x = 0$ and $x = \pm 2\pi$ where the sine curve is steepest upward, and lowest (value $-1$) at $x = \pm\pi$ where it is steepest downward. The bottom curve is visibly the cosine curve.
 
 ```plot
@@ -43,12 +43,17 @@ If we sketch the graph of the function $f(x) = \sin x$ and use the interpretatio
     {"data": [[-5.21, 1], [-4.21, 1]], "mode": "line", "color": "#c2185b", "width": 2},
     {"data": [[-2.07, -1], [-1.07, -1]], "mode": "line", "color": "#c2185b", "width": 2},
     {"data": [[1.07, 1], [2.07, 1]], "mode": "line", "color": "#c2185b", "width": 2},
-    {"data": [[4.21, -1], [5.21, -1]], "mode": "line", "color": "#c2185b", "width": 2}
+    {"data": [[4.21, -1], [5.21, -1]], "mode": "line", "color": "#c2185b", "width": 2},
+    {"data": [[-3.6416, 0.5], [-2.6416, -0.5]], "mode": "line", "color": "#c2185b", "width": 2},
+    {"data": [[-0.5, -0.5], [0.5, 0.5]], "mode": "line", "color": "#c2185b", "width": 2},
+    {"data": [[2.6416, 0.5], [3.6416, -0.5]], "mode": "line", "color": "#c2185b", "width": 2}
   ],
   "lines": [
     {"type": "vertical", "x": -4.7124, "color": "#999", "dash": "3 3"},
+    {"type": "vertical", "x": -3.1416, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": -1.5708, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": 1.5708, "color": "#999", "dash": "3 3"},
+    {"type": "vertical", "x": 3.1416, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": 4.7124, "color": "#999", "dash": "3 3"}
   ],
   "annotations": [
@@ -56,7 +61,7 @@ If we sketch the graph of the function $f(x) = \sin x$ and use the interpretatio
     {"x": 3.05, "y": -0.3, "text": "π", "color": "#555"},
     {"x": 6.1, "y": -0.3, "text": "2π", "color": "#555"}
   ],
-  "caption": "Horizontal tangents (slope 0) at x = ±π/2, ±3π/2; steepest at the zeros of sin x."
+  "caption": "Horizontal tangents (slope 0) at x = ±π/2, ±3π/2; slope ±1 (steepest) at the zeros x = 0, ±π."
 }
 ```
 
@@ -72,11 +77,15 @@ If we sketch the graph of the function $f(x) = \sin x$ and use the interpretatio
   ],
   "lines": [
     {"type": "vertical", "x": -4.7124, "color": "#999", "dash": "3 3"},
+    {"type": "vertical", "x": -3.1416, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": -1.5708, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": 1.5708, "color": "#999", "dash": "3 3"},
+    {"type": "vertical", "x": 3.1416, "color": "#999", "dash": "3 3"},
     {"type": "vertical", "x": 4.7124, "color": "#999", "dash": "3 3"}
   ],
   "points": [
+    {"x": -3.1416, "y": -1, "style": "filled"},
+    {"x": 3.1416, "y": -1, "style": "filled"},
     {"x": -4.7124, "y": 0, "style": "filled"},
     {"x": -1.5708, "y": 0, "style": "filled"},
     {"x": 1.5708, "y": 0, "style": "filled"},
@@ -360,7 +369,7 @@ $$= x^2\cos x + 2x\sin x$$
     {"type": "vertical", "x": -2.289, "color": "#aaa", "dash": "3 3"},
     {"type": "vertical", "x": 2.289, "color": "#aaa", "dash": "3 3"}
   ],
-  "caption": "y′ = 0 exactly where y has a horizontal tangent: x = 0 and x ≈ ±2.29 (roots of x tan x = −2)."
+  "caption": "y′ = 0 exactly where y has a horizontal tangent: x = 0 and x ≈ ±2.29 (nonzero roots of tan x = −x/2)."
 }
 ```
 
@@ -368,7 +377,7 @@ $$= x^2\cos x + 2x\sin x$$
 
 $$x^2\cos x + 2x\sin x = x(x\cos x + 2\sin x) = 0$$
 
-so either $x = 0$ or $x\cos x + 2\sin x = 0$, i.e. $\tan x = -\frac{2}{x}$, whose roots in $[-4, 4]$ are $x \approx \pm 2.289$ (found numerically). That matches the turning points in Figure 3. Also: $y$ is **odd** ($x^2$ is even and $\sin x$ is odd, and even $\times$ odd is odd), and the derivative of an odd function is even, which is why the pink curve is symmetric about the $y$-axis.
+so either $x = 0$ or $x\cos x + 2\sin x = 0$, i.e. $\tan x = -\frac{x}{2}$, whose nonzero roots in $[-4, 4]$ are $x \approx \pm 2.289$ (found numerically). That matches the turning points in Figure 3. Also: $y$ is **odd** ($x^2$ is even and $\sin x$ is odd, and even $\times$ odd is odd), and the derivative of an odd function is even, which is why the pink curve is symmetric about the $y$-axis.
 
 **Common traps.**
 - **$\frac{d}{dx}(x^2\sin x) \neq 2x\cos x$.** The derivative of a product is not the product of the derivatives (Section 3.2).

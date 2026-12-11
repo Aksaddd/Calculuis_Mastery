@@ -374,8 +374,10 @@ $$y' = \frac{p}{q}\,x^{(p/q) - 1}$$
 **58.**
 - (a) One way of defining $\sec^{-1}x$ is to say that $y = \sec^{-1}x \iff \sec y = x$ and $0 \le y < \pi/2$ or $\pi \le y < 3\pi/2$. Show that, with this definition,
 $$\frac{d}{dx}\left(\sec^{-1}x\right) = \frac{1}{x\sqrt{x^2 - 1}}$$
-- (b) Another way of defining $\sec^{-1}x$ that is sometimes used is to say that $y = \sec^{-1}x \iff \sec y = x$ and $0 \le y \le \pi$, $y \neq \pi/2$. Show that, with this definition,
+- (b) Another way of defining $\sec^{-1}x$ that is sometimes used is to say that $y = \sec^{-1}x \iff \sec y = x$ and $0 \le y \le \pi$, $y \neq 0$. Show that, with this definition,
 $$\frac{d}{dx}\left(\sec^{-1}x\right) = \frac{1}{|x|\sqrt{x^2 - 1}}$$
+
+*(Part (b) is transcribed as printed, "$y \neq 0$"; the value that must be excluded is evidently $y = \pi/2$, where $\sec y$ is undefined.)*
 
 *In both parts, implicit differentiation gives $\frac{dy}{dx} = \frac{1}{\sec y\tan y}$, and $\tan^2 y = \sec^2 y - 1 = x^2 - 1$. The whole exercise is about the sign of $\tan y$ on the chosen range of $y$: that is where the two definitions differ.*
 

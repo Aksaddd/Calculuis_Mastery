@@ -1,6 +1,6 @@
 # Section 3.8 — Exponential Growth and Decay (Part A): The Law of Natural Growth, Population Growth, and Radioactive Decay
 
-*Covers pp. 233–236 of the book (PDF pp. 261–264), from the start of Section 3.8 (bottom half of p. 233, right after the Section 3.7 exercises) through Example 2. The differential equation $dy/dt = ky$ (Equation 1), Theorem 2 on its solutions, relative growth rate (Equation 3), the world-population model of Example 1 with Figure 1, and radioactive decay with half-life in Example 2.*
+*Covers pp. 233–237 of the book (PDF pp. 261–265), from the start of Section 3.8 (bottom half of p. 233, right after the Section 3.7 exercises) through Example 2 and its graphical check (Figure 2, top of p. 237). The differential equation $dy/dt = ky$ (Equation 1), Theorem 2 on its solutions, relative growth rate (Equation 3), the world-population model of Example 1 with Figure 1, and radioactive decay with half-life in Example 2.*
 
 ---
 

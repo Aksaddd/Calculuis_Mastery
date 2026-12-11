@@ -28,7 +28,7 @@ $$\frac{dy}{dx} = 2(2x + 1)^4(x^3 - x + 1)^3(17x^3 + 6x^2 - 9x + 3)$$
 
 **Checking the factoring.** After pulling out $2(2x+1)^4(x^3 - x + 1)^3$, the first term leaves $2(2x + 1)(3x^2 - 1) = 2(6x^3 + 3x^2 - 2x - 1) = 12x^3 + 6x^2 - 4x - 2$ and the second leaves $5(x^3 - x + 1) = 5x^3 - 5x + 5$. Their sum is $17x^3 + 6x^2 - 9x + 3$. ✓
 
-**Factor out the lowest power of each repeated base.** This is the standard tidy-up for Chain Rule answers: here the lowest powers present are $(2x+1)^4$ and $(x^3 - x + 1)^3$. The factored form tells you where $dy/dx = 0$: at $x = -\tfrac12$, at the real root of $x^3 - x + 1$ (near $x \approx -1.32$), and at the real roots of the cubic $17x^3 + 6x^2 - 9x + 3$. Exercise 87(b) asks you to compare this with what a computer algebra system produces.
+**Factor out the lowest power of each repeated base.** This is the standard tidy-up for Chain Rule answers: here the lowest powers present are $(2x+1)^4$ and $(x^3 - x + 1)^3$. The factored form tells you where $dy/dx = 0$: at $x = -\tfrac12$, at the real root of $x^3 - x + 1$ (near $x \approx -1.32$), and at the one real root of the cubic $17x^3 + 6x^2 - 9x + 3$ (near $x \approx -1.03$, where $y$ has its small dip). Exercise 87(b) asks you to compare this with what a computer algebra system produces.
 
 *Margin note: The graphs of the functions $y$ and $y'$ in Example 6 are shown in Figure 1. Notice that $y'$ is large when $y$ increases rapidly and $y' = 0$ when $y$ has a horizontal tangent. So our answer appears to be reasonable.*
 

@@ -231,23 +231,24 @@ $$\sin x \approx x$$
 - (a) Use a linear approximation to estimate $f(0.9)$ and $f(1.1)$.
 - (b) Are your estimates in part (a) too large or too small? Explain.
 
-> **Exercise 43 graph — $y = f'(x)$.** A square grid with unit spacing, $x$ from about $-1$ to $5$ and $y$ from $0$ to about $5$; the ticks $0$ and $1$ are labelled on each axis. A magenta curve labelled $y = f'(x)$ comes down from the top left (about $(-0.7, 4.4)$), crosses the $y$-axis at $(0, 3)$, passes through $(1, 2)$, and keeps decreasing ever more slowly, to about $1.4$ at $x = 2$, $1$ at $x = 3$, and $0.7$ at $x = 4.8$. It stays above the $x$-axis throughout.
+> **Exercise 43 graph — $y = f'(x)$.** A square grid with unit spacing, $x$ from $-1$ to $5$ and $y$ from $-1$ to $5$ (one row of the grid lies below the $x$-axis); the ticks $0$ and $1$ are labelled on each axis. A magenta curve labelled $y = f'(x)$ comes down from the top left (about $(-0.75, 4.35)$), crosses the $y$-axis at $(0, 3)$, passes through $(1, 2)$, and keeps decreasing ever more slowly, to about $1.4$ at $x = 2$, $1$ at $x = 3$, and $0.5$ at $x = 4.85$. It stays above the $x$-axis throughout.
 
 ```plot
 {
   "title": "Exercise 43 — the graph of the derivative y = f′(x)",
   "width": 420, "height": 340,
-  "xRange": [-1, 5], "yRange": [0, 5],
+  "xRange": [-1, 5], "yRange": [-1, 5],
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.4 + 2.6*exp(-0.486*x)", "domain": [-0.75, 4.8], "color": "#c2185b", "width": 2.4, "label": "y = f′(x)"}
+    {"fn": "12/(x + 3) - 1", "domain": [-0.75, 4.85], "color": "#c2185b", "width": 2.4, "label": "y = f′(x)"}
   ],
   "points": [
     {"x": 0, "y": 3, "style": "filled", "color": "#c2185b"},
-    {"x": 1, "y": 2, "style": "filled", "color": "#c2185b", "label": "(1, 2)"}
+    {"x": 1, "y": 2, "style": "filled", "color": "#c2185b", "label": "(1, 2)"},
+    {"x": 3, "y": 1, "style": "filled", "color": "#c2185b"}
   ],
-  "caption": "Read off the grid: f′(0) = 3, f′(1) = 2, and f′ is decreasing and positive."
+  "caption": "Read off the grid: f′(0) = 3, f′(1) = 2, f′(3) = 1; f′ is decreasing and positive. (Curve fitted to these grid points as 12/(x + 3) − 1.)"
 }
 ```
 

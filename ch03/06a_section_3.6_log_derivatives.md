@@ -161,8 +161,8 @@ $$= \frac{x - 2 - \tfrac{1}{2}(x + 1)}{(x + 1)(x - 2)} = \frac{x - 5}{2(x + 1)(x
   "xStep": 5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log((x + 1)/sqrt(x - 2))", "domain": [2.07, 21], "color": "#c2185b", "width": 2.2, "label": "f"},
-    {"fn": "(x - 5)/(2*(x + 1)*(x - 2))", "domain": [2.17, 21], "color": "#1f9bd1", "width": 2.2, "label": "f′"}
+    {"fn": "log((x + 1)/sqrt(x - 2))", "domain": [2.023, 21], "color": "#c2185b", "width": 2.2, "label": "f"},
+    {"fn": "(x - 5)/(2*(x + 1)*(x - 2))", "domain": [2.152, 21], "color": "#1f9bd1", "width": 2.2, "label": "f′"}
   ],
   "lines": [
     {"type": "vertical", "x": 2, "color": "#999", "dash": "4 4"}

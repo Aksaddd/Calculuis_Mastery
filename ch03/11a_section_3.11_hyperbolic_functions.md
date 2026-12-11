@@ -129,15 +129,15 @@ In the catenary equation, $x$ is the horizontal position measured from the lowes
 {
   "title": "Figure 4 — a catenary y = c + a cosh(x/a) hung between two towers",
   "width": 480, "height": 300,
-  "xRange": [-12, 12], "yRange": [0, 14],
+  "xRange": [-12, 12], "yRange": [0, 16],
   "xStep": 4, "yStep": 2,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "2 + 8*cosh(x/8)", "domain": [-10, 10], "color": "#c2185b", "width": 2.4, "label": "y = 2 + 8 cosh(x/8)"}
+    {"fn": "2 + 8*cosh(x/8)", "domain": [-8, 8], "color": "#c2185b", "width": 2.4, "label": "y = 2 + 8 cosh(x/8)"}
   ],
   "lines": [
-    {"type": "vertical", "x": -10, "yRange": [0, 15.0], "color": "#8a8f99", "width": 4},
-    {"type": "vertical", "x": 10, "yRange": [0, 15.0], "color": "#8a8f99", "width": 4}
+    {"type": "vertical", "x": -8, "yRange": [0, 14.35], "color": "#8a8f99", "width": 4},
+    {"type": "vertical", "x": 8, "yRange": [0, 14.35], "color": "#8a8f99", "width": 4}
   ],
   "points": [
     {"x": 0, "y": 10, "style": "filled", "color": "#c2185b", "label": "lowest point (0, c + a)", "labelDx": 8, "labelDy": 16}
