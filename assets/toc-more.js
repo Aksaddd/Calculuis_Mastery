@@ -1066,5 +1066,203 @@ window.CALC_TOC_MORE = [
     ]
    }
   ]
+ },
+ {
+  "chapter": "Chapter 11 — Infinite Sequences and Series",
+  "sections": [
+   {
+    "title": "11.1 Sequences",
+    "units": [
+     {
+      "id": "ch11/01a_section_11.1_sequences_limits",
+      "title": "11.1 Sequences: notation and limits"
+     },
+     {
+      "id": "ch11/01b_section_11.1_monotonic_bounded",
+      "title": "11.1 Monotonic and bounded sequences"
+     },
+     {
+      "id": "ch11/01c_exercises_11.1",
+      "title": "11.1 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.2 Series",
+    "units": [
+     {
+      "id": "ch11/02a_series_geometric",
+      "title": "11.2 Series: partial sums, geometric series"
+     },
+     {
+      "id": "ch11/02b_telescoping_divergence_test",
+      "title": "11.2 Telescoping, harmonic, Test for Divergence"
+     },
+     {
+      "id": "ch11/02c_exercises_11.2",
+      "title": "11.2 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.3 The Integral Test and Estimates of Sums",
+    "units": [
+     {
+      "id": "ch11/03a_integral_test_p_series",
+      "title": "11.3 Integral Test & p-series"
+     },
+     {
+      "id": "ch11/03b_estimating_sums_proof",
+      "title": "11.3 Estimating sums & proof"
+     },
+     {
+      "id": "ch11/03c_exercises_11.3",
+      "title": "11.3 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.4 The Comparison Tests",
+    "units": [
+     {
+      "id": "ch11/04a_comparison_test",
+      "title": "11.4 The Comparison Test"
+     },
+     {
+      "id": "ch11/04b_limit_comparison_estimating",
+      "title": "11.4 Limit Comparison & Estimating Sums"
+     },
+     {
+      "id": "ch11/04c_exercises_11.4",
+      "title": "11.4 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.5 Alternating Series",
+    "units": [
+     {
+      "id": "ch11/05a_alternating_series_test",
+      "title": "11.5 Alternating Series Test & estimates"
+     },
+     {
+      "id": "ch11/05b_exercises_11.5",
+      "title": "11.5 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.6 Absolute Convergence, Ratio and Root Tests",
+    "units": [
+     {
+      "id": "ch11/06a_absolute_convergence_ratio_test",
+      "title": "11.6 Absolute convergence & Ratio Test"
+     },
+     {
+      "id": "ch11/06b_root_test_rearrangements",
+      "title": "11.6 Root Test & rearrangements"
+     },
+     {
+      "id": "ch11/06c_exercises_11.6",
+      "title": "11.6 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.7 Strategy for Testing Series",
+    "units": [
+     {
+      "id": "ch11/07a_strategy_testing_series",
+      "title": "11.7 Strategy for testing series"
+     },
+     {
+      "id": "ch11/07b_exercises_11.7",
+      "title": "11.7 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.8 Power Series",
+    "units": [
+     {
+      "id": "ch11/08a_power_series_radius_interval",
+      "title": "11.8 Power Series"
+     },
+     {
+      "id": "ch11/08b_exercises_11.8",
+      "title": "11.8 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.9 Functions as Power Series",
+    "units": [
+     {
+      "id": "ch11/09a_power_series_from_geometric",
+      "title": "11.9 Series from the geometric series"
+     },
+     {
+      "id": "ch11/09b_differentiation_integration",
+      "title": "11.9 Differentiation and integration"
+     },
+     {
+      "id": "ch11/09c_exercises_11.9",
+      "title": "11.9 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.10 Taylor and Maclaurin Series",
+    "units": [
+     {
+      "id": "ch11/10a_taylor_maclaurin_series",
+      "title": "11.10 Taylor & Maclaurin series"
+     },
+     {
+      "id": "ch11/10b_binomial_series_applications",
+      "title": "11.10 Binomial series & uses"
+     },
+     {
+      "id": "ch11/10c_exercises_11.10",
+      "title": "11.10 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "11.11 Applications of Taylor Polynomials",
+    "units": [
+     {
+      "id": "ch11/11a_approximating_functions_polynomials",
+      "title": "11.11 Approximating functions"
+     },
+     {
+      "id": "ch11/11b_applications_to_physics",
+      "title": "11.11 Applications to physics"
+     },
+     {
+      "id": "ch11/11c_exercises_11.11",
+      "title": "11.11 Exercises"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 11 Review",
+    "units": [
+     {
+      "id": "ch11/12a_chapter_11_review",
+      "title": "Chapter 11 Review"
+     }
+    ]
+   },
+   {
+    "title": "Chapter 11 Problems Plus",
+    "units": [
+     {
+      "id": "ch11/13a_problems_plus",
+      "title": "Ch. 11 Problems Plus"
+     }
+    ]
+   }
+  ]
  }
 ];

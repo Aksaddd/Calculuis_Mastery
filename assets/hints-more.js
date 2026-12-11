@@ -535,6 +535,107 @@ window.CalcHints = Object.assign(window.CalcHints || {}, {
   "21": "Follow the proof of Theorem 1, but with the directrix on the left. The distance from P(r, θ) to the line x = −d is now d + r cos θ. Set r = e times that distance and solve for r.",
   "27": "Halve the major axis to get the semimajor axis a, then substitute a and e into Equation 7. The comet is farthest from the sun at aphelion, so use the aphelion formula from (8)."
  },
+ "ch11/01c_exercises_11.1": {
+  "13": "Look at the numerators and denominators apart from the sign: both are powers of a single number. Then decide which power of -1 gives a positive first term.",
+  "15": "Compute the six fractions and write them as decimals so the trend is easy to see. To confirm your guess, divide the numerator and the denominator by n.",
+  "19": "Divide the numerator and the denominator by n^2, the highest power in the denominator. Then use the fact that 1/n^r tends to 0 for r > 0.",
+  "35": "The numerator cos^2 n is trapped between two fixed numbers. Use that to squeeze the whole fraction between 0 and a sequence whose limit you already know from the boxed result on r^n.",
+  "36": "Use a law of logarithms to combine the difference into a single logarithm. Then apply Theorem 7 to move the limit inside ln, which is continuous.",
+  "43": "Ask whether there is any number L that the terms stay close to for good. The terms keep returning to 1 and to 0 forever, so test a candidate limit against both values with a small epsilon.",
+  "54": "Write out the first several terms from the recursion and look for a repeating pattern. Then ask whether that pattern settles on one number. Do part (b) the same way, starting from the new first term.",
+  "59": "Decide which of the two numbers acts as the bound the Monotonic Sequence Theorem needs for a decreasing sequence. Then think about where the limit can sit relative to the first term and to that bound.",
+  "61": "Compare a_n with a_(n+1): the numerators are equal, so the size of the denominator decides which is larger. For boundedness, find the largest term and note that every term is positive.",
+  "69": "Follow the template of Example 13. Prove a_(n+1) > a_n by induction, using that x -> 3 - 1/x is increasing for x > 0, and prove a_n < 3 by induction. Once the limit L is known to exist, it satisfies L = 3 - 1/L; keep only the root that is consistent with the terms."
+ },
+ "ch11/02c_exercises_11.2": {
+  "3": "Write the first few terms out: the series is geometric, so identify its first term (n = 1) and the ratio between consecutive terms before deciding anything.",
+  "9": "For (a) divide top and bottom by n and take the limit. For (b), compare that limit with 0 and recall what the Test for Divergence says.",
+  "17": "Split 4^n as 4 · 4^(n−1) so the term becomes a constant times (something)^(n−1); then read off a and r.",
+  "31": "Before looking for a sum, find the limit of the terms: what does arctan n approach as n grows?",
+  "35": "Factor n² − 1 and use partial fractions; the two pieces differ in index by 2, so expect two leading and two trailing terms to survive the cancellation.",
+  "41": "Write the decimal as 2/10 + 2/100 + 2/1000 + ⋯ and treat it as a geometric series.",
+  "47": "The term is (x/3)^n, so this is geometric with ratio x/3; convergence requires the absolute value of the ratio to be less than 1. Mind that the first term is the n = 1 term.",
+  "55": "Each term is the difference of consecutive partial sums, a_n = s_n − s_(n−1) for n ≥ 2 (and a_1 = s_1); the sum of the series is the limit of s_n.",
+  "59": "Write (1 + c)^(−n) as (1/(1 + c))^n: a geometric series whose first term is the n = 2 term. Set its sum equal to 2 and solve, keeping only values that make the ratio less than 1 in absolute value.",
+  "65": "Ask whether the series 1 − 1 + 1 − 1 + ⋯ converges at all; look at its partial sums. Inserting or removing brackets is only justified for convergent series.",
+  "71": "With positive terms, what kind of sequence are the partial sums? Combine that with the bound and recall the Monotonic Sequence Theorem from Section 11.1.",
+  "73": "Count how many intervals are removed at step n and how long each is; the total removed length is a geometric series. For (b) do the same with the number and area of squares removed at each step."
+ },
+ "ch11/03c_exercises_11.3": {
+  "7": "Take f(x) = x e^{-x}; its derivative (1 - x)e^{-x} shows it decreases for x > 1. Integrate by parts with u = x, dv = e^{-x} dx, then let the upper limit go to infinity.",
+  "11": "Write each denominator as a power of its position: 8 = 2^3, 27 = 3^3, and so on. Once you see the general term, decide which p-series this is.",
+  "17": "f(x) = 1/(x^2 + 4) is continuous, positive and decreasing, and its antiderivative is an arctangent: (1/2) tan^{-1}(x/2). Check whether that has a finite limit as x grows.",
+  "21": "Confirm 1/(x ln x) decreases for x ≥ 2, then substitute u = ln x so that dx/x becomes du. The integral becomes one of the form ∫ du/u; ask what ln u does as u → ∞.",
+  "33": "For f(x) = 1/x^2 first compute ∫_n^∞ dx/x^2 = 1/n; that single formula drives all three parts. Use it as the error bound in (a), plug n = 10 and n = 11 into (3) for (b), and solve 1/n < 0.001 for (c).",
+  "39": "Inequality (4) with f(x) = 1/x bounds 1/2 + ... + 1/n by ∫_1^n dx/x = ln n; add the first term back. For (b), evaluate 1 + ln n at n = 10^6 and n = 10^9 using ln 10 ≈ 2.3026."
+ },
+ "ch11/04c_exercises_11.4": {
+  "1": "Ask which way the inequality must point for the Comparison Test to work with a convergent benchmark. Being larger than a finite sum leaves room for anything, so look for an example of each possible outcome in that case.",
+  "8": "Split the fraction into 4/2^n + (3/2)^n. Then look at the size of the second piece's ratio, or check whether the terms even go to 0.",
+  "10": "Keep only the highest powers: the terms behave like n^2/(3n^4). Compare with the p-series of 1/n^2, by the limit test or by bounding the numerator by n^2.",
+  "17": "For large n, sqrt(n^2 + 1) is about n, so the terms are about 1/n. Use the Limit Comparison Test against the harmonic series.",
+  "31": "Recall that sin(x)/x tends to 1 as x tends to 0. With x = 1/n, this gives a limit-comparison ratio against 1/n.",
+  "37": "Every digit is at most 9, so each term is at most 9/10^n. Compare with that geometric series.",
+  "41": "For (a), copy the proof of the Limit Comparison Test: a ratio tending to infinity is eventually larger than 1, so a_n > b_n from some point on. For (b), pick b_n = 1/n in both parts."
+ },
+ "ch11/05b_exercises_11.5": {
+  "3": "Write the general term as (-1)^(n-1) times 4/(n+6) and identify b_n. Then check the two conditions: is b_n decreasing, and does it tend to 0?",
+  "7": "Begin with condition (ii): divide the top and bottom of (3n-1)/(2n+1) by n to find its limit. If that limit is not 0, use a different test from the one you started with.",
+  "11": "Take b_n = n^2/(n^3+4) and study the related function f(x) = x^2/(x^3+4). The sign of f'(x) tells you from which n on the terms decrease, and that is all condition (i) needs.",
+  "13": "Before checking whether the terms decrease, look at the limit of n/ln n as n goes to infinity (l'Hospital's Rule helps). Which test does the answer point you to?",
+  "17": "For n >= 2 the angle pi/n lies in (0, pi/2], where sine is positive and increasing. Use that to show b_n = sin(pi/n) decreases, then find its limit.",
+  "23": "The error after n terms is at most b_(n+1) = 1/(n+1)^6. Find the smallest n for which this is below 0.00005.",
+  "32": "Split into cases by the sign of p. When p <= 0, ask what happens to the terms. When p > 0, check that 1/n^p decreases to 0."
+ },
+ "ch11/06c_exercises_11.6": {
+  "4": "An exponential sits over a power of n, so use the Ratio Test. Once the absolute value removes the signs, see what the 2^n part and the n^4 part each contribute to the limit.",
+  "13": "Rewrite 4^{2n+1} as 4·16^n, so that the term looks like (10/16)^n divided by something of size n. Then either the Ratio Test or a comparison with a geometric series settles it.",
+  "19": "The signs of cos(nπ/3) follow a pattern but do not alternate, so work with absolute values. Bound |cos(nπ/3)| by 1 and compare with a series whose terms are 1/n!.",
+  "21": "The whole term is raised to the nth power, so take the nth root. That leaves a rational function of n, whose limit you read off from the leading coefficients.",
+  "29": "You never need a closed formula for a_n: the recursion gives the ratio a_{n+1}/a_n directly. Find the limit of that ratio and compare it with 1.",
+  "31": "Work out the limit of |a_{n+1}/a_n| for each of the four series. Notice which ones are built only from powers of n, with no exponential factor.",
+  "33": "For (a), apply the Ratio Test with x fixed: the ratio of consecutive terms is |x|/(n+1). For (b), use the fact that the terms of a convergent series must tend to 0."
+ },
+ "ch11/08b_exercises_11.8": {
+  "3": "Apply the Ratio Test to |x^n/√n|; the ratio of the square roots tends to 1, leaving |x|. Then test x = 1 and x = −1 separately, using a p-series with p = 1/2 for one and the Alternating Series Test for the other.",
+  "7": "In the ratio |a_{n+1}/a_n|, cancel n! against (n+1)! so that only |x|/(n+1) is left. Ask what that tends to for a fixed x, and what this means for the radius.",
+  "15": "The centre is 2, and the Ratio Test reduces to |x − 2| times a ratio of quadratics that tends to 1. At both endpoints, compare the absolute values of the terms with Σ1/n².",
+  "23": "Treat 2x − 1 as one quantity: the ratio of successive terms is (n+1)|2x − 1|. Decide for which x this can stay bounded, and remember that every power series converges at its centre.",
+  "24": "Going from n to n+1 multiplies the product 2·4·…·(2n) by one new factor, 2n+2. Cancel the product and look at what remains of the ratio as n → ∞.",
+  "29": "Convergence at x = 4 tells you that the radius of convergence of Σ c_n x^n is at least 4. For each part, compare the distance of the new point from the centre 0 with 4, and ask whether Theorem 3 decides the case.",
+  "37": "Split f into its even-power terms and its odd-power terms. Each part is a geometric series in x², so find where it converges and add the two sums."
+ },
+ "ch11/09c_exercises_11.9": {
+  "5": "Factor 3 out of the denominator so it reads 3(1 - x/3); now the fraction is a constant times 1/(1 - r) with r = x/3, and the geometric series converges exactly when |r| < 1.",
+  "8": "Treat the x on top as a multiplier to bring in at the end. Write 1/(1 + 2x^2) as 1/(1 - (-2x^2)) and substitute into the geometric series; convergence needs |-2x^2| < 1.",
+  "13": "Start from the series for 1/(1 + x), which is the geometric series with x replaced by -x. Differentiating 1/(1 + x) gives -1/(1 + x)^2, so watch the sign; differentiating once more takes you from the square to the cube.",
+  "15": "The derivative of ln(5 - x) is -1/(5 - x); expand 1/(5 - x) by factoring out 5, integrate term by term, and fix the constant by setting x = 0, where the function equals ln 5.",
+  "21": "Split the logarithm as ln(1 + x) - ln(1 - x) and use the series for each (Example 6 with x and with -x). Subtracting makes all the even-power terms cancel.",
+  "23": "Write 1/(1 - t^8) as a geometric series in t^8, multiply each term by t, and only then integrate term by term; the radius comes from the condition |t^8| < 1.",
+  "35": "Differentiate the series term by term and shift the index so the result starts at n = 0; compare it with the original. For part (b), a function equal to its own derivative is a constant multiple of e^x, so find the constant from f(0).",
+  "37": "All three series have the same radius by Theorem 2, so the work is at the endpoints x = 1 and x = -1. Write out f' and f'' explicitly and compare each endpoint series with a p-series or an alternating series."
+ },
+ "ch11/10c_exercises_11.10": {
+  "5": "Differentiate (1 − x)^(−2) three or four times and evaluate each result at 0. Write each value as a product of consecutive integers, then divide by n! to find the pattern in the coefficients.",
+  "15": "Every derivative of e^x is e^x, so each derivative evaluated at the center 3 is the same constant. Put that constant into the Taylor formula with powers of (x − 3).",
+  "27": "First factor 2 out of the base so you get 2^(−3)(1 + x/2)^(−3), which has a leading 1. Then use the binomial series with k = −3 and x/2 in place of x, and remember the substitution changes the radius.",
+  "33": "Start from the cosine series, replace its variable by x²/2, simplify the powers of 2, and then multiply every term by x.",
+  "35": "Write the function as x·(4 + x²)^(−1/2), then factor the 4 out to get (x/2)(1 + x²/4)^(−1/2). Use the binomial series with k = −1/2, and find R from the condition |x²/4| < 1.",
+  "39": "Replace x by x² in the cosine series from Table 1; the radius stays infinite. When you graph, compare how far from 0 each Taylor polynomial keeps tracking the curve as its degree goes up.",
+  "45": "For (a), use the binomial series with k = −1/2 and −x² in place of x. For (b), note that sin⁻¹x is the antiderivative of the function in (a) that equals 0 at 0, so integrate term by term.",
+  "57": "Write out the sine series through the x⁵ term and subtract. The x and x³ terms cancel exactly, so the numerator begins with a multiple of x⁵.",
+  "59": "Find the series for e^(−x²) by substituting −x² into the series for e^x, write out the cosine series, and multiply the two like polynomials. Keep terms up to x⁴ and collect like powers.",
+  "63": "Compare the general term with the series for e^u. Ask which choice of u makes uⁿ/n! equal to (−1)ⁿx⁴ⁿ/n!."
+ },
+ "ch11/11c_exercises_11.11": {
+  "5": "Compute cos x and its first three derivatives, then evaluate each at π/2. Half of the values are zero, so only a couple of terms survive in T₃.",
+  "9": "Skip repeated differentiation: write down the Maclaurin series of e^{-2x} by substituting -2x into the series for e^x, then multiply by x and keep the terms up to x³.",
+  "18": "Find the fourth derivative of ln(1 + 2x). Its absolute value decreases as x grows, so on [0.5, 1.5] the bound M comes from the left endpoint, and |x - 1| is at most 0.5.",
+  "19": "Taylor's Inequality with n = 3 needs a bound on the fourth derivative of e^{x²}. Compute it with the product and chain rules, note that every term is increasing on [0, 0.1], and evaluate at x = 0.1 to get M.",
+  "25": "Every derivative of e^x is e^x, which is below e^{0.1} < 3 on [0, 0.1]. So the remainder after T_n is at most 3(0.1)^{n+1}/(n+1)!. Find the smallest n that pushes this below 0.00001, then count the terms in T_n.",
+  "31": "Let s(t) be the position, so s'(0) is the given speed and s''(0) is the given acceleration. The second-degree Taylor polynomial of s at 0 then gives the distance after t = 1. For the minute, think about whether the acceleration is likely to stay constant for that long.",
+  "33": "Factor q/D² out of both terms so that the second becomes (1 + d/D)^{-2}. Expand that with the binomial series in powers of d/D and see which term survives first after the subtraction."
+ },
  "05_exercises_1.1": {
   "2": "Every part is a grid-reading question. For (b), look for the points where the two curves cross. For (e) and (f), the domain is the horizontal extent of each curve from endpoint to endpoint, and the range is its vertical extent, from the lowest point to the highest.",
   "9": "Describe the graph in stages: where it climbs fast, where it levels off, and where it breaks pattern. Focus on the sudden drop and recovery around age 30. Ask what kind of real event makes a weight fall quickly, stay low for a few years, and then rebound.",
