@@ -5,7 +5,7 @@
 // style.css (with Eureka's additions appended once). assets/app.js is copied with Eureka's changes applied: the storage
 // key under the class prefix (calculus-, so progress is saved to the student's account) and the page titles.
 // calculus/notes/index.html is Eureka's own (class bar, vendored KaTeX and marked) and is not overwritten; it must load
-// hints-more.js and toc-more.js.
+// hints-more.js and toc-more.js. assets/spine.js (the chapter-jump rail) is Eureka's own too and is never copied.
 "use strict";
 const fs = require("fs"), path = require("path");
 const SRC = path.resolve(__dirname, ".."), DST = path.join(path.resolve(process.argv[2] || "../eureka"), "calculus/notes");
