@@ -183,8 +183,8 @@ Here $f$ is the larger function and $g$ the smaller, both non-negative from $a$ 
 ```plot
 { "title": "Figure 12 — f(x) ≥ g(x) ≥ 0 for x ≥ a", "width": 460, "height": 280,
   "xRange": [0, 10], "yRange": [0, 2], "xStep": 1, "yStep": 0.5,
-  "curves": [{"fn": "1.8/(x - 0.2)", "domain": [1, 10], "label": "f"}, {"fn": "1.2/((x-0.2)*(x-0.2))", "domain": [1, 10], "color": "#b04a2f", "label": "g"}],
-  "fills": [{"fn": "1.2/((x-0.2)*(x-0.2))", "domain": [1, 10], "color": "#b04a2f", "opacity": 0.18}],
+  "curves": [{"fn": "1.8/(x - 0.2)", "domain": [1, 10], "label": "f"}, {"fn": "1.2/((x-0.2)*(x-0.2))", "domain": [1, 10], "color": "#24603a", "label": "g"}],
+  "fills": [{"fn": "1.2/((x-0.2)*(x-0.2))", "domain": [1, 10], "color": "#24603a", "opacity": 0.18}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 1, "y": -0.08, "text": "a"}, {"x": 3, "y": 0.85, "text": "f"}, {"x": 2.4, "y": 0.13, "text": "g"}] }
 ```
@@ -214,7 +214,7 @@ So taking $f(x) = e^{-x}$ and $g(x) = e^{-x^2}$ in the Comparison Theorem, $\int
 ```plot
 { "title": "Figure 13 — y = e^(−x) and y = e^(−x²)", "width": 460, "height": 280,
   "xRange": [0, 3], "yRange": [0, 1.2], "xStep": 0.5, "yStep": 0.25,
-  "curves": [{"fn": "exp(-x)", "label": "y = e^(−x)"}, {"fn": "exp(-x*x)", "color": "#b04a2f", "label": "y = e^(−x²)"}],
+  "curves": [{"fn": "exp(-x)", "label": "y = e^(−x)"}, {"fn": "exp(-x*x)", "color": "#24603a", "label": "y = e^(−x²)"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 1, "y": 0.3679, "label": "(1, 1/e)"}] }
 ```

@@ -66,7 +66,7 @@
 { "title": "Exercise 5 — u, v, w", "width": 420, "height": 200, "xRange": [-0.5, 6], "yRange": [-0.5, 1.5],
   "arrows": [ {"from": [2.6, 1], "to": [0, 0.1], "color": "#1f6fb2", "label": "u"},
               {"from": [3.2, 1], "to": [4.3, 0], "color": "#2e8b57", "label": "v"},
-              {"from": [5.2, 0.2], "to": [5.2, 1.1], "color": "#b04a2f", "label": "w"} ] }
+              {"from": [5.2, 0.2], "to": [5.2, 1.1], "color": "#24603a", "label": "w"} ] }
 ```
 
 **6.** Copy the vectors in the figure and use them to draw:
@@ -163,8 +163,8 @@
 
 ```plot
 { "title": "Exercise 28 — 20 lb at 45°, 16 lb at −30°", "width": 360, "height": 300, "xRange": [-4, 24], "yRange": [-12, 18], "xStep": 4, "yStep": 4,
-  "arrows": [ {"from": [0, 0], "to": [14.14, 14.14], "color": "#b04a2f", "label": "20 lb"},
-              {"from": [0, 0], "to": [13.86, -8], "color": "#b04a2f", "label": "16 lb"} ],
+  "arrows": [ {"from": [0, 0], "to": [14.14, 14.14], "color": "#24603a", "label": "20 lb"},
+              {"from": [0, 0], "to": [13.86, -8], "color": "#24603a", "label": "16 lb"} ],
   "annotations": [ {"x": 5, "y": 2.5, "text": "45°"}, {"x": 6, "y": -1.6, "text": "30°"} ] }
 ```
 
@@ -174,8 +174,8 @@
 
 ```plot
 { "title": "Exercise 29 — 200 N at 60°, 300 N along −x", "width": 400, "height": 280, "xRange": [-340, 160], "yRange": [-40, 220], "xStep": 100, "yStep": 50,
-  "arrows": [ {"from": [0, 0], "to": [100, 173.2], "color": "#b04a2f", "label": "200 N"},
-              {"from": [0, 0], "to": [-300, 0], "color": "#b04a2f", "label": "300 N"} ],
+  "arrows": [ {"from": [0, 0], "to": [100, 173.2], "color": "#24603a", "label": "200 N"},
+              {"from": [0, 0], "to": [-300, 0], "color": "#24603a", "label": "300 N"} ],
   "annotations": [ {"x": 45, "y": 25, "text": "60°"} ] }
 ```
 

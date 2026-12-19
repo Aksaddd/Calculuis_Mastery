@@ -48,13 +48,13 @@ Compare this with the definition of a line integral (16.2.2), where arc-length p
 { "title": "Figure 1 (left) — parameter domain D cut into subrectangles", "width": 420, "height": 300,
   "xRange": [0, 4.5], "yRange": [0, 3.5], "xStep": 0.5, "yStep": 0.5, "xLabel": "u", "yLabel": "v",
   "fills": [ {"polygon": [[0.5,0.5],[4,0.5],[4,3],[0.5,3]], "color": "#5b8fd1", "opacity": 0.12},
-             {"polygon": [[2,1.5],[2.5,1.5],[2.5,2],[2,2]], "color": "#b04a2f", "opacity": 0.5} ],
+             {"polygon": [[2,1.5],[2.5,1.5],[2.5,2],[2,2]], "color": "#24603a", "opacity": 0.5} ],
   "lines": [ {"type": "vertical", "x": 1, "color": "#999"}, {"type": "vertical", "x": 1.5, "color": "#999"},
              {"type": "vertical", "x": 2, "color": "#999"}, {"type": "vertical", "x": 2.5, "color": "#999"},
              {"type": "vertical", "x": 3, "color": "#999"}, {"type": "vertical", "x": 3.5, "color": "#999"},
              {"type": "horizontal", "y": 1, "color": "#999"}, {"type": "horizontal", "y": 1.5, "color": "#999"},
              {"type": "horizontal", "y": 2, "color": "#999"}, {"type": "horizontal", "y": 2.5, "color": "#999"} ],
-  "annotations": [ {"x": 2.25, "y": 2.2, "text": "R_ij", "color": "#b04a2f"},
+  "annotations": [ {"x": 2.25, "y": 2.2, "text": "R_ij", "color": "#24603a"},
                    {"x": 3.6, "y": 3.2, "text": "D"},
                    {"x": 2.25, "y": 1.3, "text": "Δu"}, {"x": 2.75, "y": 1.75, "text": "Δv"} ] }
 ```
@@ -63,7 +63,7 @@ Compare this with the definition of a line integral (16.2.2), where arc-length p
 { "type": "3d", "title": "Figure 1 (right) — the surface S, a patch S_ij and a sample point P*_ij", "width": 460, "height": 360,
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]},
   "surfaces": [ {"fn": "1.6 + 0.4*sin(x) + 0.3*cos(1.3*y)", "x": [0.3, 2.7], "y": [0.3, 2.7], "grid": 12, "color": "#5b8fd1"},
-                {"fn": "1.62 + 0.4*sin(x) + 0.3*cos(1.3*y)", "x": [1.3, 1.7], "y": [1.3, 1.7], "grid": 4, "color": "#b04a2f"} ],
+                {"fn": "1.62 + 0.4*sin(x) + 0.3*cos(1.3*y)", "x": [1.3, 1.7], "y": [1.3, 1.7], "grid": 4, "color": "#24603a"} ],
   "points3d": [ {"at": [1.5, 1.5, 2.3], "label": "P*_ij"} ] }
 ```
 

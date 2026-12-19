@@ -95,22 +95,22 @@
 
 ```plot
 { "title": "Exercise 24(a) — x = f(t) (blue), y = g(t) (red), approximate", "width": 320, "height": 220, "xRange": [-0.2, 1.4], "yRange": [-1.3, 2.4], "xLabel": "t",
-  "curves": [{"fn": "1 + sin(2.5*x)", "domain": [0, 1.25], "label": "x"}, {"fn": "sin(5*x)", "domain": [0, 1.25], "color": "#b04a2f", "label": "y"}] }
+  "curves": [{"fn": "1 + sin(2.5*x)", "domain": [0, 1.25], "label": "x"}, {"fn": "sin(5*x)", "domain": [0, 1.25], "color": "#24603a", "label": "y"}] }
 ```
 
 ```plot
 { "title": "Exercise 24(b) — x = f(t) (blue), y = g(t) (red), approximate", "width": 320, "height": 220, "xRange": [-0.1, 1.3], "yRange": [-2.4, 2.4], "xLabel": "t",
-  "curves": [{"fn": "2*sin(16*x)", "domain": [0, 1.2], "label": "x"}, {"fn": "2*sin(24*x)", "domain": [0, 1.2], "color": "#b04a2f", "label": "y"}] }
+  "curves": [{"fn": "2*sin(16*x)", "domain": [0, 1.2], "label": "x"}, {"fn": "2*sin(24*x)", "domain": [0, 1.2], "color": "#24603a", "label": "y"}] }
 ```
 
 ```plot
 { "title": "Exercise 24(c) — x = f(t) (blue), y = g(t) (red), approximate", "width": 320, "height": 220, "xRange": [-1.2, 2.4], "yRange": [-2.4, 2.4], "xLabel": "t",
-  "curves": [{"fn": "-2*sin(PI*x)", "domain": [-1, 2], "label": "x"}, {"fn": "2*sin(PI*(x + 1)/3)", "domain": [-1, 2], "color": "#b04a2f", "label": "y"}] }
+  "curves": [{"fn": "-2*sin(PI*x)", "domain": [-1, 2], "label": "x"}, {"fn": "2*sin(PI*(x + 1)/3)", "domain": [-1, 2], "color": "#24603a", "label": "y"}] }
 ```
 
 ```plot
 { "title": "Exercise 24(d) — x = f(t) (blue), y = g(t) (red), approximate", "width": 320, "height": 220, "xRange": [-2, 2.4], "yRange": [-2.4, 2.4], "xLabel": "t",
-  "curves": [{"fn": "x < 0 ? 2*sin(4*x) : 2*tanh(5*x)", "domain": [-1.8, 2], "label": "x"}, {"fn": "2*exp(-12*(x - 0.25)^2)", "domain": [-1.8, 2], "color": "#b04a2f", "label": "y"}] }
+  "curves": [{"fn": "x < 0 ? 2*sin(4*x) : 2*tanh(5*x)", "domain": [-1.8, 2], "label": "x"}, {"fn": "2*exp(-12*(x - 0.25)^2)", "domain": [-1.8, 2], "color": "#24603a", "label": "y"}] }
 ```
 
 > **Figure (Exercise 24, curves I–IV) — The parametric curves to match.** I: a tangle of crossing loops filling roughly the square $0 \le x \le 2$, $-2 \le y \le 2$, like a Lissajous figure. II: a curve that runs along a straight diagonal from the lower left up toward $(2, 2)$ and closes with a loop near $x = 2$. III: a teardrop-shaped closed loop lying in $1 \le x \le 2$, $0 \le y \le 1$, with a pointed end at the left near $x = 1$. IV: a "bow tie" — two lobes crossing each other, spanning $-2 \le x \le 2$ and $0 \le y \le 2$.
@@ -377,7 +377,7 @@ This project studies two families of curves traced by a point on a circle that r
 ```plot
 { "title": "Laboratory Project — a = 3, b = 1, θ = 0.9", "width": 340, "height": 340, "xRange": [-3.6, 3.6], "yRange": [-3.6, 3.6],
   "curves": [{"param": {"x": "3*cos(t)", "y": "3*sin(t)"}, "t": [0, 6.2832], "color": "#3a8fd1"},
-             {"param": {"x": "1.243 + cos(t)", "y": "1.567 + sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"},
+             {"param": {"x": "1.243 + cos(t)", "y": "1.567 + sin(t)"}, "t": [0, 6.2832], "color": "#24603a"},
              {"param": {"x": "2*cos(t) + cos(2*t)", "y": "2*sin(t) - sin(2*t)"}, "t": [0, 0.9], "color": "#555", "arrow": true},
              {"data": [[0, 0], [1.243, 1.567]], "mode": "line", "color": "#888"}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 3, "y": 0, "label": "A (a, 0)"}, {"x": 1.243, "y": 1.567, "label": "C"}, {"x": 1.016, "y": 0.593, "label": "P"}],

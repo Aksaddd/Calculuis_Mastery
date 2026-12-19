@@ -26,8 +26,8 @@ That last limit is the famous one from Equation 3.6.6, where $e \approx 2.71828$
 { "title": "Illustration — Example 5: aₙ₊₁/aₙ = (1 + 1/n)ⁿ climbs toward e", "width": 480, "height": 290,
   "xRange": [0, 16], "yRange": [0, 3], "xStep": 1, "yStep": 0.5, "xLabel": "n",
   "curves": [{"data": [[1,2],[2,2.25],[3,2.3704],[4,2.4414],[5,2.4883],[6,2.5216],[7,2.5465],[8,2.5658],[9,2.5812],[10,2.5937],[11,2.6042],[12,2.613],[13,2.6206],[14,2.6272],[15,2.6329]], "mode": "scatter", "color": "#1f6fb2"}],
-  "lines": [{"type": "horizontal", "y": 2.71828, "color": "#b04a2f", "dash": "4 4"}, {"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
-  "annotations": [{"x": 3, "y": 2.85, "text": "L = e", "color": "#b04a2f"}, {"x": 12, "y": 1.12, "text": "ratio = 1", "color": "#888"}] }
+  "lines": [{"type": "horizontal", "y": 2.71828, "color": "#24603a", "dash": "4 4"}, {"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
+  "annotations": [{"x": 3, "y": 2.85, "text": "L = e", "color": "#24603a"}, {"x": 12, "y": 1.12, "text": "ratio = 1", "color": "#888"}] }
 ```
 
 > **Note (a quicker route for Example 5).** The Ratio Test works, but the Test for Divergence is easier. Write the numerator and denominator as products of $n$ factors each:
@@ -76,8 +76,8 @@ The series converges by the Root Test. ∎
 { "title": "Illustration — Example 6: ⁿ√aₙ = (2n+3)/(3n+2) → 2/3", "width": 480, "height": 280,
   "xRange": [0, 16], "yRange": [0, 1.2], "xStep": 1, "yStep": 0.2, "xLabel": "n",
   "curves": [{"data": [[1,1],[2,0.875],[3,0.8182],[4,0.7857],[5,0.7647],[6,0.75],[7,0.7391],[8,0.7308],[9,0.7241],[10,0.7188],[11,0.7143],[12,0.7105],[13,0.7073],[14,0.7045],[15,0.7021]], "mode": "scatter", "color": "#1f6fb2"},
-             {"fn": "2/3", "color": "#b04a2f", "width": 1.5}],
-  "annotations": [{"x": 13, "y": 0.6, "text": "L = 2/3", "color": "#b04a2f"}] }
+             {"fn": "2/3", "color": "#24603a", "width": 1.5}],
+  "annotations": [{"x": 13, "y": 0.6, "text": "L = 2/3", "color": "#24603a"}] }
 ```
 
 **Commentary.** The Ratio Test would also work here in principle, but $a_{n+1}/a_n$ would be a messy quotient of two different $n$th powers. Let the shape of the term choose the test.
@@ -121,10 +121,10 @@ Series (8) uses exactly the terms of (6): every $1/\text{odd}$ with a plus sign 
   "xRange": [0, 25], "yRange": [0.4, 1.4], "xStep": 2, "yStep": 0.1, "xLabel": "number of terms",
   "curves": [
     {"data": [[1,1],[2,0.5],[3,0.8333],[4,0.5833],[5,0.7833],[6,0.6167],[7,0.7595],[8,0.6345],[9,0.7456],[10,0.6456],[11,0.7365],[12,0.6532],[13,0.7301],[14,0.6587],[15,0.7254],[16,0.6629],[17,0.7217],[18,0.6661],[19,0.7188],[20,0.6688],[21,0.7164],[22,0.6709],[23,0.7144],[24,0.6727]], "mode": "line", "color": "#1f6fb2"},
-    {"data": [[1,1],[2,1.3333],[3,0.8333],[4,1.0333],[5,1.1762],[6,0.9262],[7,1.0373],[8,1.1282],[9,0.9615],[10,1.0385],[11,1.1051],[12,0.9801],[13,1.039],[14,1.0916],[15,0.9916],[16,1.0392],[17,1.0827],[18,0.9994],[19,1.0394],[20,1.0764],[21,1.005],[22,1.0394],[23,1.0717],[24,1.0092]], "mode": "line", "color": "#b04a2f"}
+    {"data": [[1,1],[2,1.3333],[3,0.8333],[4,1.0333],[5,1.1762],[6,0.9262],[7,1.0373],[8,1.1282],[9,0.9615],[10,1.0385],[11,1.1051],[12,0.9801],[13,1.039],[14,1.0916],[15,0.9916],[16,1.0392],[17,1.0827],[18,0.9994],[19,1.0394],[20,1.0764],[21,1.005],[22,1.0394],[23,1.0717],[24,1.0092]], "mode": "line", "color": "#24603a"}
   ],
-  "lines": [{"type": "horizontal", "y": 0.6931, "color": "#1f6fb2", "dash": "4 4"}, {"type": "horizontal", "y": 1.0397, "color": "#b04a2f", "dash": "4 4"}],
-  "annotations": [{"x": 21, "y": 0.62, "text": "ln 2", "color": "#1f6fb2"}, {"x": 21, "y": 1.12, "text": "(3/2) ln 2", "color": "#b04a2f"}] }
+  "lines": [{"type": "horizontal", "y": 0.6931, "color": "#1f6fb2", "dash": "4 4"}, {"type": "horizontal", "y": 1.0397, "color": "#24603a", "dash": "4 4"}],
+  "annotations": [{"x": 21, "y": 0.62, "text": "ln 2", "color": "#1f6fb2"}, {"x": 21, "y": 1.12, "text": "(3/2) ln 2", "color": "#24603a"}] }
 ```
 
 Riemann proved something much stronger:

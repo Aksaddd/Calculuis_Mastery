@@ -21,7 +21,7 @@ $$\textbf{(9)}\qquad dy = f'(x)\,dx$$
   "xRange": [0, 3.2], "yRange": [0, 3.5], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "0.3*x*x + 1", "color": "#1f6fb2", "width": 2, "label": "y = f(x)"},
-    {"fn": "1.3 + 0.6*(x - 1)", "color": "#b04a2f", "label": "tangent line"}
+    {"fn": "1.3 + 0.6*(x - 1)", "color": "#24603a", "label": "tangent line"}
   ],
   "lines": [
     {"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"},
@@ -29,7 +29,7 @@ $$\textbf{(9)}\qquad dy = f'(x)\,dx$$
   ],
   "arrows": [
     {"from": [1, 1.3], "to": [2.5, 1.3], "color": "#555", "label": "dx = Δx"},
-    {"from": [2.45, 1.3], "to": [2.45, 2.2], "color": "#b04a2f", "label": "dy"},
+    {"from": [2.45, 1.3], "to": [2.45, 2.2], "color": "#24603a", "label": "dy"},
     {"from": [2.75, 1.3], "to": [2.75, 2.875], "color": "#1f6fb2", "label": "Δy"}
   ],
   "points": [{"x": 1, "y": 1.3, "label": "(a, f(a))"}],
@@ -65,7 +65,7 @@ Figure 7 is the 3D counterpart of Figure 6: $dz$ is the change in height of the 
   "curves3d": [
     {"x": "1", "y": "1", "z": "t", "t": [0, 1.5], "color": "#888"},
     {"x": "2", "y": "2", "z": "t", "t": [0, 1.5], "color": "#888"},
-    {"x": "2", "y": "2", "z": "1.5 + t", "t": [0, 1.0], "color": "#b04a2f"},
+    {"x": "2", "y": "2", "z": "1.5 + t", "t": [0, 1.0], "color": "#24603a"},
     {"x": "2.05", "y": "2.05", "z": "1.5 + t", "t": [0, 1.5], "color": "#1f6fb2"},
     {"x": "1 + t", "y": "1 + t", "z": "1.5", "t": [0, 1], "color": "#888"}
   ],

@@ -134,7 +134,7 @@ For a violin string, $u(x, t)$ is the displacement of the string at time $t$ at 
   "xRange": [-0.5, 10.5], "yRange": [-0.6, 2], "xLabel": "x", "yLabel": "u",
   "curves": [{"fn": "1.4*sin(PI*x/10)", "domain": [0, 10], "color": "#1f6fb2", "width": 2}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#888", "dash": "4 4"}],
-  "arrows": [{"from": [3.2, 0], "to": [3.2, 1.21], "color": "#b04a2f", "label": "u(x, t)"}],
+  "arrows": [{"from": [3.2, 0], "to": [3.2, 1.21], "color": "#24603a", "label": "u(x, t)"}],
   "points": [{"x": 0, "y": 0}, {"x": 10, "y": 0}, {"x": 3.2, "y": 0, "style": "open", "label": "x"}] }
 ```
 

@@ -56,7 +56,7 @@ The scalar projection is the signed length of the shadow of $\mathbf{b}$ on the 
 { "title": "Projection of b onto a", "width": 420, "height": 260, "xRange": [-0.5, 4.5], "yRange": [-0.5, 2.5],
   "arrows": [{"from": [0, 0], "to": [4, 0], "color": "#1f6fb2", "label": "a"},
              {"from": [0, 0], "to": [2.5, 2], "color": "#2f8f4e", "label": "b"},
-             {"from": [0, 0.05], "to": [2.5, 0.05], "color": "#b04a2f", "label": "proj_a b"}],
+             {"from": [0, 0.05], "to": [2.5, 0.05], "color": "#24603a", "label": "proj_a b"}],
   "lines": [{"type": "vertical", "x": 2.5, "color": "#888", "dash": "4 4"}] }
 ```
 

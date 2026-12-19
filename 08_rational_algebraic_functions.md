@@ -37,9 +37,9 @@ $$\{x \mid x \neq \pm 2\}$$
   "xStep": 1, "yStep": 10,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [-5, -2.05], "color": "#b04a2f", "width": 2},
-    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [-1.95, 1.95], "color": "#b04a2f", "width": 2},
-    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [2.05, 5], "color": "#b04a2f", "width": 2}
+    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [-5, -2.05], "color": "#24603a", "width": 2},
+    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [-1.95, 1.95], "color": "#24603a", "width": 2},
+    {"fn": "(2*pow(x,4) - x*x + 1) / (x*x - 4)", "domain": [2.05, 5], "color": "#24603a", "width": 2}
   ],
   "lines": [
     {"type": "vertical", "x": -2, "color": "#999", "dash": "5 4"},
@@ -89,7 +89,7 @@ Stewart defers systematic graphing of algebraic functions to Chapter 4 (derivati
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x * sqrt(x + 3)", "domain": [-3, 3], "color": "#b04a2f", "width": 2.2}
+    {"fn": "x * sqrt(x + 3)", "domain": [-3, 3], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -3, "y": 0, "style": "filled", "color": "#1f2430", "label": "(−3, 0)", "labelDx": -8, "labelDy": -8},
@@ -107,8 +107,8 @@ Stewart defers systematic graphing of algebraic functions to Chapter 4 (derivati
   "xStep": 1, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(x*x - 25, 0.25)", "domain": [-8.5, -5], "color": "#b04a2f", "width": 2.2},
-    {"fn": "pow(x*x - 25, 0.25)", "domain": [5, 8.5],   "color": "#b04a2f", "width": 2.2}
+    {"fn": "pow(x*x - 25, 0.25)", "domain": [-8.5, -5], "color": "#24603a", "width": 2.2},
+    {"fn": "pow(x*x - 25, 0.25)", "domain": [5, 8.5],   "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -5, "y": 0, "style": "filled", "color": "#1f2430", "label": "(−5, 0)", "labelDx": -8, "labelDy": -8},
@@ -125,7 +125,7 @@ Stewart defers systematic graphing of algebraic functions to Chapter 4 (derivati
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "cbrt(x)*cbrt(x) * (x - 2)*(x - 2)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "cbrt(x)*cbrt(x) * (x - 2)*(x - 2)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "color": "#1f2430", "label": "cusp", "labelDx": -8, "labelDy": -8},

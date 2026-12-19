@@ -15,7 +15,7 @@ A man starts at point $A$ on one bank of a straight river 3 km wide and wants to
   "xRange": [-1, 4.5], "yRange": [-9, 1], "xStep": 1, "yStep": 1,
   "fills": [{"polygon": [[0,1],[3,1],[3,-9],[0,-9]], "color": "#5b8fd1", "opacity": 0.15}],
   "lines": [{"type": "vertical", "x": 0, "color": "#333"}, {"type": "vertical", "x": 3, "color": "#333"}],
-  "curves": [{"data": [[0,0],[3,-3.4]], "mode": "line", "color": "#b04a2f"},
+  "curves": [{"data": [[0,0],[3,-3.4]], "mode": "line", "color": "#24603a"},
              {"data": [[3,-3.4],[3,-8]], "mode": "line", "color": "#2f9e44", "width": 3}],
   "points": [{"x": 0, "y": 0, "label": "A"}, {"x": 3, "y": 0, "label": "C"},
              {"x": 3, "y": -3.4, "label": "D"}, {"x": 3, "y": -8, "label": "B"}],
@@ -78,7 +78,7 @@ Since $\sin 2\theta \le 1$ with equality when $2\theta = \pi/2$, the maximum are
 { "title": "Figure 10 — Half-width r cos θ, height r sin θ (r = 1, θ = π/4)", "width": 440, "height": 260,
   "xRange": [-1.25, 1.25], "yRange": [-0.15, 1.15], "xStep": 0.5, "yStep": 0.5,
   "curves": [{"fn": "sqrt(1 - x*x)", "domain": [-1, 1]},
-             {"data": [[0,0],[0.7071,0.7071]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[0,0],[0.7071,0.7071]], "mode": "line", "color": "#24603a"}],
   "fills": [{"polygon": [[-0.7071,0],[0.7071,0],[0.7071,0.7071],[-0.7071,0.7071]]}],
   "annotations": [{"x": 0.2, "y": 0.08, "text": "θ"}, {"x": 0.35, "y": -0.08, "text": "r cos θ"},
                   {"x": 0.9, "y": 0.35, "text": "r sin θ"}, {"x": 0.3, "y": 0.45, "text": "r"}] }

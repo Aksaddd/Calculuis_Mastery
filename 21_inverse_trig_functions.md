@@ -26,7 +26,7 @@ You can see from Figure 17 that the sine function is not one-to-one (HLT fails):
   "xStep": 1.5707963267948966, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(x)", "color": "#b04a2f", "width": 2}
+    {"fn": "sin(x)", "color": "#24603a", "width": 2}
   ],
   "lines": [
     {"type": "horizontal", "y": 0.5, "color": "#2867b2", "dash": "5 4"}
@@ -51,7 +51,7 @@ But the function $f(x) = \sin x$, restricted to $-\pi/2 \leq x \leq \pi/2$, **is
   "xStep": 0.5235987755982989, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(x)", "domain": [-1.5707963267948966, 1.5707963267948966], "color": "#b04a2f", "width": 2.2}
+    {"fn": "sin(x)", "domain": [-1.5707963267948966, 1.5707963267948966], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -1.5707963267948966, "y": -1, "style": "filled", "color": "#1f2430", "label": "(−π/2, −1)", "labelDx": 8,  "labelDy": 14},
@@ -129,7 +129,7 @@ $$\text{domain of } \sin^{-1} = [-1, 1], \qquad \text{range of } \sin^{-1} = [-\
   "xStep": 0.5, "yStep": 0.5235987755982989,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "asin(x)", "domain": [-1, 1], "color": "#b04a2f", "width": 2.2}
+    {"fn": "asin(x)", "domain": [-1, 1], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -1, "y": -1.5707963267948966, "style": "filled", "color": "#1f2430", "label": "(−1, −π/2)", "labelDx": 8, "labelDy": 14},
@@ -155,7 +155,7 @@ The inverse cosine function is handled similarly, but with a different domain re
   "xStep": 0.5235987755982989, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "cos(x)", "domain": [0, 3.141592653589793], "color": "#b04a2f", "width": 2.2}
+    {"fn": "cos(x)", "domain": [0, 3.141592653589793], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0,                  "y":  1, "style": "filled", "color": "#1f2430", "label": "(0, 1)",   "labelDx": 8, "labelDy": -8},
@@ -187,7 +187,7 @@ $$\text{domain of } \cos^{-1} = [-1, 1], \qquad \text{range of } \cos^{-1} = [0,
   "xStep": 0.5, "yStep": 0.5235987755982989,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "acos(x)", "domain": [-1, 1], "color": "#b04a2f", "width": 2.2}
+    {"fn": "acos(x)", "domain": [-1, 1], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -1, "y": 3.141592653589793,  "style": "filled", "color": "#1f2430", "label": "(−1, π)",   "labelDx": 8,  "labelDy": -8},
@@ -215,7 +215,7 @@ The tangent function can be made one-to-one by restricting it to $(-\pi/2, \pi/2
   "xStep": 0.5235987755982989, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "tan(x)", "domain": [-1.5, 1.5], "color": "#b04a2f", "width": 2.2}
+    {"fn": "tan(x)", "domain": [-1.5, 1.5], "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": -1.5707963267948966, "color": "#888", "dash": "5 4"},
@@ -274,7 +274,7 @@ $$\text{domain of } \tan^{-1} = \mathbb{R}, \qquad \text{range of } \tan^{-1} = 
   "xStep": 1, "yStep": 0.5235987755982989,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "atan(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "atan(x)", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y":  1.5707963267948966, "color": "#888", "dash": "5 4"},
@@ -316,9 +316,9 @@ Cosecant, secant, and cotangent have their own inverses, used less frequently. S
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "1/cos(x)", "domain": [-1.50, -1.65], "color": "#bbb", "width": 1.5},
-    {"fn": "1/cos(x)", "domain": [0,    1.50],   "color": "#b04a2f", "width": 2.4},
+    {"fn": "1/cos(x)", "domain": [0,    1.50],   "color": "#24603a", "width": 2.4},
     {"fn": "1/cos(x)", "domain": [1.65, 4.55],   "color": "#bbb", "width": 1.5},
-    {"fn": "1/cos(x)", "domain": [3.141592653589793, 4.55],"color": "#b04a2f","width": 2.4}
+    {"fn": "1/cos(x)", "domain": [3.141592653589793, 4.55],"color": "#24603a","width": 2.4}
   ],
   "lines": [
     {"type": "vertical", "x": -1.5707963267948966, "color": "#888", "dash": "5 4"},

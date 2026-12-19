@@ -26,7 +26,7 @@
 ```plot
 { "title": "Exercise 5 — force function F (N) against x (m)", "width": 460, "height": 260,
   "xRange": [0, 8.5], "yRange": [0, 35], "xStep": 1, "yStep": 10, "xLabel": "x (m)", "yLabel": "F (N)",
-  "curves": [{"piecewise": [{"fn": "7.5*x", "domain": [0, 4]}, {"fn": "30", "domain": [4, 8]}], "color": "#b04a2f"}] }
+  "curves": [{"piecewise": [{"fn": "7.5*x", "domain": [0, 4]}, {"fn": "30", "domain": [4, 8]}], "color": "#24603a"}] }
 ```
 
 **6.** The table gives values of a force function $f(x)$, with $x$ in meters and $f(x)$ in newtons. Estimate, by the Midpoint Rule, the work done by the force in moving an object from $x = 4$ to $x = 20$.

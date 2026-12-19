@@ -10,14 +10,14 @@
   "xStep": 1, "yStep": 2,
   "xLabel": "month", "yLabel": "hours",
   "curves": [
-    {"fn": "12 + 1.0 * sin(PI*(x-3)/6)", "color": "#b04a2f", "width": 1.8},
+    {"fn": "12 + 1.0 * sin(PI*(x-3)/6)", "color": "#24603a", "width": 1.8},
     {"fn": "12 + 2.0 * sin(PI*(x-3)/6)", "color": "#c87d3b", "width": 1.8},
     {"fn": "12 + 3.0 * sin(PI*(x-3)/6)", "color": "#5a8f3a", "width": 1.8},
     {"fn": "12 + 4.5 * sin(PI*(x-3)/6)", "color": "#2867b2", "width": 1.8},
     {"fn": "12 + 7.0 * sin(PI*(x-3)/6)", "color": "#6b3aa0", "width": 2.2}
   ],
   "annotations": [
-    {"x": 6.05, "y": 13.2,  "text": "20°N", "color": "#b04a2f"},
+    {"x": 6.05, "y": 13.2,  "text": "20°N", "color": "#24603a"},
     {"x": 6.05, "y": 14.2,  "text": "30°N", "color": "#c87d3b"},
     {"x": 6.05, "y": 15.4,  "text": "40°N", "color": "#5a8f3a"},
     {"x": 6.05, "y": 16.9,  "text": "50°N", "color": "#2867b2"},

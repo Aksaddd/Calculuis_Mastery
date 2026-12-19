@@ -62,10 +62,10 @@ Letting $C$ range over all real numbers gives a whole **family of solutions**, d
   "curves": [
     {"fn": "0.5*exp(0.5*x)", "color": "#1f6fb2"},
     {"fn": "1*exp(0.5*x)", "color": "#2a9d8f"},
-    {"fn": "2*exp(0.5*x)", "color": "#b04a2f", "label": "C = 2"},
+    {"fn": "2*exp(0.5*x)", "color": "#24603a", "label": "C = 2"},
     {"fn": "-0.5*exp(0.5*x)", "color": "#1f6fb2"},
     {"fn": "-1*exp(0.5*x)", "color": "#2a9d8f"},
-    {"fn": "-2*exp(0.5*x)", "color": "#b04a2f", "label": "C = −2"},
+    {"fn": "-2*exp(0.5*x)", "color": "#24603a", "label": "C = −2"},
     {"fn": "0", "color": "#555"}
   ] }
 ```
@@ -81,7 +81,7 @@ Physically, a population is positive, so only $C > 0$ matters, and we usually ca
     {"fn": "0.5*exp(0.5*x)", "color": "#1f6fb2"},
     {"fn": "1*exp(0.5*x)", "color": "#2a9d8f"},
     {"fn": "1.5*exp(0.5*x)", "color": "#e76f51"},
-    {"fn": "2*exp(0.5*x)", "color": "#b04a2f"},
+    {"fn": "2*exp(0.5*x)", "color": "#24603a"},
     {"fn": "3*exp(0.5*x)", "color": "#6a4c93"}
   ],
   "points": [{"x": 0, "y": 2, "label": "P(0) = C"}] }
@@ -121,7 +121,7 @@ So the solution curves should look like Figure 3: they move away from the equili
     {"fn": "1/(1 + 19*exp(-x))", "color": "#1f6fb2"},
     {"fn": "1/(1 + 5.667*exp(-x))", "color": "#2a9d8f"},
     {"fn": "1/(1 + 1.5*exp(-x))", "color": "#e76f51"},
-    {"fn": "1/(1 - 0.375*exp(-x))", "color": "#b04a2f"},
+    {"fn": "1/(1 - 0.375*exp(-x))", "color": "#24603a"},
     {"fn": "1/(1 - 0.545*exp(-x))", "color": "#6a4c93"}
   ],
   "lines": [
@@ -208,8 +208,8 @@ Both sides equal $\dfrac{2ce^t}{(1 - ce^t)^2}$, so for every value of $c$ the fu
     {"fn": "(1 - 2*exp(x))/(1 + 2*exp(x))", "color": "#6a4c93"},
     {"fn": "(1 + 0.5*exp(x))/(1 - 0.5*exp(x))", "domain": [-5, 0.6], "color": "#e76f51"},
     {"fn": "(1 + 0.5*exp(x))/(1 - 0.5*exp(x))", "domain": [0.79, 5], "color": "#e76f51"},
-    {"fn": "(1 + exp(x))/(1 - exp(x))", "domain": [-5, -0.08], "color": "#b04a2f"},
-    {"fn": "(1 + exp(x))/(1 - exp(x))", "domain": [0.08, 5], "color": "#b04a2f"},
+    {"fn": "(1 + exp(x))/(1 - exp(x))", "domain": [-5, -0.08], "color": "#24603a"},
+    {"fn": "(1 + exp(x))/(1 - exp(x))", "domain": [0.08, 5], "color": "#24603a"},
     {"fn": "(1 + 2*exp(x))/(1 - 2*exp(x))", "domain": [-5, -0.77], "color": "#d4a017"},
     {"fn": "(1 + 2*exp(x))/(1 - 2*exp(x))", "domain": [-0.6, 5], "color": "#d4a017"}
   ],
@@ -241,7 +241,7 @@ Two remarks. First, the step "plug in the initial condition and solve for the co
 ```plot
 { "title": "Example 2 — y = (3 + e^t)/(3 − e^t)", "width": 460, "height": 300, "xRange": [-4, 2], "yRange": [0, 10],
   "xLabel": "t", "yLabel": "y",
-  "curves": [{"fn": "(3 + exp(x))/(3 - exp(x))", "domain": [-4, 1.03], "color": "#b04a2f"}],
+  "curves": [{"fn": "(3 + exp(x))/(3 - exp(x))", "domain": [-4, 1.03], "color": "#24603a"}],
   "lines": [
     {"type": "vertical", "x": 1.0986, "color": "#888", "dash": "4 4"},
     {"type": "horizontal", "y": 1, "color": "#aaa", "dash": "4 4"}

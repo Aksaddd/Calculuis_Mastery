@@ -75,7 +75,7 @@ $$x\,\frac{d^2y}{dx^2} = \sqrt{1 + \left(\frac{dy}{dx}\right)^2}$$
 ```plot
 { "title": "Figure for Problem 9 — pursuit curve (L = 1)", "width": 460, "height": 340, "xRange": [0, 1.2], "yRange": [0, 1.6],
   "xLabel": "x", "yLabel": "y",
-  "curves": [{"fn": "x*x/4 - log(x)/2 - 0.25", "domain": [0.04, 1], "color": "#b04a2f", "arrow": false}],
+  "curves": [{"fn": "x*x/4 - log(x)/2 - 0.25", "domain": [0.04, 1], "color": "#24603a", "arrow": false}],
   "arrows": [{"from": [0.4, 0.248], "to": [0, 0.668], "color": "#888", "label": ""}],
   "points": [{"x": 1, "y": 0, "label": "(L, 0)"}, {"x": 0.4, "y": 0.248, "label": "(x, y)"}, {"x": 0, "y": 0.668, "label": "rabbit"}] }
 ```

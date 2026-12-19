@@ -95,9 +95,9 @@ To reach $(a, b, c)$, start at $O$, go $a$ units along the $x$-axis, then $b$ un
 { "type": "3d", "title": "Figure 4 — From O to P(a, b, c)", "width": 440, "height": 360,
   "box": {"x": [0, 3], "y": [0, 4], "z": [0, 3]},
   "curves3d": [
-    {"x": "2*t", "y": "0", "z": "0", "t": [0, 1], "color": "#b04a2f", "arrow": true},
-    {"x": "2", "y": "3*t", "z": "0", "t": [0, 1], "color": "#b04a2f", "arrow": true},
-    {"x": "2", "y": "3", "z": "2.5*t", "t": [0, 1], "color": "#b04a2f", "arrow": true}],
+    {"x": "2*t", "y": "0", "z": "0", "t": [0, 1], "color": "#24603a", "arrow": true},
+    {"x": "2", "y": "3*t", "z": "0", "t": [0, 1], "color": "#24603a", "arrow": true},
+    {"x": "2", "y": "3", "z": "2.5*t", "t": [0, 1], "color": "#24603a", "arrow": true}],
   "points3d": [{"at": [0, 0, 0], "label": "O"}, {"at": [1, 0, 0], "label": "a", "r": 0.1},
     {"at": [2, 1.5, 0], "label": "b", "r": 0.1}, {"at": [2, 3, 1.25], "label": "c", "r": 0.1},
     {"at": [2, 3, 2.5], "label": "P(a, b, c)"}] }
@@ -125,12 +125,12 @@ The rule is simple: to project onto a coordinate plane, set the coordinate that 
     {"x": "0", "y": "3*t", "z": "2", "t": [0, 1], "color": "#7a8597", "width": 1.3, "dash": "4 3"},
     {"x": "2", "y": "0", "z": "2*t", "t": [0, 1], "color": "#7a8597", "width": 1.3, "dash": "4 3"},
     {"x": "0", "y": "3", "z": "2*t", "t": [0, 1], "color": "#7a8597", "width": 1.3, "dash": "4 3"},
-    {"x": "2*t", "y": "3", "z": "2", "t": [0, 1], "color": "#b04a2f", "width": 1.6},
-    {"x": "2", "y": "3*t", "z": "2", "t": [0, 1], "color": "#b04a2f", "width": 1.6},
-    {"x": "2", "y": "3", "z": "2*t", "t": [0, 1], "color": "#b04a2f", "width": 1.6}],
+    {"x": "2*t", "y": "3", "z": "2", "t": [0, 1], "color": "#24603a", "width": 1.6},
+    {"x": "2", "y": "3*t", "z": "2", "t": [0, 1], "color": "#24603a", "width": 1.6},
+    {"x": "2", "y": "3", "z": "2*t", "t": [0, 1], "color": "#24603a", "width": 1.6}],
   "points3d": [{"at": [0, 0, 0], "label": "0"}, {"at": [2, 0, 0], "label": "(a, 0, 0)"}, {"at": [0, 3, 0], "label": "(0, b, 0)"},
     {"at": [0, 0, 2], "label": "(0, 0, c)"}, {"at": [2, 3, 0], "label": "Q(a, b, 0)"}, {"at": [0, 3, 2], "label": "R(0, b, c)"},
-    {"at": [2, 0, 2], "label": "S(a, 0, c)"}, {"at": [2, 3, 2], "label": "P(a, b, c)", "color": "#b04a2f"}] }
+    {"at": [2, 0, 2], "label": "S(a, 0, c)"}, {"at": [2, 3, 2], "label": "P(a, b, c)", "color": "#24603a"}] }
 ```
 
 Projections come back often. The shadow of a space curve on the $xy$-plane (Chapter 13), the region $D$ under a surface in a double integral (Chapter 15), and the vector projections of Section 12.3 are all versions of "drop a perpendicular".
@@ -146,10 +146,10 @@ Figure 6 plots two points with negative coordinates, $(-4, 3, -5)$ and $(3, -2, 
     {"x": "-4*t", "y": "0", "z": "0", "t": [0, 1], "color": "#1f6fb2", "width": 1.3, "dash": "4 3"},
     {"x": "-4", "y": "3*t", "z": "0", "t": [0, 1], "color": "#1f6fb2", "width": 1.3, "dash": "4 3"},
     {"x": "-4", "y": "3", "z": "-5*t", "t": [0, 1], "color": "#1f6fb2", "width": 1.3, "dash": "4 3"},
-    {"x": "3*t", "y": "0", "z": "0", "t": [0, 1], "color": "#b04a2f", "width": 1.3, "dash": "4 3"},
-    {"x": "3", "y": "-2*t", "z": "0", "t": [0, 1], "color": "#b04a2f", "width": 1.3, "dash": "4 3"},
-    {"x": "3", "y": "-2", "z": "-6*t", "t": [0, 1], "color": "#b04a2f", "width": 1.3, "dash": "4 3"}],
-  "points3d": [{"at": [-4, 3, -5], "label": "(−4, 3, −5)", "color": "#1f6fb2"}, {"at": [3, -2, -6], "label": "(3, −2, −6)", "color": "#b04a2f"}] }
+    {"x": "3*t", "y": "0", "z": "0", "t": [0, 1], "color": "#24603a", "width": 1.3, "dash": "4 3"},
+    {"x": "3", "y": "-2*t", "z": "0", "t": [0, 1], "color": "#24603a", "width": 1.3, "dash": "4 3"},
+    {"x": "3", "y": "-2", "z": "-6*t", "t": [0, 1], "color": "#24603a", "width": 1.3, "dash": "4 3"}],
+  "points3d": [{"at": [-4, 3, -5], "label": "(−4, 3, −5)", "color": "#1f6fb2"}, {"at": [3, -2, -6], "label": "(3, −2, −6)", "color": "#24603a"}] }
 ```
 
 ### $\mathbb{R}^3$ and the rectangular coordinate system
@@ -230,7 +230,7 @@ For each point $(x, x, 0)$ on the line $y = x$ in the $xy$-plane, the whole vert
 { "type": "3d", "title": "Figure 8 — The plane y = x (first octant)", "width": 420, "height": 340,
   "box": {"x": [0, 4], "y": [0, 4], "z": [0, 4]},
   "paramSurfaces": [{"x": "u", "y": "u", "z": "v", "u": [0, 4], "v": [0, 4], "grid": 8, "color": "#5b8fd1", "opacity": 0.6}],
-  "curves3d": [{"x": "t", "y": "t", "z": "0", "t": [0, 4], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t", "z": "0", "t": [0, 4], "color": "#24603a"}] }
 ```
 
 The method generalizes. Any equation in only $x$ and $y$ (for example $x + y = 2$ in Exercise 5, or $x^2 + y^2 = 1$ in Section 12.6) gives a vertical surface: take the curve in the $xy$-plane and move it up and down along the $z$-axis. Section 12.6 calls these *cylinders*.
@@ -267,7 +267,7 @@ Take square roots to get the formula.
     {"x": "3", "y": "1 + 3*t", "z": "3", "t": [0, 1], "color": "#1f6fb2"},
     {"x": "3", "y": "4", "z": "3 - 2*t", "t": [0, 1], "color": "#1f6fb2"},
     {"x": "1 + 2*t", "y": "1 + 3*t", "z": "3", "t": [0, 1], "color": "#7a8597", "dash": "4 3", "width": 1.4},
-    {"x": "1 + 2*t", "y": "1 + 3*t", "z": "3 - 2*t", "t": [0, 1], "color": "#b04a2f", "width": 2.2}],
+    {"x": "1 + 2*t", "y": "1 + 3*t", "z": "3 - 2*t", "t": [0, 1], "color": "#24603a", "width": 2.2}],
   "points3d": [{"at": [1, 1, 3], "label": "P₁(x₁, y₁, z₁)"}, {"at": [3, 4, 1], "label": "P₂(x₂, y₂, z₂)"},
     {"at": [3, 1, 3], "label": "A(x₂, y₁, z₁)"}, {"at": [3, 4, 3], "label": "B(x₂, y₂, z₁)"}] }
 ```
@@ -296,7 +296,7 @@ $$(x - h)^2 + (y - k)^2 + (z - l)^2 = r^2.$$
 { "type": "3d", "title": "Figure 10 — |PC| = r", "width": 420, "height": 360, "aspect": "equal",
   "box": {"x": [0, 4], "y": [0, 4], "z": [0, 4]},
   "paramSurfaces": [{"x": "2 + 1.5*cos(u)*sin(v)", "y": "2 + 1.5*sin(u)*sin(v)", "z": "2 + 1.5*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 22, "color": "#5b8fd1", "opacity": 0.35}],
-  "curves3d": [{"x": "2 + 1.5*t*0.6", "y": "2 + 1.5*t*0.48", "z": "2 + 1.5*t*0.64", "t": [0, 1], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2 + 1.5*t*0.6", "y": "2 + 1.5*t*0.48", "z": "2 + 1.5*t*0.64", "t": [0, 1], "color": "#24603a"}],
   "points3d": [{"at": [2, 2, 2], "label": "C(h, k, l)"}, {"at": [2.9, 2.72, 2.96], "label": "P(x, y, z)"}, {"at": [2.45, 2.36, 2.48], "label": "r", "r": 0.1}] }
 ```
 

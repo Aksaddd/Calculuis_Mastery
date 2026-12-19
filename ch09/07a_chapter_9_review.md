@@ -115,7 +115,7 @@ Quiz items 3–6 are the classification drill: before solving anything, ask "sep
 ```plot
 { "title": "Exercise 1 — y′ = y(y − 2)(y − 4)", "width": 420, "height": 380, "xRange": [0, 2.2], "yRange": [-1, 6.5],
   "xStep": 1, "yStep": 2, "field": {"dx": "1", "dy": "y*(y-2)*(y-4)", "grid": [12, 22], "color": "#3aa6c9"},
-  "lines": [{"type": "horizontal", "y": 2, "color": "#b04a2f", "dash": "4 4"}, {"type": "horizontal", "y": 4, "color": "#b04a2f", "dash": "4 4"}] }
+  "lines": [{"type": "horizontal", "y": 2, "color": "#24603a", "dash": "4 4"}, {"type": "horizontal", "y": 4, "color": "#24603a", "dash": "4 4"}] }
 ```
 
 *What it tests:* reading an autonomous equation's equilibria ($y = 0, 2, 4$) and their stability. Since $y' = 0$ exactly there, $y = 2$ attracts (the factor signs give $y' > 0$ just below and $y' < 0$ just above), while $y = 0$ and $y = 4$ repel.

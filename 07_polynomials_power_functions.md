@@ -36,7 +36,7 @@
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x + x + 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x + x + 1", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -0.5, "y": 0.75, "style": "filled", "color": "#1f2430", "label": "min (−½, ¾)", "labelDx": 8, "labelDy": -8}
@@ -52,7 +52,7 @@
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "-2*x*x + 3*x + 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "-2*x*x + 3*x + 1", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0.75, "y": 2.125, "style": "filled", "color": "#1f2430", "label": "max (¾, 2.125)", "labelDx": 8, "labelDy": -8}
@@ -75,7 +75,7 @@
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x*x - x + 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x*x - x + 1", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8}
@@ -91,7 +91,7 @@
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(x, 4) - 3*x*x + x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "pow(x, 4) - 3*x*x + x", "color": "#24603a", "width": 2.2}
   ]
 }
 ```
@@ -104,7 +104,7 @@
   "xStep": 1, "yStep": 20,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "3*pow(x,5) - 25*pow(x,3) + 60*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "3*pow(x,5) - 25*pow(x,3) + 60*x", "color": "#24603a", "width": 2.2}
   ]
 }
 ```
@@ -153,7 +153,7 @@ $$\tag{3} h = 449.36 + 0.96\,t - 4.90\,t^2$$
     {
       "data": [[0,450],[1,445],[2,431],[3,408],[4,375],[5,332],[6,279],[7,216],[8,143],[9,61]],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]
@@ -174,7 +174,7 @@ $$\tag{3} h = 449.36 + 0.96\,t - 4.90\,t^2$$
     {
       "data": [[0,450],[1,445],[2,431],[3,408],[4,375],[5,332],[6,279],[7,216],[8,143],[9,61]],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]
@@ -223,14 +223,14 @@ The graphs of $f(x) = x^n$ for $n = 1, 2, 3, 4, 5$ are polynomials with just one
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x",         "color": "#b04a2f", "width": 1.8},
+    {"fn": "x",         "color": "#24603a", "width": 1.8},
     {"fn": "x*x",       "color": "#c87d3b", "width": 1.8},
     {"fn": "pow(x, 3)", "color": "#5a8f3a", "width": 1.8},
     {"fn": "pow(x, 4)", "color": "#2867b2", "width": 1.8},
     {"fn": "pow(x, 5)", "color": "#6b3aa0", "width": 1.8}
   ],
   "annotations": [
-    {"x": 1.4, "y": 1.4,  "text": "x",  "color": "#b04a2f"},
+    {"x": 1.4, "y": 1.4,  "text": "x",  "color": "#24603a"},
     {"x": 1.4, "y": 1.96, "text": "x²", "color": "#c87d3b"},
     {"x": 1.18, "y": 1.65,"text": "x³", "color": "#5a8f3a"},
     {"x": 1.08, "y": 1.36,"text": "x⁴", "color": "#2867b2"},
@@ -265,12 +265,12 @@ Reason: if $|x| < 1$, then $|x^2| < |x|$, $|x^3|$ is even smaller, $|x^4|$ small
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x",       "color": "#b04a2f", "width": 1.8},
+    {"fn": "x*x",       "color": "#24603a", "width": 1.8},
     {"fn": "pow(x, 4)", "color": "#2867b2", "width": 1.8},
     {"fn": "pow(x, 6)", "color": "#6b3aa0", "width": 1.8}
   ],
   "annotations": [
-    {"x": 1.32, "y": 1.74, "text": "x²", "color": "#b04a2f"},
+    {"x": 1.32, "y": 1.74, "text": "x²", "color": "#24603a"},
     {"x": 1.18, "y": 1.95, "text": "x⁴", "color": "#2867b2"},
     {"x": 1.08, "y": 1.59, "text": "x⁶", "color": "#6b3aa0"}
   ],
@@ -289,11 +289,11 @@ Reason: if $|x| < 1$, then $|x^2| < |x|$, $|x^3|$ is even smaller, $|x^4|$ small
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(x, 3)", "color": "#b04a2f", "width": 1.8},
+    {"fn": "pow(x, 3)", "color": "#24603a", "width": 1.8},
     {"fn": "pow(x, 5)", "color": "#2867b2", "width": 1.8}
   ],
   "annotations": [
-    {"x": 1.3, "y": 1.7,  "text": "x³", "color": "#b04a2f"},
+    {"x": 1.3, "y": 1.7,  "text": "x³", "color": "#24603a"},
     {"x": 1.1, "y": 1.45, "text": "x⁵", "color": "#2867b2"}
   ],
   "points": [
@@ -326,7 +326,7 @@ The function $f(x) = x^{1/n} = \sqrt[n]{x}$ is called a **root function**.
   "xStep": 1, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(x)", "domain": [0, 5], "color": "#b04a2f", "width": 2.2}
+    {"fn": "sqrt(x)", "domain": [0, 5], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "color": "#1f2430"},
@@ -343,7 +343,7 @@ The function $f(x) = x^{1/n} = \sqrt[n]{x}$ is called a **root function**.
   "xStep": 1, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "cbrt(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "cbrt(x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  1, "y":  1, "style": "filled", "color": "#1f2430", "label": "(1, 1)",   "labelDx": 8, "labelDy": -8},
@@ -374,8 +374,8 @@ The **reciprocal function** $f(x) = x^{-1} = \dfrac{1}{x}$.
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "1/x", "domain": [-4, -0.05], "color": "#b04a2f", "width": 2.2},
-    {"fn": "1/x", "domain": [0.05, 4],   "color": "#b04a2f", "width": 2.2}
+    {"fn": "1/x", "domain": [-4, -0.05], "color": "#24603a", "width": 2.2},
+    {"fn": "1/x", "domain": [0.05, 4],   "color": "#24603a", "width": 2.2}
   ],
   "caption": "Hyperbola xy = 1; coordinate axes are asymptotes. Domain x ≠ 0, range y ≠ 0."
 }
@@ -397,7 +397,7 @@ for some constant $C$. So $V$ as a function of $P$ has the same general shape as
   "xStep": 1, "yStep": 1,
   "xLabel": "P", "yLabel": "V",
   "curves": [
-    {"fn": "2 / x", "domain": [0.4, 5], "color": "#b04a2f", "width": 2.2}
+    {"fn": "2 / x", "domain": [0.4, 5], "color": "#24603a", "width": 2.2}
   ],
   "caption": "First-quadrant branch only — both P and V are positive physical quantities."
 }

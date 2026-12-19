@@ -34,7 +34,7 @@ In general: $x^n$ is even when $n$ is even, odd when $n$ is odd — which is whe
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.5 * x*x + 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "0.5 * x*x + 1", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x":  1.6, "yRange": [0, 2.28], "color": "#888", "dash": "3 3"},
@@ -58,7 +58,7 @@ In general: $x^n$ is even when $n$ is even, odd when $n$ is odd — which is whe
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.4 * x*x*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "0.4 * x*x*x", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x":  1.5, "yRange": [0,  1.35], "color": "#888", "dash": "3 3"},
@@ -113,7 +113,7 @@ Compare: $h(x) = 2x - x^2$ and $-h(x) = -2x + x^2$. Neither matches $h(-x) = -2x
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x*x*x*x + x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x*x*x*x + x", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -1, "y": -2, "style": "filled", "color": "#1f2430", "label": "(−1, −2)", "labelDx": -8, "labelDy": 14},
@@ -130,7 +130,7 @@ Compare: $h(x) = 2x - x^2$ and $-h(x) = -2x + x^2$. Neither matches $h(-x) = -2x
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "1 - pow(x, 4)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "1 - pow(x, 4)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)",  "labelDx": 8,  "labelDy": -8},
@@ -148,7 +148,7 @@ Compare: $h(x) = 2x - x^2$ and $-h(x) = -2x + x^2$. Neither matches $h(-x) = -2x
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "2*x - x*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "2*x - x*x", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "color": "#1f2430", "label": "(0, 0)", "labelDx": -8, "labelDy": 14},
@@ -179,7 +179,7 @@ Monotonicity describes whether a function goes up or down on an interval.
     {
       "fn": "sin(x) + 0.3*x",
       "domain": [0.3, 6.7],
-      "color": "#b04a2f", "width": 2.2
+      "color": "#24603a", "width": 2.2
     }
   ],
   "points": [
@@ -224,7 +224,7 @@ Monotonicity describes whether a function goes up or down on an interval.
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "color": "#1f2430", "label": "vertex (0, 0)", "labelDx": 8, "labelDy": 14}

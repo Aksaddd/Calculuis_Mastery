@@ -25,8 +25,8 @@ where $A(x)$ is the area of the slice perpendicular to the $x$-axis at position 
 ```plot
 { "title": "Figure 10 — Washer with inner radius r_in and outer radius r_out", "width": 380, "height": 360, "xRange": [-1.8, 1.8], "yRange": [-1.8, 1.8], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[1.5,0],[1.386,0.574],[1.061,1.061],[0.574,1.386],[0,1.5],[-0.574,1.386],[-1.061,1.061],[-1.386,0.574],[-1.5,0],[-1.386,-0.574],[-1.061,-1.061],[-0.574,-1.386],[0,-1.5],[0.574,-1.386],[1.061,-1.061],[1.386,-0.574],[1.5,0],[0.6,0],[0.554,-0.23],[0.424,-0.424],[0.23,-0.554],[0,-0.6],[-0.23,-0.554],[-0.424,-0.424],[-0.554,-0.23],[-0.6,0],[-0.554,0.23],[-0.424,0.424],[-0.23,0.554],[0,0.6],[0.23,0.554],[0.424,0.424],[0.554,0.23],[0.6,0]], "opacity": 0.35}],
-  "curves": [{"param": {"x": "1.5*cos(t)", "y": "1.5*sin(t)"}, "t": [0, 6.2832]}, {"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"}],
-  "arrows": [{"from": [0, 0], "to": [1.061, 1.061], "color": "#1f6fb2", "label": "r_out"}, {"from": [0, 0], "to": [0.424, -0.424], "color": "#b04a2f", "label": "r_in"}] }
+  "curves": [{"param": {"x": "1.5*cos(t)", "y": "1.5*sin(t)"}, "t": [0, 6.2832]}, {"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 6.2832], "color": "#24603a"}],
+  "arrows": [{"from": [0, 0], "to": [1.061, 1.061], "color": "#1f6fb2", "label": "r_out"}, {"from": [0, 0], "to": [0.424, -0.424], "color": "#24603a", "label": "r_in"}] }
 ```
 
 A practical routine that prevents almost every error in these problems:
@@ -60,10 +60,10 @@ $$= \pi\left[\frac{4y^{3/2}}{3} - \frac{y^2}{2} - \frac{y^3}{3}\right]_0^1 = \pi
 
 ```plot
 { "title": "Figure 11 — Washer radii 1 + y and 1 + √y about x = −1", "width": 440, "height": 320, "xRange": [-1.4, 1.4], "yRange": [-0.2, 1.3], "xStep": 0.5, "yStep": 0.25,
-  "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}, {"polygon": [[0.36, 0.36], [0.6, 0.36], [0.6, 0.4], [0.36, 0.4]], "color": "#b04a2f", "opacity": 0.6}],
-  "curves": [{"fn": "x", "domain": [0, 1.2], "label": "x = y"}, {"fn": "x*x", "domain": [0, 1.12], "color": "#b04a2f", "label": "x = √y"}],
+  "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}, {"polygon": [[0.36, 0.36], [0.6, 0.36], [0.6, 0.4], [0.36, 0.4]], "color": "#24603a", "opacity": 0.6}],
+  "curves": [{"fn": "x", "domain": [0, 1.2], "label": "x = y"}, {"fn": "x*x", "domain": [0, 1.12], "color": "#24603a", "label": "x = √y"}],
   "lines": [{"type": "vertical", "x": -1, "color": "#6b6b6b", "dash": "6 4"}],
-  "arrows": [{"from": [-1, 0.6], "to": [0.6, 0.6], "color": "#b04a2f", "label": "1 + √y", "labelDx": -40, "labelDy": -8}, {"from": [-1, 0.48], "to": [0.38, 0.48], "color": "#1f6fb2", "label": "1 + y", "labelDx": -30, "labelDy": 16}],
+  "arrows": [{"from": [-1, 0.6], "to": [0.6, 0.6], "color": "#24603a", "label": "1 + √y", "labelDx": -40, "labelDy": -8}, {"from": [-1, 0.48], "to": [0.38, 0.48], "color": "#1f6fb2", "label": "1 + y", "labelDx": -30, "labelDy": 16}],
   "annotations": [{"x": -1.35, "y": 1.2, "text": "x = −1"}, {"x": 0.95, "y": 1.2, "text": "x = y"}, {"x": 1.05, "y": 0.85, "text": "x = √y"}] }
 ```
 
@@ -73,7 +73,7 @@ $$= \pi\left[\frac{4y^{3/2}}{3} - \frac{y^2}{2} - \frac{y^3}{3}\right]_0^1 = \pi
   "paramSurfaces": [
     {"x": "-1 + (1 + sqrt(u))*cos(v)", "y": "(1 + sqrt(u))*sin(v)", "z": "u", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#d1885b", "opacity": 0.3},
     {"x": "-1 + (1 + u)*cos(v)", "y": "(1 + u)*sin(v)", "z": "u", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#5b8fd1", "opacity": 0.45},
-    {"x": "-1 + (1.36 + 0.24*u)*cos(v)", "y": "(1.36 + 0.24*u)*sin(v)", "z": "0.36", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "-1 + (1.36 + 0.24*u)*cos(v)", "y": "(1.36 + 0.24*u)*sin(v)", "z": "0.36", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ] }
 ```
 
@@ -112,7 +112,7 @@ $$V = \int_{-1}^{1} \sqrt3(1 - x^2)\,dx = 2\int_0^1 \sqrt3(1 - x^2)\,dx = 2\sqrt
     {"x": "u", "y": "sqrt(1 - u*u)*(1 - v)", "z": "1.7321*sqrt(1 - u*u)*v", "u": [-1, 1], "v": [0, 1], "grid": 24, "color": "#5b8fd1", "opacity": 0.8},
     {"x": "u", "y": "-sqrt(1 - u*u)*(1 - v)", "z": "1.7321*sqrt(1 - u*u)*v", "u": [-1, 1], "v": [0, 1], "grid": 24, "color": "#8fb3e3", "opacity": 0.8},
     {"x": "u*cos(v)", "y": "u*sin(v)", "z": "0", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#d1885b", "opacity": 0.35},
-    {"x": "0.4", "y": "0.9165*(2*u - 1)*(1 - v)", "z": "1.5875*v", "u": [0, 1], "v": [0, 1], "grid": 10, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "0.4", "y": "0.9165*(2*u - 1)*(1 - v)", "z": "1.5875*v", "u": [0, 1], "v": [0, 1], "grid": 10, "color": "#24603a", "opacity": 0.9}
   ] }
 ```
 
@@ -122,13 +122,13 @@ $$V = \int_{-1}^{1} \sqrt3(1 - x^2)\,dx = 2\int_0^1 \sqrt3(1 - x^2)\,dx = 2\sqrt
 { "title": "Figure 13(b) — The base and the chord AB", "width": 360, "height": 340, "xRange": [-1.3, 1.3], "yRange": [-1.3, 1.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "sqrt(1 - x*x)", "fn2": "-sqrt(1 - x*x)", "domain": [-1, 1], "opacity": 0.15}],
   "curves": [{"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "label": "y = √(1 − x²)"}],
-  "lines": [{"type": "segment", "from": [0.4, -0.9165], "to": [0.4, 0.9165], "color": "#b04a2f", "width": 2}],
+  "lines": [{"type": "segment", "from": [0.4, -0.9165], "to": [0.4, 0.9165], "color": "#24603a", "width": 2}],
   "points": [{"x": 0.4, "y": 0.9165, "label": "B(x, y)"}, {"x": 0.4, "y": -0.9165, "label": "A"}, {"x": -1, "y": 0, "label": "−1"}, {"x": 1, "y": 0, "label": "1"}] }
 ```
 
 ```plot
 { "title": "Figure 13(c) — The cross-section: equilateral triangle on AB", "width": 360, "height": 320, "xRange": [-1.3, 1.3], "yRange": [-0.2, 1.8], "xStep": 0.5, "yStep": 0.5,
-  "fills": [{"polygon": [[-0.9165, 0], [0.9165, 0], [0, 1.5875]], "color": "#b04a2f", "opacity": 0.25}],
+  "fills": [{"polygon": [[-0.9165, 0], [0.9165, 0], [0, 1.5875]], "color": "#24603a", "opacity": 0.25}],
   "lines": [{"type": "segment", "from": [-0.9165, 0], "to": [0.9165, 0], "color": "#1f2430", "width": 1.6}, {"type": "segment", "from": [0.9165, 0], "to": [0, 1.5875], "color": "#1f2430", "width": 1.6}, {"type": "segment", "from": [0, 1.5875], "to": [-0.9165, 0], "color": "#1f2430", "width": 1.6}, {"type": "segment", "from": [0, 0], "to": [0, 1.5875], "color": "#888", "dash": "4 3"}],
   "points": [{"x": -0.9165, "y": 0, "label": "A"}, {"x": 0.9165, "y": 0, "label": "B"}, {"x": 0, "y": 1.5875, "label": "C"}],
   "annotations": [{"x": 0.05, "y": 0.75, "text": "√3 y"}, {"x": 0.4, "y": -0.13, "text": "y"}, {"x": -0.5, "y": -0.13, "text": "y"}, {"x": -0.75, "y": 0.1, "text": "60°"}, {"x": 0.6, "y": 0.1, "text": "60°"}] }
@@ -164,7 +164,7 @@ This is the familiar "one-third base times height". The $\tfrac13$ is not a geom
     {"x": "u", "y": "-u/3", "z": "(2*v - 1)*u/3", "u": [0, 3], "v": [0, 1], "grid": 10, "color": "#5b8fd1", "opacity": 0.55},
     {"x": "u", "y": "(2*v - 1)*u/3", "z": "u/3", "u": [0, 3], "v": [0, 1], "grid": 10, "color": "#8fb3e3", "opacity": 0.55},
     {"x": "u", "y": "(2*v - 1)*u/3", "z": "-u/3", "u": [0, 3], "v": [0, 1], "grid": 10, "color": "#8fb3e3", "opacity": 0.55},
-    {"x": "2", "y": "(2*u - 1)*2/3", "z": "(2*v - 1)*2/3", "u": [0, 1], "v": [0, 1], "grid": 6, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "2", "y": "(2*u - 1)*2/3", "z": "(2*v - 1)*2/3", "u": [0, 1], "v": [0, 1], "grid": 6, "color": "#24603a", "opacity": 0.9}
   ],
   "points3d": [{"at": [0, 0, 0], "label": "O"}, {"at": [2, 0.7, 0.7], "label": "s"}, {"at": [3, 1, 1], "label": "P"}] }
 ```
@@ -175,7 +175,7 @@ This is the familiar "one-third base times height". The $\tfrac13$ is not a geom
 { "title": "Figure 15 — Side view: x/h = (s/2)/(L/2)  (L = 2, h = 3)", "width": 440, "height": 300, "xRange": [-0.2, 3.5], "yRange": [-1.3, 1.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[0, 0], [3, 1], [3, -1]], "opacity": 0.15}],
   "curves": [{"fn": "x/3", "domain": [0, 3], "label": "OP: y = Lx/(2h)"}, {"fn": "-x/3", "domain": [0, 3]}],
-  "lines": [{"type": "vertical", "x": 3, "yRange": [-1, 1], "color": "#1f2430", "width": 1.6}, {"type": "vertical", "x": 2, "yRange": [-0.667, 0.667], "color": "#b04a2f", "width": 1.6}],
+  "lines": [{"type": "vertical", "x": 3, "yRange": [-1, 1], "color": "#1f2430", "width": 1.6}, {"type": "vertical", "x": 2, "yRange": [-0.667, 0.667], "color": "#24603a", "width": 1.6}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 3, "y": 1, "label": "P"}],
   "annotations": [{"x": 2.05, "y": 0.3, "text": "s/2"}, {"x": 3.05, "y": 0.5, "text": "L/2"}, {"x": 1.0, "y": -0.15, "text": "x"}, {"x": 2.5, "y": -0.15, "text": "h"}] }
 ```
@@ -189,7 +189,7 @@ This is the familiar "one-third base times height". The $\tfrac13$ is not a geom
 ```plot
 { "title": "Figure 16 — Base centered at the origin, apex at (0, h)", "width": 360, "height": 340, "xRange": [-1.6, 1.6], "yRange": [-0.3, 3.4], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[-1, 0], [1, 0], [0, 3]], "opacity": 0.2}],
-  "lines": [{"type": "segment", "from": [-1, 0], "to": [0, 3], "color": "#1f6fb2", "width": 1.6}, {"type": "segment", "from": [1, 0], "to": [0, 3], "color": "#1f6fb2", "width": 1.6}, {"type": "horizontal", "y": 1, "xRange": [-0.667, 0.667], "color": "#b04a2f", "width": 2}],
+  "lines": [{"type": "segment", "from": [-1, 0], "to": [0, 3], "color": "#1f6fb2", "width": 1.6}, {"type": "segment", "from": [1, 0], "to": [0, 3], "color": "#1f6fb2", "width": 1.6}, {"type": "horizontal", "y": 1, "xRange": [-0.667, 0.667], "color": "#24603a", "width": 2}],
   "points": [{"x": 0, "y": 3, "label": "(0, h)"}],
   "annotations": [{"x": 0.75, "y": 1.05, "text": "slice at height y"}, {"x": 0.3, "y": -0.2, "text": "L"}] }
 ```
@@ -225,14 +225,14 @@ That is about $24.6$, roughly $42\%$ of the half-cylinder of radius 4 and height
     {"x": "4*cos(u)", "y": "4*sin(u)", "z": "v", "u": [0, 6.2832], "v": [0, 3], "grid": 26, "color": "#9aa6b8", "opacity": 0.12},
     {"x": "u", "y": "v*sqrt(16 - u*u)", "z": "0.57735*v*sqrt(16 - u*u)", "u": [-4, 4], "v": [0, 1], "grid": 20, "color": "#5b8fd1", "opacity": 0.7},
     {"x": "u", "y": "sqrt(16 - u*u)", "z": "0.57735*v*sqrt(16 - u*u)", "u": [-4, 4], "v": [0, 1], "grid": 20, "color": "#8fb3e3", "opacity": 0.7},
-    {"x": "1", "y": "3.873*u", "z": "0.57735*3.873*u*v", "u": [0, 1], "v": [0, 1], "grid": 8, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "1", "y": "3.873*u", "z": "0.57735*3.873*u*v", "u": [0, 1], "v": [0, 1], "grid": 8, "color": "#24603a", "opacity": 0.9}
   ],
   "points3d": [{"at": [1, 0, 0], "label": "A"}, {"at": [1, 3.873, 0], "label": "B"}, {"at": [1, 3.873, 2.236], "label": "C"}] }
 ```
 
 ```plot
 { "title": "Figure 17 — The slice ABC: a 30° right triangle", "width": 420, "height": 260, "xRange": [-0.4, 4.6], "yRange": [-0.4, 2.6], "xStep": 1, "yStep": 1,
-  "fills": [{"polygon": [[0, 0], [3.873, 0], [3.873, 2.236]], "color": "#b04a2f", "opacity": 0.25}],
+  "fills": [{"polygon": [[0, 0], [3.873, 0], [3.873, 2.236]], "color": "#24603a", "opacity": 0.25}],
   "lines": [{"type": "segment", "from": [0, 0], "to": [3.873, 0], "color": "#1f2430", "width": 1.6}, {"type": "segment", "from": [3.873, 0], "to": [3.873, 2.236], "color": "#1f2430", "width": 1.6}, {"type": "segment", "from": [0, 0], "to": [3.873, 2.236], "color": "#1f2430", "width": 1.6}],
   "points": [{"x": 0, "y": 0, "label": "A"}, {"x": 3.873, "y": 0, "label": "B"}, {"x": 3.873, "y": 2.236, "label": "C"}],
   "annotations": [{"x": 0.6, "y": 0.12, "text": "30°"}, {"x": 1.9, "y": -0.25, "text": "y = √(16 − x²)"}, {"x": 3.95, "y": 1.1, "text": "y tan 30°"}] }

@@ -237,10 +237,10 @@ $$\kappa = \frac{|d^2y/dx^2|}{[1 + (dy/dx)^2]^{3/2}}.$$
 { "title": "Exercise 69 — tangent at P and its angle φ", "width": 400, "height": 300, "xRange": [-0.5, 4.5], "yRange": [-0.5, 4.5], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "x*x/4", "domain": [0, 4.2], "color": "#1f6fb2", "width": 2},
-    {"fn": "1.5*x - 2.25", "domain": [1.2, 4.3], "color": "#b04a2f", "width": 1.4}
+    {"fn": "1.5*x - 2.25", "domain": [1.2, 4.3], "color": "#24603a", "width": 1.4}
   ],
   "points": [{"x": 3, "y": 2.25, "label": "P"}],
-  "annotations": [{"x": 2.0, "y": 0.25, "text": "φ", "color": "#b04a2f"}] }
+  "annotations": [{"x": 2.0, "y": 0.25, "text": "φ", "color": "#24603a"}] }
 ```
 
 **70.** (a) Use Exercise 69(b) to find the curvature of $y = x^2$ at $(1, 1)$.
@@ -261,7 +261,7 @@ $$x = r(\cos\theta + \theta\sin\theta), \qquad y = r(\sin\theta - \theta\cos\the
   "curves": [
     {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#7a8597", "width": 1.4},
     {"param": {"x": "cos(t) + t*sin(t)", "y": "sin(t) - t*cos(t)"}, "t": [0, 2.2], "color": "#1f6fb2", "width": 2},
-    {"data": [[0,0],[0.5403,0.8415],[1.3818,0.3012]], "mode": "line", "color": "#b04a2f", "width": 1.4}
+    {"data": [[0,0],[0.5403,0.8415],[1.3818,0.3012]], "mode": "line", "color": "#24603a", "width": 1.4}
   ],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 0.5403, "y": 0.8415, "label": "T"}, {"x": 1.3818, "y": 0.3012, "label": "P"}],
   "annotations": [{"x": 0.45, "y": 0.2, "text": "θ"}, {"x": 0.15, "y": 0.55, "text": "r"}] }

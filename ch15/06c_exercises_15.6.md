@@ -115,7 +115,7 @@ Rewrite it as an equivalent iterated integral in each of the other five orders.
     {"x": "u*v*v", "y": "v", "z": "1 - v", "u": [0, 1], "v": [0, 1], "grid": 12, "color": "#5b8fd1"},
     {"x": "v*v", "y": "v", "z": "u*(1 - v)", "u": [0, 1], "v": [0, 1], "grid": 12, "color": "#a9c4e6"}
   ],
-  "curves3d": [{"x": "t*t", "y": "t", "z": "0", "t": [0, 1], "color": "#b04a2f"}],
+  "curves3d": [{"x": "t*t", "y": "t", "z": "0", "t": [0, 1], "color": "#24603a"}],
   "points3d": [{"at": [0, 0.3, 0.7], "label": "z = 1 − y"}, {"at": [0.64, 0.8, 0], "label": "y = √x"}] }
 ```
 

@@ -21,7 +21,7 @@ The **zero vector** $\mathbf{0}$ has length $0$; it is the only vector that has 
 ```plot
 { "title": "Figure 1 — Equivalent vectors u = v", "width": 420, "height": 280, "xRange": [-0.5, 5], "yRange": [-0.5, 3],
   "arrows": [ {"from": [0, 0], "to": [2, 1.5], "color": "#1f6fb2", "label": "v"},
-              {"from": [2.4, 0.6], "to": [4.4, 2.1], "color": "#b04a2f", "label": "u"} ],
+              {"from": [2.4, 0.6], "to": [4.4, 2.1], "color": "#24603a", "label": "u"} ],
   "points": [ {"x": 0, "y": 0, "label": "A"}, {"x": 2, "y": 1.5, "label": "B"}, {"x": 2.4, "y": 0.6, "label": "C"}, {"x": 4.4, "y": 2.1, "label": "D"} ] }
 ```
 
@@ -38,7 +38,7 @@ $$\overrightarrow{AC} = \overrightarrow{AB} + \overrightarrow{BC}$$
 { "title": "Figure 2 — AC = AB + BC", "width": 400, "height": 300, "xRange": [-0.5, 4], "yRange": [-0.5, 3],
   "arrows": [ {"from": [0, 0], "to": [3.2, 1.2], "color": "#1f6fb2", "label": "AB"},
               {"from": [3.2, 1.2], "to": [1.6, 2.6], "color": "#1f6fb2", "label": "BC"},
-              {"from": [0, 0], "to": [1.6, 2.6], "color": "#b04a2f", "label": "AC"} ],
+              {"from": [0, 0], "to": [1.6, 2.6], "color": "#24603a", "label": "AC"} ],
   "points": [ {"x": 0, "y": 0, "label": "A"}, {"x": 3.2, "y": 1.2, "label": "B"}, {"x": 1.6, "y": 2.6, "label": "C"} ] }
 ```
 
@@ -54,7 +54,7 @@ Because the three arrows form a triangle, this rule is called the **Triangle Law
 { "title": "Figure 3 — The Triangle Law", "width": 400, "height": 260, "xRange": [-0.5, 4.5], "yRange": [-0.5, 2.5],
   "arrows": [ {"from": [0, 0], "to": [3, 0], "color": "#1f6fb2", "label": "u"},
               {"from": [3, 0], "to": [4, 2], "color": "#2e8b57", "label": "v"},
-              {"from": [0, 0], "to": [4, 2], "color": "#b04a2f", "label": "u + v"} ] }
+              {"from": [0, 0], "to": [4, 2], "color": "#24603a", "label": "u + v"} ] }
 ```
 
 Now draw a second copy of $\mathbf{v}$ starting where $\mathbf{u}$ starts, and a second copy of $\mathbf{u}$ starting at the tip of that $\mathbf{v}$. You get a parallelogram (Figure 4), and the diagonal is reached both as "$\mathbf{u}$ then $\mathbf{v}$" and as "$\mathbf{v}$ then $\mathbf{u}$". Two consequences:
@@ -72,7 +72,7 @@ Physicists use the Parallelogram Law constantly: two forces acting at one point 
               {"from": [1, 2], "to": [4, 2], "color": "#1f6fb2", "label": "u"},
               {"from": [0, 0], "to": [1, 2], "color": "#2e8b57", "label": "v"},
               {"from": [3, 0], "to": [4, 2], "color": "#2e8b57", "label": "v"},
-              {"from": [0, 0], "to": [4, 2], "color": "#b04a2f", "label": "u + v = v + u"} ] }
+              {"from": [0, 0], "to": [4, 2], "color": "#24603a", "label": "u + v = v + u"} ] }
 ```
 
 ### Example 1 — Drawing a sum
@@ -99,14 +99,14 @@ The trap here is careless copying: if your translated $\mathbf{b}$ is a bit shor
 { "title": "Figure 6(a) — Triangle Law", "width": 360, "height": 260, "xRange": [-0.5, 4.5], "yRange": [-3.5, 0.5],
   "arrows": [ {"from": [0, 0], "to": [3, -1], "color": "#1f6fb2", "label": "a"},
               {"from": [3, -1], "to": [3.6, -3], "color": "#2e8b57", "label": "b"},
-              {"from": [0, 0], "to": [3.6, -3], "color": "#b04a2f", "label": "a + b"} ] }
+              {"from": [0, 0], "to": [3.6, -3], "color": "#24603a", "label": "a + b"} ] }
 ```
 
 ```plot
 { "title": "Figure 6(b) — Parallelogram Law", "width": 360, "height": 260, "xRange": [-0.5, 4.5], "yRange": [-3.5, 0.5],
   "arrows": [ {"from": [0, 0], "to": [3, -1], "color": "#1f6fb2", "label": "a"},
               {"from": [0, 0], "to": [0.6, -2], "color": "#2e8b57", "label": "b"},
-              {"from": [0, 0], "to": [3.6, -3], "color": "#b04a2f", "label": "a + b"} ],
+              {"from": [0, 0], "to": [3.6, -3], "color": "#24603a", "label": "a + b"} ],
   "lines": [],
   "curves": [ {"data": [[0.6, -2], [3.6, -3], [3, -1]], "mode": "line", "color": "#999"} ] }
 ```
@@ -131,8 +131,8 @@ $$\mathbf{u} - \mathbf{v} = \mathbf{u} + (-\mathbf{v})$$
 ```plot
 { "title": "Figure 7 — Scalar multiples of v", "width": 460, "height": 320, "xRange": [-0.5, 6], "yRange": [-0.5, 4.5],
   "arrows": [ {"from": [0, 2.5], "to": [1, 3.7], "color": "#1f6fb2", "label": "v"},
-              {"from": [2, 2], "to": [4, 4.4], "color": "#b04a2f", "label": "2v"},
-              {"from": [4.6, 2.8], "to": [5.1, 3.4], "color": "#b04a2f", "label": "(1/2)v"},
+              {"from": [2, 2], "to": [4, 4.4], "color": "#24603a", "label": "2v"},
+              {"from": [4.6, 2.8], "to": [5.1, 3.4], "color": "#24603a", "label": "(1/2)v"},
               {"from": [1, 1.2], "to": [0, 0], "color": "#2e8b57", "label": "−v"},
               {"from": [4, 1.8], "to": [2.5, 0], "color": "#2e8b57", "label": "−1.5v"} ] }
 ```
@@ -153,7 +153,7 @@ The second picture is the one to memorise. A frequent error is to draw the arrow
   "arrows": [ {"from": [0, 0], "to": [3, 1], "color": "#1f6fb2", "label": "u"},
               {"from": [0, 0], "to": [-1, 2], "color": "#888", "label": "v"},
               {"from": [0, 0], "to": [1, -2], "color": "#2e8b57", "label": "−v"},
-              {"from": [0, 0], "to": [4, -1], "color": "#b04a2f", "label": "u − v"} ],
+              {"from": [0, 0], "to": [4, -1], "color": "#24603a", "label": "u − v"} ],
   "curves": [ {"data": [[3, 1], [4, -1], [1, -2]], "mode": "line", "color": "#bbb"} ] }
 ```
 
@@ -161,7 +161,7 @@ The second picture is the one to memorise. A frequent error is to draw the arrow
 { "title": "Figure 8(b) — v + (u − v) = u", "width": 360, "height": 280, "xRange": [-2, 3.5], "yRange": [-1.5, 2.5],
   "arrows": [ {"from": [0, 0], "to": [3, 1], "color": "#1f6fb2", "label": "u"},
               {"from": [0, 0], "to": [-1, 2], "color": "#2e8b57", "label": "v"},
-              {"from": [-1, 2], "to": [3, 1], "color": "#b04a2f", "label": "u − v"} ] }
+              {"from": [-1, 2], "to": [3, 1], "color": "#24603a", "label": "u − v"} ] }
 ```
 
 ### Example 2 — Drawing a − 2b
@@ -190,7 +190,7 @@ With the illustrative values, $-2\mathbf{b} = \langle -2, 2\rangle$ and $\mathbf
 { "title": "Figure 10 — a − 2b = a + (−2b)", "width": 360, "height": 300, "xRange": [-0.5, 3.5], "yRange": [-0.5, 3.5],
   "arrows": [ {"from": [0, 0], "to": [3, 1], "color": "#1f6fb2", "label": "a"},
               {"from": [3, 1], "to": [1, 3], "color": "#2e8b57", "label": "−2b"},
-              {"from": [0, 0], "to": [1, 3], "color": "#b04a2f", "label": "a − 2b"} ] }
+              {"from": [0, 0], "to": [1, 3], "color": "#24603a", "label": "a − 2b"} ] }
 ```
 
 ---

@@ -43,7 +43,7 @@ This is **resonance**. The unforced system $y'' + y = 0$ oscillates with angular
   "xRange": [-6.2832, 6.2832], "yRange": [-4, 4], "xStep": 1.5708, "yStep": 1,
   "curves": [
     {"fn": "-x*cos(x)/2", "color": "#1f6fb2", "width": 2.6, "label": "yp"},
-    {"fn": "cos(x) - x*cos(x)/2", "color": "#b04a2f"},
+    {"fn": "cos(x) - x*cos(x)/2", "color": "#24603a"},
     {"fn": "1.5*sin(x) - x*cos(x)/2", "color": "#2e8b57"},
     {"fn": "-cos(x) + sin(x) - x*cos(x)/2", "color": "#8a5cb8"},
     {"fn": "x/2", "color": "#999999", "width": 1},
@@ -180,7 +180,7 @@ Why the interval $0 < x < \pi/2$? $\tan x$ is continuous there, and the theory g
   "xRange": [0, 1.5708], "yRange": [-1, 2.5], "xStep": 0.3927, "yStep": 0.5,
   "curves": [
     {"fn": "-cos(x)*log(1/cos(x) + tan(x))", "domain": [0, 1.5703], "color": "#1f6fb2", "width": 2.6, "label": "yp"},
-    {"fn": "sin(x) - cos(x)*log(1/cos(x) + tan(x))", "domain": [0, 1.5703], "color": "#b04a2f"},
+    {"fn": "sin(x) - cos(x)*log(1/cos(x) + tan(x))", "domain": [0, 1.5703], "color": "#24603a"},
     {"fn": "2*sin(x) + cos(x) - cos(x)*log(1/cos(x) + tan(x))", "domain": [0, 1.5703], "color": "#2e8b57"},
     {"fn": "0.5*sin(x) + 2*cos(x) - cos(x)*log(1/cos(x) + tan(x))", "domain": [0, 1.5703], "color": "#8a5cb8"}
   ],

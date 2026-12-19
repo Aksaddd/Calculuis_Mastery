@@ -71,7 +71,7 @@ The **angle $\theta$ between $\mathbf a$ and $\mathbf b$** is the angle between 
   "vectors3d": [
     {"from": [0, 0, 0], "to": [0.6, 2.8, 0.6], "label": "a  (to A)", "color": "#1f6fb2"},
     {"from": [0, 0, 0], "to": [0.4, 0.9, 2.4], "label": "b  (to B)", "color": "#1f6fb2"},
-    {"from": [0.4, 0.9, 2.4], "to": [0.6, 2.8, 0.6], "label": "", "color": "#b04a2f"}
+    {"from": [0.4, 0.9, 2.4], "to": [0.6, 2.8, 0.6], "label": "", "color": "#24603a"}
   ],
   "points3d": [{"at": [0, 0, 0], "label": "O"}, {"at": [0.5, 1.85, 1.6], "label": "a − b", "r": 0.1}] }
 ```
@@ -160,11 +160,11 @@ So think of $\mathbf a\cdot\mathbf b$ as a measure of *how much the two vectors 
   "xStep": 1, "yStep": 1, "xLabel": "", "yLabel": "",
   "arrows": [
     {"from": [0, 6], "to": [2.4, 6], "label": "b", "color": "#1f6fb2"},
-    {"from": [0, 6], "to": [1.0, 7.6], "label": "a", "color": "#b04a2f"},
+    {"from": [0, 6], "to": [1.0, 7.6], "label": "a", "color": "#24603a"},
     {"from": [0, 3], "to": [2.4, 3], "label": "b", "color": "#1f6fb2"},
-    {"from": [0, 3], "to": [0, 4.8], "label": "a", "color": "#b04a2f"},
+    {"from": [0, 3], "to": [0, 4.8], "label": "a", "color": "#24603a"},
     {"from": [0, 0], "to": [2.4, 0], "label": "b", "color": "#1f6fb2"},
-    {"from": [0, 0], "to": [-1.4, 1.4], "label": "a", "color": "#b04a2f"}
+    {"from": [0, 0], "to": [-1.4, 1.4], "label": "a", "color": "#24603a"}
   ],
   "annotations": [
     {"x": 4.4, "y": 6.6, "text": "a · b > 0"},
@@ -184,7 +184,7 @@ The **direction angles** of a nonzero vector $\mathbf a$ are the angles $\alpha$
 ```plot
 { "type": "3d", "title": "Figure 3 — direction angles α, β, γ of a", "width": 460, "height": 380,
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]}, "axesLabels": ["x", "y", "z"],
-  "vectors3d": [{"from": [0, 0, 0], "to": [2, 2.4, 2], "label": "a", "color": "#b04a2f"}],
+  "vectors3d": [{"from": [0, 0, 0], "to": [2, 2.4, 2], "label": "a", "color": "#24603a"}],
   "curves3d": [
     {"x": "2", "y": "2.4*t", "z": "0", "t": [0, 1], "color": "#888", "width": 1, "dash": "4 4"},
     {"x": "2*t", "y": "2.4", "z": "0", "t": [0, 1], "color": "#888", "width": 1, "dash": "4 4"},

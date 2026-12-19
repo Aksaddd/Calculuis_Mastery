@@ -14,8 +14,8 @@ Up to now, line integrals (Section 16.2) and double integrals (Chapter 15) have 
 { "title": "Figure 1 — region D bounded by a simple closed curve C", "width": 460, "height": 300,
   "xRange": [0, 6], "yRange": [0, 4.2], "xStep": 1, "yStep": 1,
   "fills": [{"polygon": [[5.4,2.2],[5.35,2.58],[5.19,2.9],[4.93,3.15],[4.6,3.3],[4.22,3.35],[3.8,3.33],[3.38,3.27],[2.97,3.22],[2.6,3.2],[2.28,3.22],[2.01,3.27],[1.8,3.33],[1.64,3.35],[1.54,3.3],[1.47,3.15],[1.43,2.9],[1.41,2.58],[1.4,2.2],[1.41,1.82],[1.43,1.5],[1.47,1.25],[1.54,1.1],[1.64,1.05],[1.8,1.07],[2.01,1.13],[2.28,1.18],[2.6,1.2],[2.97,1.18],[3.38,1.13],[3.8,1.07],[4.22,1.05],[4.6,1.1],[4.93,1.25],[5.19,1.5],[5.35,1.82],[5.4,2.2]], "color": "#f0a040", "opacity": 0.3}],
-  "curves": [{"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [0, 6.2832], "color": "#b04a2f"}],
-  "annotations": [{"x": 3, "y": 2.3, "text": "D"}, {"x": 2.2, "y": 0.8, "text": "C", "color": "#b04a2f"}] }
+  "curves": [{"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [0, 6.2832], "color": "#24603a"}],
+  "annotations": [{"x": 3, "y": 2.3, "text": "D"}, {"x": 2.2, "y": 0.8, "text": "C", "color": "#24603a"}] }
 ```
 
 ### Positive orientation
@@ -32,10 +32,10 @@ The "region on your left" version is the one to remember, because it is the one 
 { "title": "Figure 2(a) — positive orientation (counterclockwise)", "width": 420, "height": 280,
   "xRange": [0, 6], "yRange": [0, 4.2], "xStep": 1, "yStep": 1,
   "fills": [{"polygon": [[5.4,2.2],[5.35,2.58],[5.19,2.9],[4.93,3.15],[4.6,3.3],[4.22,3.35],[3.8,3.33],[3.38,3.27],[2.97,3.22],[2.6,3.2],[2.28,3.22],[2.01,3.27],[1.8,3.33],[1.64,3.35],[1.54,3.3],[1.47,3.15],[1.43,2.9],[1.41,2.58],[1.4,2.2],[1.41,1.82],[1.43,1.5],[1.47,1.25],[1.54,1.1],[1.64,1.05],[1.8,1.07],[2.01,1.13],[2.28,1.18],[2.6,1.2],[2.97,1.18],[3.38,1.13],[3.8,1.07],[4.22,1.05],[4.6,1.1],[4.93,1.25],[5.19,1.5],[5.35,1.82],[5.4,2.2]], "color": "#f0a040", "opacity": 0.3}],
-  "curves": [{"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [0, 1.2], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [1.2, 4.4], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [4.4, 6.2832], "color": "#b04a2f", "arrow": true}],
-  "annotations": [{"x": 3, "y": 2.3, "text": "D"}, {"x": 5.6, "y": 3.2, "text": "C", "color": "#b04a2f"}] }
+  "curves": [{"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [0, 1.2], "color": "#24603a", "arrow": true},
+             {"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [1.2, 4.4], "color": "#24603a", "arrow": true},
+             {"param": {"x": "3 + 2*cos(t) + 0.4*cos(2*t)", "y": "2.2 + 1.3*sin(t) + 0.3*sin(3*t)"}, "t": [4.4, 6.2832], "color": "#24603a", "arrow": true}],
+  "annotations": [{"x": 3, "y": 2.3, "text": "D"}, {"x": 5.6, "y": 3.2, "text": "C", "color": "#24603a"}] }
 ```
 
 ```plot
@@ -118,10 +118,10 @@ Now compute the left side of (2) by cutting $C$ into four pieces $C_1, C_2, C_3,
 { "title": "Figure 3 — D as a type I region; boundary C = C₁ ∪ C₂ ∪ C₃ ∪ C₄", "width": 460, "height": 320,
   "xRange": [0, 6], "yRange": [0, 4.6], "xStep": 1, "yStep": 1,
   "fills": [{"fn": "4 - 0.1*(x-3)^2", "fn2": "1 + 0.15*(x-3)^2", "domain": [1, 5], "color": "#f0a040", "opacity": 0.3}],
-  "curves": [{"param": {"x": "t", "y": "1 + 0.15*(t-3)^2"}, "t": [1, 5], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "5", "y": "t"}, "t": [1.6, 3.6], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "5 - t", "y": "4 - 0.1*(2-t)^2"}, "t": [0, 4], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "1", "y": "3.6 - t"}, "t": [0, 2], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "t", "y": "1 + 0.15*(t-3)^2"}, "t": [1, 5], "color": "#24603a", "arrow": true},
+             {"param": {"x": "5", "y": "t"}, "t": [1.6, 3.6], "color": "#24603a", "arrow": true},
+             {"param": {"x": "5 - t", "y": "4 - 0.1*(2-t)^2"}, "t": [0, 4], "color": "#24603a", "arrow": true},
+             {"param": {"x": "1", "y": "3.6 - t"}, "t": [0, 2], "color": "#24603a", "arrow": true}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 5, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 3, "y": 0.75, "text": "C₁"}, {"x": 5.3, "y": 2.6, "text": "C₂"}, {"x": 3, "y": 4.25, "text": "C₃"}, {"x": 0.7, "y": 2.6, "text": "C₄"},
                   {"x": 3, "y": 2.5, "text": "D"}, {"x": 4.2, "y": 1.0, "text": "y = g₁(x)"}, {"x": 4.4, "y": 4.1, "text": "y = g₂(x)"},
@@ -158,11 +158,11 @@ Evaluate $\displaystyle\int_C x^4\,dx + xy\,dy$, where $C$ is the triangular cur
 { "title": "Figure 4 — triangle D, boundary C counterclockwise", "width": 380, "height": 340,
   "xRange": [-0.2, 1.3], "yRange": [-0.2, 1.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[0,0],[1,0],[0,1]], "color": "#f0a040", "opacity": 0.3}],
-  "curves": [{"param": {"x": "t", "y": "0"}, "t": [0, 1], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "1 - t", "y": "t"}, "t": [0, 1], "color": "#b04a2f", "arrow": true},
-             {"param": {"x": "0", "y": "1 - t"}, "t": [0, 1], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "t", "y": "0"}, "t": [0, 1], "color": "#24603a", "arrow": true},
+             {"param": {"x": "1 - t", "y": "t"}, "t": [0, 1], "color": "#24603a", "arrow": true},
+             {"param": {"x": "0", "y": "1 - t"}, "t": [0, 1], "color": "#24603a", "arrow": true}],
   "points": [{"x": 0, "y": 0, "label": "(0, 0)"}, {"x": 1, "y": 0, "label": "(1, 0)"}, {"x": 0, "y": 1, "label": "(0, 1)"}],
-  "annotations": [{"x": 0.3, "y": 0.3, "text": "D"}, {"x": 0.75, "y": 0.45, "text": "y = 1 − x"}, {"x": 0.6, "y": 0.6, "text": "C", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.3, "y": 0.3, "text": "D"}, {"x": 0.75, "y": 0.45, "text": "y = 1 − x"}, {"x": 0.6, "y": 0.6, "text": "C", "color": "#24603a"}] }
 ```
 
 Take $P(x,y) = x^4$ and $Q(x,y) = xy$. Then $\partial Q/\partial x = y$ and $\partial P/\partial y = 0$, and describing $D$ as $0 \le x \le 1$, $0 \le y \le 1 - x$:

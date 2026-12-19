@@ -90,37 +90,37 @@
 ```plot
 { "type": "3d", "title": "Graph I", "width": 300, "height": 260,
   "box": {"x": [-1, 1], "y": [-1, 1], "z": [0, 1.2]},
-  "curves3d": [{"x": "exp(-t)*cos(10*t)", "y": "exp(-t)*sin(10*t)", "z": "exp(-t)", "t": [0, 5], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "exp(-t)*cos(10*t)", "y": "exp(-t)*sin(10*t)", "z": "exp(-t)", "t": [0, 5], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Graph II", "width": 300, "height": 260,
   "box": {"x": [-3, 3], "y": [0, 1.2], "z": [0, 9]},
-  "curves3d": [{"x": "t", "y": "1/(1 + t*t)", "z": "t*t", "t": [-3, 3], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "1/(1 + t*t)", "z": "t*t", "t": [-3, 3], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Graph III", "width": 300, "height": 260,
   "box": {"x": [-1.2, 1.2], "y": [-1.2, 1.2], "z": [-3, 4]},
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "log(t)", "t": [0.05, 50], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "log(t)", "t": [0.05, 50], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Graph IV", "width": 300, "height": 260,
   "box": {"x": [-2, 3], "y": [0, 9], "z": [0, 7.5]},
-  "curves3d": [{"x": "t", "y": "t*t", "z": "exp(-t)", "t": [-2, 3], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "exp(-t)", "t": [-2, 3], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Graph V", "width": 300, "height": 260,
   "box": {"x": [-1.2, 1.2], "y": [-1.2, 1.2], "z": [-1.2, 1.2]},
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "sin(5*t)", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "sin(5*t)", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Graph VI", "width": 300, "height": 260,
   "box": {"x": [-1.2, 1.2], "y": [-3, 3], "z": [-1.2, 1.2]},
-  "curves3d": [{"x": "cos(4*t)", "y": "t", "z": "sin(4*t)", "t": [-3, 3], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "cos(4*t)", "y": "t", "z": "sin(4*t)", "t": [-3, 3], "color": "#24603a"}] }
 ```
 
 *(The plots reproduce the six shapes so you can compare; the titles carry only the book's labels, not the matches.)*
@@ -209,7 +209,7 @@ After sketching, have a computer draw the curve viewed from directly above and c
 ```plot
 { "title": "Exercise 44 — r = 2 + cos 1.5θ, 0 ≤ θ ≤ 4π", "width": 380, "height": 360,
   "xRange": [-3.3, 3.3], "yRange": [-3.3, 3.3],
-  "curves": [{"polar": "2 + cos(1.5*t)", "t": [0, 12.567], "color": "#b04a2f"}] }
+  "curves": [{"polar": "2 + cos(1.5*t)", "t": [0, 12.567], "color": "#24603a"}] }
 ```
 
 **45.** Show that $\displaystyle\lim_{t\to a}\mathbf r(t) = \mathbf b$ if and only if for every $\varepsilon > 0$ there is a $\delta > 0$ such that

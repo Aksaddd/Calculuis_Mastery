@@ -13,7 +13,7 @@ Take the general region $S$ of Figure 1: under the graph of a continuous $f \ge 
 ```plot
 { "title": "Figure 10 — strips S₁, S₂, …, Sₙ of equal width", "width": 480, "height": 300,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f", "label": "y = f(x)"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a", "label": "y = f(x)"}],
   "fills": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5]}],
   "lines": [{"type": "vertical", "x": 1, "color": "#555"}, {"type": "vertical", "x": 1.5, "color": "#555"},
             {"type": "vertical", "x": 2, "color": "#555"}, {"type": "vertical", "x": 2.5, "color": "#555"},
@@ -48,7 +48,7 @@ $$R_n = f(x_1)\,\Delta x + f(x_2)\,\Delta x + \cdots + f(x_n)\,\Delta x$$
 ```plot
 { "title": "Figure 11 — rectangle of width Δx and height f(xᵢ)", "width": 480, "height": 300,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f", "label": "y = f(x)"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a", "label": "y = f(x)"}],
   "riemann": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5], "n": 8, "rule": "right"}],
   "annotations": [{"x": 1, "y": -0.25, "text": "a"}, {"x": 5, "y": -0.25, "text": "b"},
                   {"x": 3.25, "y": 3.6, "text": "Δx"}] }
@@ -61,28 +61,28 @@ Figure 12 shows the approximation for $n = 2, 4, 8, 12$: it visibly improves as 
 ```plot
 { "title": "Figure 12(a) — n = 2", "width": 300, "height": 230,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a"}],
   "riemann": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5], "n": 2, "rule": "right"}] }
 ```
 
 ```plot
 { "title": "Figure 12(b) — n = 4", "width": 300, "height": 230,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a"}],
   "riemann": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5], "n": 4, "rule": "right"}] }
 ```
 
 ```plot
 { "title": "Figure 12(c) — n = 8", "width": 300, "height": 230,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a"}],
   "riemann": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5], "n": 8, "rule": "right"}] }
 ```
 
 ```plot
 { "title": "Figure 12(d) — n = 12", "width": 300, "height": 230,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a"}],
   "riemann": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5], "n": 12, "rule": "right"}] }
 ```
 
@@ -109,7 +109,7 @@ Nothing forces the height to come from an endpoint. Pick **any** number $x_i^*$ 
 ```plot
 { "title": "Figure 13 — heights f(xᵢ*) at sample points x₁*, …, x₄*", "width": 480, "height": 300,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f", "label": "y = f(x)"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a", "label": "y = f(x)"}],
   "fills": [{"polygon": [[1,0],[2,0],[2,2.689],[1,2.689]], "opacity": 0.3},
             {"polygon": [[2,0],[3,0],[3,2.728],[2,2.728]], "opacity": 0.3},
             {"polygon": [[3,0],[4,0],[4,2.292],[3,2.292]], "opacity": 0.3},
@@ -180,7 +180,7 @@ So $A \approx 0.8557$.
 ```plot
 { "title": "Figure 14 — M₄ ≈ 0.8557 for y = e^(−x)", "width": 400, "height": 280,
   "xRange": [0, 2.3], "yRange": [0, 1.15], "xStep": 0.5, "yStep": 0.25,
-  "curves": [{"fn": "exp(-x)", "color": "#b04a2f", "label": "y = e^(−x)"}],
+  "curves": [{"fn": "exp(-x)", "color": "#24603a", "label": "y = e^(−x)"}],
   "riemann": [{"fn": "exp(-x)", "domain": [0, 2], "n": 4, "rule": "mid"}] }
 ```
 
@@ -195,7 +195,7 @@ Figure 15 suggests this is a better estimate than $M_4$. ∎
 ```plot
 { "title": "Figure 15 — M₁₀ ≈ 0.8632 for y = e^(−x)", "width": 400, "height": 280,
   "xRange": [0, 2.3], "yRange": [0, 1.15], "xStep": 0.5, "yStep": 0.25,
-  "curves": [{"fn": "exp(-x)", "color": "#b04a2f", "label": "y = e^(−x)"}],
+  "curves": [{"fn": "exp(-x)", "color": "#24603a", "label": "y = e^(−x)"}],
   "riemann": [{"fn": "exp(-x)", "domain": [0, 2], "n": 10, "rule": "mid"}] }
 ```
 
@@ -258,7 +258,7 @@ The arithmetic of Example 4 is exactly the arithmetic of rectangle sums. Sketch 
 ```plot
 { "title": "Figure 16 — rectangles with left-endpoint velocities, L₆ = 1135", "width": 460, "height": 300,
   "xRange": [0, 32], "yRange": [0, 50], "xStep": 5, "yStep": 10, "xLabel": "t", "yLabel": "v",
-  "curves": [{"data": [[0,25],[5,31],[10,35],[15,43],[20,47],[25,46],[30,41]], "mode": "line", "color": "#b04a2f"}],
+  "curves": [{"data": [[0,25],[5,31],[10,35],[15,43],[20,47],[25,46],[30,41]], "mode": "line", "color": "#24603a"}],
   "fills": [{"polygon": [[0,0],[5,0],[5,25],[0,25]], "opacity": 0.3},
             {"polygon": [[5,0],[10,0],[10,31],[5,31]], "opacity": 0.3},
             {"polygon": [[10,0],[15,0],[15,35],[10,35]], "opacity": 0.3},

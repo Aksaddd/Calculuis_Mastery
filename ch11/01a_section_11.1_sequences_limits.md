@@ -15,13 +15,13 @@ The chapter begins with a picture of $y = \sin x$ and a few of its Taylor polyno
   "xRange": [-6.5, 6.5], "yRange": [-2.5, 2.5], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "sin(x)", "color": "#000", "width": 2.5, "label": "y = sin x"},
-    {"fn": "x", "color": "#b04a2f", "label": "T₁"},
+    {"fn": "x", "color": "#24603a", "label": "T₁"},
     {"fn": "x - x^3/6", "color": "#1f6fb2", "label": "T₃"},
     {"fn": "x - x^3/6 + x^5/120", "color": "#2e8b57", "label": "T₅"},
     {"fn": "x - x^3/6 + x^5/120 - x^7/5040", "color": "#8a4fb2", "label": "T₇"}
   ],
   "annotations": [
-    {"x": 1.9, "y": 2.2, "text": "T₁", "color": "#b04a2f"},
+    {"x": 1.9, "y": 2.2, "text": "T₁", "color": "#24603a"},
     {"x": 3.1, "y": -2.2, "text": "T₃", "color": "#1f6fb2"},
     {"x": 4.4, "y": 2.2, "text": "T₅", "color": "#2e8b57"},
     {"x": 5.6, "y": -2.2, "text": "T₇", "color": "#8a4fb2"}
@@ -202,9 +202,9 @@ Think of it as a game. Your opponent names a tolerance $\varepsilon$. You must a
 { "title": "Figure 4 — all terms after a_N lie in (L − ε, L + ε)", "width": 520, "height": 150,
   "xRange": [0, 2], "yRange": [-0.6, 0.6], "xStep": 0.25, "yStep": 1,
   "lines": [{"type": "horizontal", "y": 0, "color": "#000"},
-            {"type": "vertical", "x": 0.85, "color": "#b04a2f", "dash": "4 4"},
-            {"type": "vertical", "x": 1.15, "color": "#b04a2f", "dash": "4 4"}],
-  "fills": [{"polygon": [[0.85,-0.15],[1.15,-0.15],[1.15,0.15],[0.85,0.15]], "color": "#b04a2f", "opacity": 0.15}],
+            {"type": "vertical", "x": 0.85, "color": "#24603a", "dash": "4 4"},
+            {"type": "vertical", "x": 1.15, "color": "#24603a", "dash": "4 4"}],
+  "fills": [{"polygon": [[0.85,-0.15],[1.15,-0.15],[1.15,0.15],[0.85,0.15]], "color": "#24603a", "opacity": 0.15}],
   "curves": [{"data": [[0.2,0],[1.4,0],[0.73,0],[1.2,0],[0.84,0],[1.13,0],[0.89,0],[1.1,0],[0.91,0],[1.08,0],[0.93,0],[1.06,0]], "mode": "scatter"}],
   "annotations": [{"x": 0.85, "y": -0.4, "text": "L − ε"}, {"x": 1.0, "y": -0.4, "text": "L"}, {"x": 1.15, "y": -0.4, "text": "L + ε"},
                   {"x": 0.2, "y": 0.3, "text": "a₁"}, {"x": 1.4, "y": 0.3, "text": "a₂"}, {"x": 0.73, "y": 0.3, "text": "a₃"}] }
@@ -215,10 +215,10 @@ Think of it as a game. Your opponent names a tolerance $\varepsilon$. You must a
 ```plot
 { "title": "Figure 5 — past N the points stay in the ε-band", "width": 480, "height": 280,
   "xRange": [0, 15], "yRange": [0.4, 2], "xStep": 1, "yStep": 0.5, "xLabel": "n", "yLabel": "y",
-  "fills": [{"polygon": [[0,0.85],[15,0.85],[15,1.15],[0,1.15]], "color": "#b04a2f", "opacity": 0.12}],
-  "lines": [{"type": "horizontal", "y": 1.15, "color": "#b04a2f", "dash": "4 4"},
+  "fills": [{"polygon": [[0,0.85],[15,0.85],[15,1.15],[0,1.15]], "color": "#24603a", "opacity": 0.12}],
+  "lines": [{"type": "horizontal", "y": 1.15, "color": "#24603a", "dash": "4 4"},
             {"type": "horizontal", "y": 1, "color": "#888"},
-            {"type": "horizontal", "y": 0.85, "color": "#b04a2f", "dash": "4 4"},
+            {"type": "horizontal", "y": 0.85, "color": "#24603a", "dash": "4 4"},
             {"type": "vertical", "x": 6, "color": "#1f6fb2", "dash": "3 3"}],
   "curves": [{"data": [[1,1.8415],[2,1.4546],[3,1.047],[4,0.8108],[5,0.8082],[6,0.9534],[7,1.0939],[8,1.1237],[9,1.0458],[10,0.9456],[11,0.9091],[12,0.9553],[13,1.0323],[14,1.0708]], "mode": "scatter"}],
   "annotations": [{"x": 13.5, "y": 1.22, "text": "y = L + ε"}, {"x": 13.5, "y": 0.78, "text": "y = L − ε"}, {"x": 0.5, "y": 1.05, "text": "L"}, {"x": 6, "y": 0.5, "text": "N"}] }
@@ -239,7 +239,7 @@ Definition 2 and Definition 2.6.7 differ only in that $n$ must be an integer. So
 { "title": "Figure 6 — aₙ = f(n) inherits the limit of f(x)", "width": 480, "height": 280,
   "xRange": [0, 10], "yRange": [0, 2.2], "xStep": 1, "yStep": 0.5, "xLabel": "x",
   "curves": [{"fn": "2 - 1.5/x", "domain": [0.75, 10], "color": "#1f6fb2", "label": "y = f(x)"},
-             {"data": [[1,0.5],[2,1.25],[3,1.5],[4,1.625],[5,1.7],[6,1.75],[7,1.7857],[8,1.8125],[9,1.8333]], "mode": "scatter", "color": "#b04a2f"}],
+             {"data": [[1,0.5],[2,1.25],[3,1.5],[4,1.625],[5,1.7],[6,1.75],[7,1.7857],[8,1.8125],[9,1.8333]], "mode": "scatter", "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 2, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 0.4, "y": 2.08, "text": "L"}, {"x": 7.5, "y": 1.55, "text": "y = f(x)", "color": "#1f6fb2"}] }
 ```
@@ -286,12 +286,12 @@ The key hypothesis is that both sequences **converge**. You cannot split $\lim (
   "xRange": [0, 15], "yRange": [0, 2.2], "xStep": 1, "yStep": 0.5, "xLabel": "n",
   "curves": [
     {"fn": "1 + 1/x", "domain": [1, 14], "color": "#2e8b57", "dash": "3 3"},
-    {"fn": "1 - 1/x", "domain": [1, 14], "color": "#b04a2f", "dash": "3 3"},
+    {"fn": "1 - 1/x", "domain": [1, 14], "color": "#24603a", "dash": "3 3"},
     {"data": [[1,2],[2,1.5],[3,1.333],[4,1.25],[5,1.2],[6,1.167],[7,1.143],[8,1.125],[9,1.111],[10,1.1],[11,1.091],[12,1.083],[13,1.077],[14,1.071]], "mode": "scatter", "color": "#2e8b57"},
-    {"data": [[1,0],[2,0.5],[3,0.667],[4,0.75],[5,0.8],[6,0.833],[7,0.857],[8,0.875],[9,0.889],[10,0.9],[11,0.909],[12,0.917],[13,0.923],[14,0.929]], "mode": "scatter", "color": "#b04a2f"},
+    {"data": [[1,0],[2,0.5],[3,0.667],[4,0.75],[5,0.8],[6,0.833],[7,0.857],[8,0.875],[9,0.889],[10,0.9],[11,0.909],[12,0.917],[13,0.923],[14,0.929]], "mode": "scatter", "color": "#24603a"},
     {"data": [[1,1.8415],[2,1.4546],[3,1.047],[4,0.8108],[5,0.8082],[6,0.9534],[7,1.0939],[8,1.1237],[9,1.0458],[10,0.9456],[11,0.9091],[12,0.9553],[13,1.0323],[14,1.0708]], "mode": "scatter", "color": "#1f6fb2"}
   ],
-  "annotations": [{"x": 14.4, "y": 1.2, "text": "cₙ", "color": "#2e8b57"}, {"x": 14.4, "y": 1.0, "text": "bₙ", "color": "#1f6fb2"}, {"x": 14.4, "y": 0.8, "text": "aₙ", "color": "#b04a2f"}] }
+  "annotations": [{"x": 14.4, "y": 1.2, "text": "cₙ", "color": "#2e8b57"}, {"x": 14.4, "y": 1.0, "text": "bₙ", "color": "#1f6fb2"}, {"x": 14.4, "y": 0.8, "text": "aₙ", "color": "#24603a"}] }
 ```
 
 One more fact is used all the time with alternating signs.

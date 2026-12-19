@@ -51,17 +51,17 @@ There is a nice geometric reading. The map $u = 2x + 1$ stretches the interval $
 ```plot
 { "title": "Figure 2 (left) — y = √(2x + 1), 0 ≤ x ≤ 4", "width": 420, "height": 260,
   "xRange": [0, 10], "yRange": [0, 3.5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "sqrt(2*x + 1)", "domain": [0, 4.5], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "sqrt(2*x + 1)", "domain": [0, 4.5], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "sqrt(2*x + 1)", "domain": [0, 4]}],
-  "annotations": [{"x": 1.2, "y": 3.0, "text": "y = √(2x + 1)", "color": "#b04a2f"}] }
+  "annotations": [{"x": 1.2, "y": 3.0, "text": "y = √(2x + 1)", "color": "#24603a"}] }
 ```
 
 ```plot
 { "title": "Figure 2 (right) — y = ½√u, 1 ≤ u ≤ 9", "width": 420, "height": 260,
   "xRange": [0, 10], "yRange": [0, 3.5], "xStep": 1, "yStep": 1, "xLabel": "u",
-  "curves": [{"fn": "0.5*sqrt(x)", "domain": [0, 10], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "0.5*sqrt(x)", "domain": [0, 10], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "0.5*sqrt(x)", "domain": [1, 9]}],
-  "annotations": [{"x": 6.5, "y": 2.2, "text": "y = √u / 2", "color": "#b04a2f"}] }
+  "annotations": [{"x": 6.5, "y": 2.2, "text": "y = √u / 2", "color": "#24603a"}] }
 ```
 
 ### Example 8 — Limits that run backwards
@@ -94,11 +94,11 @@ Since $f(x) = (\ln x)/x$ is positive for $x > 1$, this integral is the area of t
 ```plot
 { "title": "Figure 3 — y = (ln x)/x, area from 1 to e", "width": 460, "height": 280,
   "xRange": [0, 4], "yRange": [-0.6, 0.6], "xStep": 0.5, "yStep": 0.2,
-  "curves": [{"fn": "log(x)/x", "domain": [0.65, 4], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "log(x)/x", "domain": [0.65, 4], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "log(x)/x", "domain": [1, 2.71828]}],
   "lines": [{"type": "vertical", "x": 2.71828, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 1, "y": 0, "label": "1"}, {"x": 2.71828, "y": 0.3679, "label": "(e, 1/e)"}],
-  "annotations": [{"x": 3.3, "y": 0.45, "text": "y = ln x / x", "color": "#b04a2f"}, {"x": 1.85, "y": 0.1, "text": "area ½"}] }
+  "annotations": [{"x": 3.3, "y": 0.45, "text": "y = ln x / x", "color": "#24603a"}, {"x": 1.85, "y": 0.1, "text": "area ½"}] }
 ```
 
 The same substitution handles every integral of the form $\int (\ln x)^n/x\,dx$, and in the guise $\int \frac{1}{x\ln x}\,dx = \ln|\ln x| + C$ it reappears in Section 11.3 to show that $\sum 1/(n\ln n)$ diverges.

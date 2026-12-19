@@ -42,7 +42,7 @@ Here is the geometric picture. Let $S$ be the graph $z = f(x, y)$, put $z_0 = f(
   "surfaces": [{"fn": "4 - 0.3*x*x - 0.2*y*y", "x": [0, 3], "y": [0, 4], "grid": 20, "color": "#5b8fd1"}],
   "paramSurfaces": [{"x": "1.5 + u*0.766", "y": "1.5 + u*0.643", "z": "v", "u": [-1.5, 1.5], "v": [0, 4], "grid": 6, "color": "#cccccc"}],
   "curves3d": [
-    {"x": "1.5 + t*0.766", "y": "1.5 + t*0.643", "z": "4 - 0.3*(1.5 + t*0.766)^2 - 0.2*(1.5 + t*0.643)^2", "t": [-1.5, 1.5], "color": "#b04a2f"},
+    {"x": "1.5 + t*0.766", "y": "1.5 + t*0.643", "z": "4 - 0.3*(1.5 + t*0.766)^2 - 0.2*(1.5 + t*0.643)^2", "t": [-1.5, 1.5], "color": "#24603a"},
     {"x": "1.5 + t*0.766", "y": "1.5 + t*0.643", "z": "2.875 - 1.075*t", "t": [-1, 1], "color": "#2a7a2a"}],
   "points3d": [{"at": [1.5, 1.5, 2.875], "label": "P"}],
   "vectors3d": [{"from": [1.5, 1.5, 0], "to": [2.266, 2.143, 0], "label": "u"}] }
@@ -122,7 +122,7 @@ Interpretation: walking from $(1, 2)$ in the $30^\circ$ direction, the surface $
 { "type": "3d", "title": "Figure 5 — z = x³ − 3xy + 4y², direction π/6 at (1, 2)", "width": 480, "height": 380,
   "box": {"x": [0, 2], "y": [0, 3], "z": [0, 40]},
   "surfaces": [{"fn": "x^3 - 3*x*y + 4*y*y", "x": [0, 2], "y": [0, 3], "grid": 20, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "1 + t*0.866", "y": "2 + t*0.5", "z": "(1 + t*0.866)^3 - 3*(1 + t*0.866)*(2 + t*0.5) + 4*(2 + t*0.5)^2", "t": [-1.1, 1.1], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1 + t*0.866", "y": "2 + t*0.5", "z": "(1 + t*0.866)^3 - 3*(1 + t*0.866)*(2 + t*0.5) + 4*(2 + t*0.5)^2", "t": [-1.1, 1.1], "color": "#24603a"}],
   "points3d": [{"at": [1, 2, 0], "label": "(1, 2, 0)"}, {"at": [1, 2, 11], "label": ""}],
   "vectors3d": [{"from": [1, 2, 0], "to": [1.866, 2.5, 0], "label": "u"}] }
 ```
@@ -186,7 +186,7 @@ $$D_{\mathbf{u}} f(2, -1) = (-4\,\mathbf{i} + 8\,\mathbf{j}) \cdot \left(\frac{2
     {"fn": "2/x", "domain": [0.5, 4], "color": "#7a8597"},
     {"fn": "2/x", "domain": [-4, -0.5], "color": "#7a8597"},
     {"fn": "0", "color": "#7a8597"}],
-  "arrows": [{"from": [2, -1], "to": [0, 3], "color": "#b04a2f", "label": "∇f(2, −1)"}, {"from": [2, -1], "to": [3, 1.5], "color": "#1f6fb2", "label": "v"}],
+  "arrows": [{"from": [2, -1], "to": [0, 3], "color": "#24603a", "label": "∇f(2, −1)"}, {"from": [2, -1], "to": [3, 1.5], "color": "#1f6fb2", "label": "v"}],
   "points": [{"x": 2, "y": -1, "label": "(2, −1)"}] }
 ```
 

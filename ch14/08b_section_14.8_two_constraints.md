@@ -34,12 +34,12 @@ That gives numbers $\lambda$ and $\mu$, again called **Lagrange multipliers**, s
   "axesLabels": ["x", "y", "z"],
   "surfaces": [{"fn": "1 + 0.3*x*x", "x": [-1.5, 1.5], "y": [-1.5, 1.5], "grid": 14, "color": "#d9a441"}],
   "paramSurfaces": [{"x": "u", "y": "0.3*u", "z": "v", "u": [-1.5, 1.5], "v": [0, 2.2], "grid": 12, "color": "#5bb0a8"}],
-  "curves3d": [{"x": "t", "y": "0.3*t", "z": "1 + 0.3*t*t", "t": [-1.5, 1.5], "color": "#b04a2f"}],
+  "curves3d": [{"x": "t", "y": "0.3*t", "z": "1 + 0.3*t*t", "t": [-1.5, 1.5], "color": "#24603a"}],
   "points3d": [{"at": [0.5, 0.15, 1.075], "label": "P"}],
   "vectors3d": [
     {"from": [0.5, 0.15, 1.075], "to": [0.32, 0.15, 1.675], "label": "∇g", "color": "#1f6fb2"},
     {"from": [0.5, 0.15, 1.075], "to": [0.32, 0.75, 1.075], "label": "∇h", "color": "#2a8a4a"},
-    {"from": [0.5, 0.15, 1.075], "to": [0.14, 0.75, 1.675], "label": "∇f", "color": "#b04a2f"}
+    {"from": [0.5, 0.15, 1.075], "to": [0.14, 0.75, 1.675], "label": "∇f", "color": "#24603a"}
   ] }
 ```
 
@@ -97,7 +97,7 @@ The ellipse is closed and bounded, so a maximum exists: it is $3 + \sqrt{29} \ap
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [-2, 4], "grid": 24, "color": "#c9a0dc"}],
   "surfaces": [{"fn": "1 - x + y", "x": [-1.3, 1.3], "y": [-1.3, 1.3], "grid": 12, "color": "#d9a441"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "1 - cos(t) + sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "1 - cos(t) + sin(t)", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [-0.371, 0.928, 2.300], "label": "max of f"}] }
 ```
 

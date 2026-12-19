@@ -103,7 +103,7 @@ Notice that $T_1$ is just the tangent line (the linearization of Section 3.10); 
 ```plot
 { "title": "Figure 1 — y = eˣ and T₁, T₂, T₃", "width": 480, "height": 340, "xRange": [-3, 2.5], "yRange": [-2, 7],
   "curves": [
-    {"fn": "exp(x)", "color": "#b04a2f", "width": 2.5, "label": "y = eˣ"},
+    {"fn": "exp(x)", "color": "#24603a", "width": 2.5, "label": "y = eˣ"},
     {"fn": "1 + x", "color": "#1f6fb2", "label": "T₁"},
     {"fn": "1 + x + x*x/2", "color": "#2e8b57", "label": "T₂"},
     {"fn": "1 + x + x*x/2 + x*x*x/6", "color": "#8e44ad", "label": "T₃"}
@@ -243,7 +243,7 @@ By (10) the right side tends to $0$ as $n\to\infty$, so $|R_n(x)| \to 0$ by the 
 ```plot
 { "title": "Figure 2 — y = sin x with T₁, T₃, T₅", "width": 500, "height": 320, "xRange": [-5, 5], "yRange": [-2.5, 2.5],
   "curves": [
-    {"fn": "sin(x)", "color": "#b04a2f", "width": 2.5, "label": "y = sin x"},
+    {"fn": "sin(x)", "color": "#24603a", "width": 2.5, "label": "y = sin x"},
     {"fn": "x", "color": "#1f6fb2", "label": "T₁"},
     {"fn": "x - x*x*x/6", "color": "#2e8b57", "label": "T₃"},
     {"fn": "x - x*x*x/6 + x*x*x*x*x/120", "color": "#8e44ad", "label": "T₅"}
@@ -315,7 +315,7 @@ $$\sin x = \sum_{n=0}^{\infty}\frac{(-1)^n\sqrt3}{2\,(2n)!}\left(x - \frac{\pi}{
 ```plot
 { "title": "Figure 3 — y = sin x and T₃ centered at π/3", "width": 480, "height": 320, "xRange": [-1.5, 4], "yRange": [-1.5, 1.5],
   "curves": [
-    {"fn": "sin(x)", "color": "#b04a2f", "width": 2.5, "label": "y = sin x"},
+    {"fn": "sin(x)", "color": "#24603a", "width": 2.5, "label": "y = sin x"},
     {"fn": "sqrt(3)/2 + (x - PI/3)/2 - sqrt(3)/4*(x - PI/3)*(x - PI/3) - (x - PI/3)*(x - PI/3)*(x - PI/3)/12", "color": "#1f6fb2", "label": "T₃"}
   ],
   "lines": [{"type": "vertical", "x": 1.0472, "color": "#888", "dash": "4 4"}],

@@ -27,9 +27,9 @@ The pole itself has $r = 0$ and no well-defined direction, so we agree that $(0,
   "xStep": 1, "yStep": 1,
   "arrows": [{"from": [0, 0], "to": [3.3, 0], "color": "#000", "label": "polar axis"},
              {"from": [0, 0], "to": [1.5, 1.9], "color": "#1f6fb2", "label": "r"}],
-  "curves": [{"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.9025], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.9025], "color": "#24603a", "arrow": true}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 1.5, "y": 1.9, "label": "P(r, θ)"}],
-  "annotations": [{"x": 0.75, "y": 0.3, "text": "θ", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.75, "y": 0.3, "text": "θ", "color": "#24603a"}] }
 ```
 
 ### Negative values of $r$
@@ -81,7 +81,7 @@ The Cartesian positions (using the conversion formulas proved below) are approxi
   "curves": [{"fn": "-x", "domain": [-2.2, 2.2], "color": "#ccc"}],
   "arrows": [{"from": [0, 0], "to": [-0.707, -0.707], "color": "#1f6fb2"},
              {"from": [0, 0], "to": [-2, 0], "color": "#2e8b57"},
-             {"from": [0, 0], "to": [-1, -1.732], "color": "#b04a2f"},
+             {"from": [0, 0], "to": [-1, -1.732], "color": "#24603a"},
              {"from": [0, 0], "to": [-1.5, 1.5], "color": "#999"}],
   "points": [{"x": -0.707, "y": -0.707, "label": "(1, 5π/4)"}, {"x": -2, "y": 0, "label": "(2, 3π)"},
              {"x": -1, "y": -1.732, "label": "(2, −2π/3)"}, {"x": 2.121, "y": -2.121, "label": "(−3, 3π/4)"}],
@@ -100,7 +100,7 @@ $$(1, -3\pi/4), \qquad (1, 13\pi/4), \qquad (-1, \pi/4).$$
 { "title": "Figure 4 — (1, 5π/4) = (1, −3π/4) = (1, 13π/4) = (−1, π/4)", "width": 420, "height": 320, "xRange": [-1.5, 1.5], "yRange": [-1.2, 1.2],
   "xStep": 0.5, "yStep": 0.5,
   "curves": [{"param": {"x": "0.35*cos(t)", "y": "0.35*sin(t)"}, "t": [0, 3.927], "color": "#1f6fb2", "arrow": true},
-             {"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, -2.356], "color": "#b04a2f", "arrow": true},
+             {"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, -2.356], "color": "#24603a", "arrow": true},
              {"fn": "x", "domain": [-0.9, 0.9], "color": "#999"}],
   "points": [{"x": -0.707, "y": -0.707, "label": "P"}, {"x": 0.707, "y": 0.707, "style": "open", "label": "direction π/4"}] }
 ```
@@ -129,10 +129,10 @@ The picture shows only $r > 0$ and $0 < \theta < \pi/2$, but the equations hold 
 { "title": "Figure 5 — x = r cos θ, y = r sin θ", "width": 440, "height": 320, "xRange": [-0.5, 3.5], "yRange": [-0.5, 2.5],
   "xStep": 1, "yStep": 1,
   "curves": [{"data": [[0, 0], [3, 2], [3, 0], [0, 0]], "mode": "line", "color": "#1f6fb2"},
-             {"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.588], "color": "#b04a2f"}],
+             {"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.588], "color": "#24603a"}],
   "points": [{"x": 3, "y": 2, "label": "P(r, θ) = P(x, y)"}, {"x": 0, "y": 0, "label": "O"}],
   "annotations": [{"x": 1.3, "y": 1.15, "text": "r"}, {"x": 1.5, "y": -0.2, "text": "x"}, {"x": 3.15, "y": 1, "text": "y"},
-                  {"x": 0.8, "y": 0.2, "text": "θ", "color": "#b04a2f"}] }
+                  {"x": 0.8, "y": 0.2, "text": "θ", "color": "#24603a"}] }
 ```
 
 Going the other way, square and add Equations 1, or divide them:
@@ -280,7 +280,7 @@ Going beyond $2\pi$ or below 0 just retraces the curve. The assembled curve (Fig
 { "title": "Figure 11 — The cardioid in four stages (a)–(d); together, (e)", "width": 440, "height": 440, "xRange": [-1.6, 1.6], "yRange": [-0.6, 2.4],
   "xStep": 0.5, "yStep": 0.5,
   "curves": [{"polar": "1 + sin(t)", "t": [0, 1.5708], "color": "#1f6fb2", "arrow": true, "label": "(a)"},
-             {"polar": "1 + sin(t)", "t": [1.5708, 3.1416], "color": "#b04a2f", "arrow": true, "label": "(b)"},
+             {"polar": "1 + sin(t)", "t": [1.5708, 3.1416], "color": "#24603a", "arrow": true, "label": "(b)"},
              {"polar": "1 + sin(t)", "t": [3.1416, 4.7124], "color": "#2e8b57", "arrow": true, "label": "(c)"},
              {"polar": "1 + sin(t)", "t": [4.7124, 6.2832], "color": "#8a4fbf", "arrow": true, "label": "(d)"}],
   "points": [{"x": 1, "y": 0, "label": "θ = 0"}, {"x": 0, "y": 2, "label": "θ = π/2"}, {"x": -1, "y": 0, "label": "θ = π"}, {"x": 0, "y": 0, "label": "θ = 3π/2"}] }

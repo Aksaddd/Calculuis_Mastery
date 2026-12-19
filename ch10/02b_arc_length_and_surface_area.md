@@ -36,7 +36,7 @@ Split $[\alpha, \beta]$ into $n$ subintervals of equal width $\Delta t$, with en
 { "title": "Figure 4 — Polygonal approximation of C", "width": 460, "height": 300, "xRange": [0, 7.5], "yRange": [0, 3.5], "xStep": 1, "yStep": 1,
   "curves": [
     {"param": {"x": "1 + t + 0.8*cos(1.3*t)", "y": "1.2 + sin(t) + 0.25*t"}, "t": [0, 5], "color": "#1f6fb2", "width": 2, "label": "C"},
-    {"data": [[1.8,1.2],[2.208,2.149],[2.218,2.612],[2.705,2.423],[4.037,1.843],[5.685,1.387],[6.781,1.491]], "mode": "line", "color": "#b04a2f", "width": 1.4}
+    {"data": [[1.8,1.2],[2.208,2.149],[2.218,2.612],[2.705,2.423],[4.037,1.843],[5.685,1.387],[6.781,1.491]], "mode": "line", "color": "#24603a", "width": 1.4}
   ],
   "points": [
     {"x": 1.8, "y": 1.2, "label": "P₀"}, {"x": 2.208, "y": 2.149, "label": "P₁"}, {"x": 2.218, "y": 2.612, "label": "P₂"},

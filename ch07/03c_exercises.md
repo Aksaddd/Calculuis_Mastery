@@ -109,7 +109,7 @@ $$\int \frac{x^2}{(x^2 + a^2)^{3/2}}\,dx$$
              {"data": [[0,0],[1.3934,1.4347],[1.3934,0]], "mode": "line", "color": "#1f3b63", "width": 1.5}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 1.3934, "y": 1.4347, "label": "P"},
              {"x": 1.3934, "y": 0, "label": "Q"}, {"x": 2, "y": 0, "label": "R"}],
-  "annotations": [{"x": 0.42, "y": 0.15, "text": "θ", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.42, "y": 0.15, "text": "θ", "color": "#24603a"}] }
 ```
 
 **36.** `[GRAPH]` Evaluate
@@ -123,7 +123,7 @@ Graph the integrand and its indefinite integral on the same screen and check tha
 ```plot
 { "title": "Exercise 37 — y = x²√(4 − x²) and y = 2 − x", "width": 480, "height": 340, "xRange": [-2.5, 2.5], "yRange": [-1, 4.5],
   "curves": [{"fn": "x*x*sqrt(4 - x*x)", "domain": [-2, 2], "color": "#1f6fb2", "width": 2, "label": "y = x²√(4 − x²)"},
-             {"fn": "2 - x", "color": "#b04a2f", "width": 2, "label": "y = 2 − x"}] }
+             {"fn": "2 - x", "color": "#24603a", "width": 2, "label": "y = 2 − x"}] }
 ```
 
 **38.** A charged rod of length $L$ produces an electric field at the point $P(a, b)$ given by
@@ -149,9 +149,9 @@ $$\int_0^x \sqrt{a^2 - t^2}\,dt = \tfrac12 a^2\sin^{-1}(x/a) + \tfrac12 x\sqrt{a
   "xLabel": "t", "yLabel": "y",
   "fills": [{"fn": "sqrt(4 - x*x)", "domain": [0, 1.2], "opacity": 0.2}],
   "curves": [{"fn": "sqrt(4 - x*x)", "domain": [0, 2], "color": "#1f3b63", "width": 2},
-             {"data": [[0,0],[1.2,1.6],[1.2,0]], "mode": "line", "color": "#b04a2f", "width": 1.5}],
+             {"data": [[0,0],[1.2,1.6],[1.2,0]], "mode": "line", "color": "#24603a", "width": 1.5}],
   "points": [{"x": 0, "y": 2, "label": "a"}, {"x": 1.2, "y": 0, "label": "x"}, {"x": 1.2, "y": 1.6}],
-  "annotations": [{"x": 0.15, "y": 0.55, "text": "θ", "color": "#b04a2f"}, {"x": 1.05, "y": 1.25, "text": "θ", "color": "#b04a2f"},
+  "annotations": [{"x": 0.15, "y": 0.55, "text": "θ", "color": "#24603a"}, {"x": 1.05, "y": 1.25, "text": "θ", "color": "#24603a"},
                   {"x": 1.45, "y": 1.8, "text": "y = √(a² − t²)"}] }
 ```
 
@@ -164,10 +164,10 @@ $$\int_0^x \sqrt{a^2 - t^2}\,dt = \tfrac12 a^2\sin^{-1}(x/a) + \tfrac12 x\sqrt{a
 ```plot
 { "title": "Exercise 41 — the lune (R = 2, r = 1.2)", "width": 400, "height": 420, "xRange": [-2.5, 2.5], "yRange": [-2.3, 3.0],
   "fills": [{"fn": "1.6 + sqrt(1.44 - x*x)", "fn2": "sqrt(4 - x*x)", "domain": [-1.2, 1.2], "color": "#5b8fd1", "opacity": 0.35}],
-  "curves": [{"param": {"x": "2*cos(t)", "y": "2*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f", "width": 2},
+  "curves": [{"param": {"x": "2*cos(t)", "y": "2*sin(t)"}, "t": [0, 6.2832], "color": "#24603a", "width": 2},
              {"param": {"x": "1.2*cos(t)", "y": "1.6 + 1.2*sin(t)"}, "t": [0, 6.2832], "color": "#1f3b63", "width": 2},
              {"data": [[0,1.6],[1.2,1.6]], "mode": "line", "color": "#1f3b63", "width": 1},
-             {"data": [[0,0],[1.2,1.6]], "mode": "line", "color": "#b04a2f", "width": 1}],
+             {"data": [[0,0],[1.2,1.6]], "mode": "line", "color": "#24603a", "width": 1}],
   "annotations": [{"x": 0.6, "y": 1.78, "text": "r"}, {"x": 0.75, "y": 0.6, "text": "R"}] }
 ```
 

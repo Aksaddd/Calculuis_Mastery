@@ -62,11 +62,11 @@ Watch the minus sign from $du = -\sin x\,dx$: it is the single most common error
 { "title": "Figure 1 — f(x) = sin⁵x cos²x and its antiderivative F (C = 0)", "width": 520, "height": 300,
   "xRange": [-3.1416, 3.1416], "yRange": [-0.2, 0.2], "xStep": 1.5708, "yStep": 0.1,
   "curves": [
-    {"fn": "Math.pow(sin(x),5)*Math.pow(cos(x),2)", "color": "#b04a2f", "label": "f(x) = sin⁵x cos²x"},
+    {"fn": "Math.pow(sin(x),5)*Math.pow(cos(x),2)", "color": "#24603a", "label": "f(x) = sin⁵x cos²x"},
     {"fn": "-Math.pow(cos(x),3)/3 + 2*Math.pow(cos(x),5)/5 - Math.pow(cos(x),7)/7", "color": "#1f6fb2", "label": "F(x)"}
   ],
   "annotations": [
-    {"x": 1.2, "y": 0.17, "text": "f (odd)", "color": "#b04a2f"},
+    {"x": 1.2, "y": 0.17, "text": "f (odd)", "color": "#24603a"},
     {"x": -0.6, "y": -0.15, "text": "F (even)", "color": "#1f6fb2"}
   ] }
 ```
@@ -99,11 +99,11 @@ Integrating $\cos 2x$ used the substitution $u = 2x$ done in your head: $\int\co
 ```plot
 { "title": "Figure 2 — y = sin²x; the shaded area is π/2", "width": 480, "height": 300,
   "xRange": [-0.3, 3.5], "yRange": [-0.5, 1.5], "yStep": 0.5,
-  "curves": [{"fn": "Math.pow(sin(x),2)", "color": "#b04a2f", "label": "y = sin²x"}],
+  "curves": [{"fn": "Math.pow(sin(x),2)", "color": "#24603a", "label": "y = sin²x"}],
   "fills": [{"fn": "Math.pow(sin(x),2)", "domain": [0, 3.1416]}],
   "lines": [{"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 3.1416, "y": 0, "label": "π"}],
-  "annotations": [{"x": 1.0, "y": 1.25, "text": "y = sin²x", "color": "#b04a2f"}] }
+  "annotations": [{"x": 1.0, "y": 1.25, "text": "y = sin²x", "color": "#24603a"}] }
 ```
 
 ### Example 4 — $\sin^4 x$: halve the angle twice

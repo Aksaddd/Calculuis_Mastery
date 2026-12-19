@@ -106,13 +106,13 @@ where $dx$ is an independent variable (any real number, thought of as a small ch
 { "title": "Δy (to the curve) versus dy (to the tangent line)", "width": 480, "height": 320,
   "xRange": [-0.5, 4], "yRange": [0, 4.5], "xStep": 1, "yStep": 1,
   "curves": [{"fn": "x*x/4 + 1", "color": "#1f6fb2", "width": 2, "label": "y = f(x)"},
-             {"fn": "1.25 + 0.5*(x - 1)", "color": "#b04a2f", "width": 2, "label": "tangent at P"},
+             {"fn": "1.25 + 0.5*(x - 1)", "color": "#24603a", "width": 2, "label": "tangent at P"},
              {"data": [[1, 1.25], [3, 1.25]], "mode": "line", "color": "#555"},
-             {"data": [[3.08, 1.25], [3.08, 2.25]], "mode": "line", "color": "#b04a2f", "width": 3},
+             {"data": [[3.08, 1.25], [3.08, 2.25]], "mode": "line", "color": "#24603a", "width": 3},
              {"data": [[2.92, 1.25], [2.92, 3.25]], "mode": "line", "color": "#1f6fb2", "width": 3}],
   "points": [{"x": 1, "y": 1.25, "label": "P"}, {"x": 3, "y": 3.25, "label": "Q"},
              {"x": 3, "y": 2.25, "label": "R"}, {"x": 3, "y": 1.25, "label": "S"}],
-  "annotations": [{"x": 2, "y": 1.0, "text": "dx = Δx"}, {"x": 3.5, "y": 1.75, "text": "dy", "color": "#b04a2f"},
+  "annotations": [{"x": 2, "y": 1.0, "text": "dx = Δx"}, {"x": 3.5, "y": 1.75, "text": "dy", "color": "#24603a"},
                   {"x": 2.45, "y": 2.6, "text": "Δy", "color": "#1f6fb2"}] }
 ```
 
@@ -178,7 +178,7 @@ The shared trap behind 6, 7 and 8: before differentiating, ask *where is the var
 { "title": "True-False 12: y = x², its tangent at (−2, 4), and y − 4 = 2x(x + 2)", "width": 480, "height": 320,
   "xRange": [-4.5, 1.5], "yRange": [-2, 14], "xStep": 1, "yStep": 2,
   "curves": [{"fn": "x*x", "color": "#1f6fb2", "width": 2, "label": "y = x²"},
-             {"fn": "-4*x - 4", "color": "#b04a2f", "width": 2, "label": "y = −4x − 4"},
+             {"fn": "-4*x - 4", "color": "#24603a", "width": 2, "label": "y = −4x − 4"},
              {"fn": "2*x*x + 4*x + 4", "color": "#888", "width": 1.5, "label": "y = 2x² + 4x + 4"}],
   "points": [{"x": -2, "y": 4, "label": "(−2, 4)"}] }
 ```

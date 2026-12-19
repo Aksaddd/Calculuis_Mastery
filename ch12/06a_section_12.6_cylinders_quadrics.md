@@ -46,7 +46,7 @@ so every one of these vertical traces is the same upward parabola. The surface i
 { "type": "3d", "title": "Figure 1 — z = x², a parabolic cylinder", "width": 460, "height": 380,
   "box": {"x": [-2, 2], "y": [-2, 2], "z": [0, 4]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "u", "y": "v", "z": "u*u", "u": [-2, 2], "v": [-2, 2], "grid": 20, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "t", "y": "0", "z": "t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "0", "z": "t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 The missing variable in Example 1 is not an accident; it is the signature of a cylinder whose rulings are parallel to a coordinate axis.
@@ -75,7 +75,7 @@ a circle of radius $1$ centred on the $z$-axis. The same circle at every height 
 { "type": "3d", "title": "Figure 2 — x² + y² = 1", "width": 420, "height": 380,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [-2, 2]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [-2, 2], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 > **Figure 3 — $y^2 + z^2 = 1$.** The same cylinder lying on its side: radius 1, axis along the $x$-axis, drawn for $-2 \le x \le 2$; rulings parallel to the $x$-axis.
@@ -84,7 +84,7 @@ a circle of radius $1$ centred on the $z$-axis. The same circle at every height 
 { "type": "3d", "title": "Figure 3 — y² + z² = 1", "width": 420, "height": 380,
   "box": {"x": [-2, 2], "y": [-1.5, 1.5], "z": [-1.5, 1.5]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "v", "y": "cos(u)", "z": "sin(u)", "u": [0, 6.2832], "v": [-2, 2], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "0", "y": "cos(t)", "z": "sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "0", "y": "cos(t)", "z": "sin(t)", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 > **Note (an equation names a different object in $\mathbb R^3$).** In space, $x^2 + y^2 = 1$ is a *cylinder*, not a circle. The circle is its trace in the $xy$-plane, and describing that circle takes *two* equations: $x^2 + y^2 = 1$, $z = 0$.
@@ -132,8 +132,8 @@ Every trace is an ellipse, so the surface is called an **ellipsoid**. It meets t
 { "type": "3d", "title": "Figure 4 — x² + y²/9 + z²/4 = 1", "width": 480, "height": 380, "aspect": "equal",
   "box": {"x": [-1.5, 1.5], "y": [-3.5, 3.5], "z": [-2.5, 2.5]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "sin(v)*cos(u)", "y": "3*sin(v)*sin(u)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "cos(t)", "y": "3*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"},
-               {"x": "0", "y": "3*cos(t)", "z": "2*sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "3*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"},
+               {"x": "0", "y": "3*cos(t)", "z": "2*sin(t)", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 0], "label": "(1, 0, 0)"}, {"at": [0, 3, 0], "label": "(0, 3, 0)"}, {"at": [0, 0, 2], "label": "(0, 0, 2)"}] }
 ```
 
@@ -159,8 +159,8 @@ which for $k > 0$ is an ellipse (semi-axes $\sqrt k/2$ along $x$, $\sqrt k$ alon
 { "type": "3d", "title": "Figure 5 — z = 4x² + y²", "width": 460, "height": 380,
   "box": {"x": [-1, 1], "y": [-2, 2], "z": [0, 4]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "0.5*v*cos(u)", "y": "v*sin(u)", "z": "v*v", "u": [0, 6.2832], "v": [0, 2], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "0.5*cos(t)", "y": "sin(t)", "z": "1", "t": [0, 6.2832], "color": "#b04a2f"},
-               {"x": "0", "y": "t", "z": "t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "0.5*cos(t)", "y": "sin(t)", "z": "1", "t": [0, 6.2832], "color": "#24603a"},
+               {"x": "0", "y": "t", "z": "t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 In optimisation you will meet this surface constantly: it is the graph of a positive-definite quadratic form, the prototype of a function with a single minimum (Section 14.7). Least-squares error, as a function of the parameters, has exactly this bowl shape.
@@ -182,14 +182,14 @@ Figure 6 draws each family flat, and Figure 7 places each family in its own plan
 ```plot
 { "title": "Figure 6 (left) — traces in x = k: z = y² − k²", "width": 320, "height": 280, "xRange": [-3, 3], "yRange": [-5, 5],
   "xLabel": "y", "yLabel": "z",
-  "curves": [{"fn": "x*x", "label": "k = 0"}, {"fn": "x*x - 1", "color": "#b04a2f", "label": "k = ±1"}, {"fn": "x*x - 4", "color": "#2f8f4a", "label": "k = ±2"}],
+  "curves": [{"fn": "x*x", "label": "k = 0"}, {"fn": "x*x - 1", "color": "#24603a", "label": "k = ±1"}, {"fn": "x*x - 4", "color": "#2f8f4a", "label": "k = ±2"}],
   "annotations": [{"x": 0.3, "y": 0.4, "text": "0"}, {"x": 0.3, "y": -0.6, "text": "±1"}, {"x": 0.3, "y": -3.6, "text": "±2"}] }
 ```
 
 ```plot
 { "title": "Figure 6 (middle) — traces in y = k: z = −x² + k²", "width": 320, "height": 280, "xRange": [-3, 3], "yRange": [-5, 5],
   "xLabel": "x", "yLabel": "z",
-  "curves": [{"fn": "-x*x", "label": "k = 0"}, {"fn": "1 - x*x", "color": "#b04a2f", "label": "k = ±1"}, {"fn": "4 - x*x", "color": "#2f8f4a", "label": "k = ±2"}],
+  "curves": [{"fn": "-x*x", "label": "k = 0"}, {"fn": "1 - x*x", "color": "#24603a", "label": "k = ±1"}, {"fn": "4 - x*x", "color": "#2f8f4a", "label": "k = ±2"}],
   "annotations": [{"x": 0.3, "y": -0.6, "text": "0"}, {"x": 0.3, "y": 1.4, "text": "±1"}, {"x": 0.3, "y": 4.4, "text": "±2"}] }
 ```
 
@@ -199,8 +199,8 @@ Figure 6 draws each family flat, and Figure 7 places each family in its own plan
   "curves": [
     {"param": {"x": "sinh(t)", "y": "cosh(t)"}, "t": [-1.6, 1.6], "color": "#1f6fb2"},
     {"param": {"x": "sinh(t)", "y": "-cosh(t)"}, "t": [-1.6, 1.6], "color": "#1f6fb2"},
-    {"param": {"x": "cosh(t)", "y": "sinh(t)"}, "t": [-1.6, 1.6], "color": "#b04a2f"},
-    {"param": {"x": "-cosh(t)", "y": "sinh(t)"}, "t": [-1.6, 1.6], "color": "#b04a2f"},
+    {"param": {"x": "cosh(t)", "y": "sinh(t)"}, "t": [-1.6, 1.6], "color": "#24603a"},
+    {"param": {"x": "-cosh(t)", "y": "sinh(t)"}, "t": [-1.6, 1.6], "color": "#24603a"},
     {"fn": "x", "color": "#2f8f4a"}, {"fn": "-x", "color": "#2f8f4a"}],
   "annotations": [{"x": 0.15, "y": 1.25, "text": "1"}, {"x": 0.15, "y": -0.85, "text": "1"}, {"x": 1.1, "y": 0.2, "text": "−1"}, {"x": -1.6, "y": 0.2, "text": "−1"}, {"x": 1.8, "y": 2.2, "text": "0"}] }
 ```
@@ -210,17 +210,17 @@ Figure 6 draws each family flat, and Figure 7 places each family in its own plan
 ```plot
 { "type": "3d", "title": "Figure 7 (left) — traces in x = k", "width": 320, "height": 300,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [-2, 2.5]}, "axesLabels": ["x", "y", "z"],
-  "curves3d": [{"x": "-1", "y": "t", "z": "t*t - 1", "t": [-1.5, 1.5], "color": "#b04a2f"},
+  "curves3d": [{"x": "-1", "y": "t", "z": "t*t - 1", "t": [-1.5, 1.5], "color": "#24603a"},
                {"x": "0", "y": "t", "z": "t*t", "t": [-1.5, 1.5], "color": "#1f6fb2"},
-               {"x": "1", "y": "t", "z": "t*t - 1", "t": [-1.5, 1.5], "color": "#b04a2f"}] }
+               {"x": "1", "y": "t", "z": "t*t - 1", "t": [-1.5, 1.5], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Figure 7 (middle) — traces in y = k", "width": 320, "height": 300,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [-2, 2.5]}, "axesLabels": ["x", "y", "z"],
-  "curves3d": [{"x": "t", "y": "-1", "z": "1 - t*t", "t": [-1.5, 1.5], "color": "#b04a2f"},
+  "curves3d": [{"x": "t", "y": "-1", "z": "1 - t*t", "t": [-1.5, 1.5], "color": "#24603a"},
                {"x": "t", "y": "0", "z": "-t*t", "t": [-1.5, 1.5], "color": "#1f6fb2"},
-               {"x": "t", "y": "1", "z": "1 - t*t", "t": [-1.5, 1.5], "color": "#b04a2f"}] }
+               {"x": "t", "y": "1", "z": "1 - t*t", "t": [-1.5, 1.5], "color": "#24603a"}] }
 ```
 
 ```plot
@@ -230,8 +230,8 @@ Figure 6 draws each family flat, and Figure 7 places each family in its own plan
                {"x": "sinh(t)", "y": "-cosh(t)", "z": "1", "t": [-0.9, 0.9], "color": "#1f6fb2"},
                {"x": "t", "y": "t", "z": "0", "t": [-1.5, 1.5], "color": "#2f8f4a"},
                {"x": "t", "y": "-t", "z": "0", "t": [-1.5, 1.5], "color": "#2f8f4a"},
-               {"x": "cosh(t)", "y": "sinh(t)", "z": "-1", "t": [-0.9, 0.9], "color": "#b04a2f"},
-               {"x": "-cosh(t)", "y": "sinh(t)", "z": "-1", "t": [-0.9, 0.9], "color": "#b04a2f"}] }
+               {"x": "cosh(t)", "y": "sinh(t)", "z": "-1", "t": [-0.9, 0.9], "color": "#24603a"},
+               {"x": "-cosh(t)", "y": "sinh(t)", "z": "-1", "t": [-0.9, 0.9], "color": "#24603a"}] }
 ```
 
 Fitting the traces together gives Figure 8. The surface is a **hyperbolic paraboloid**. Near the origin it looks like a saddle: walking along the $y$-axis the origin is the bottom of a valley, walking along the $x$-axis it is the top of a ridge. That mixed behaviour is the defining feature of a **saddle point**, studied in Section 14.7.
@@ -269,7 +269,7 @@ A surface with elliptical horizontal slices that narrow to a waist and then flar
 { "type": "3d", "title": "Figure 9 — x²/4 + y² − z²/4 = 1", "width": 480, "height": 400,
   "box": {"x": [-4, 4], "y": [-3, 3], "z": [-3, 3]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "2*cosh(v)*cos(u)", "y": "cosh(v)*sin(u)", "z": "2*sinh(v)", "u": [0, 6.2832], "v": [-1.1, 1.1], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "2*cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2*cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [2, 0, 0], "label": "(2, 0, 0)"}, {"at": [0, 1, 0], "label": "(0, 1, 0)"}] }
 ```
 

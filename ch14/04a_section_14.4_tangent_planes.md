@@ -34,7 +34,7 @@ Both curves pass through $P$. Call their tangent lines at $P$ $T_1$ and $T_2$. T
   "curves3d": [
     {"x": "t", "y": "1", "z": "4 - 0.5*t*t", "t": [0, 2], "color": "#1f6fb2"},
     {"x": "1", "y": "t", "z": "4.5 - t*t", "t": [0, 2], "color": "#2f8f4a"},
-    {"x": "1 + t", "y": "1", "z": "3.5 - t", "t": [-0.8, 0.8], "color": "#b04a2f"},
+    {"x": "1 + t", "y": "1", "z": "3.5 - t", "t": [-0.8, 0.8], "color": "#24603a"},
     {"x": "1", "y": "1 + t", "z": "3.5 - 2*t", "t": [-0.6, 0.6], "color": "#7a3fa0"}
   ],
   "points3d": [{"at": [1, 1, 3.5], "label": "P"}, {"at": [1.8, 1, 2.7], "label": "T₁"}, {"at": [1, 1.6, 2.3], "label": "T₂"}] }
@@ -125,7 +125,7 @@ The contour map tells the same story in two dimensions. A plane $z = c + px + qy
     {"param": {"x": "sqrt(1.5/2)*cos(t)", "y": "sqrt(1.5)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2/2)*cos(t)", "y": "sqrt(2)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2.5/2)*cos(t)", "y": "sqrt(2.5)*sin(t)"}, "t": [0, 1.5708]},
-    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#b04a2f"},
+    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#24603a"},
     {"param": {"x": "sqrt(3.5/2)*cos(t)", "y": "sqrt(3.5)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(4/2)*cos(t)", "y": "sqrt(4)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(4.5/2)*cos(t)", "y": "sqrt(4.5)*sin(t)"}, "t": [0, 1.5708]},
@@ -144,7 +144,7 @@ The contour map tells the same story in two dimensions. A plane $z = c + px + qy
     {"param": {"x": "sqrt(2.25/2)*cos(t)", "y": "sqrt(2.25)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2.5/2)*cos(t)", "y": "sqrt(2.5)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2.75/2)*cos(t)", "y": "sqrt(2.75)*sin(t)"}, "t": [0, 1.5708]},
-    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#b04a2f"},
+    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#24603a"},
     {"param": {"x": "sqrt(3.25/2)*cos(t)", "y": "sqrt(3.25)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(3.5/2)*cos(t)", "y": "sqrt(3.5)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(3.75/2)*cos(t)", "y": "sqrt(3.75)*sin(t)"}, "t": [0, 1.5708]},
@@ -161,7 +161,7 @@ The contour map tells the same story in two dimensions. A plane $z = c + px + qy
     {"param": {"x": "sqrt(2.85/2)*cos(t)", "y": "sqrt(2.85)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2.9/2)*cos(t)", "y": "sqrt(2.9)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(2.95/2)*cos(t)", "y": "sqrt(2.95)*sin(t)"}, "t": [0, 1.5708]},
-    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#b04a2f"},
+    {"param": {"x": "sqrt(3/2)*cos(t)", "y": "sqrt(3)*sin(t)"}, "t": [0, 1.5708], "color": "#24603a"},
     {"param": {"x": "sqrt(3.05/2)*cos(t)", "y": "sqrt(3.05)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(3.1/2)*cos(t)", "y": "sqrt(3.1)*sin(t)"}, "t": [0, 1.5708]},
     {"param": {"x": "sqrt(3.15/2)*cos(t)", "y": "sqrt(3.15)*sin(t)"}, "t": [0, 1.5708]},
@@ -212,7 +212,7 @@ $$f(x, y) = \begin{cases} \dfrac{xy}{x^2 + y^2} & \text{if } (x, y) \neq (0, 0) 
   "box": {"x": [-2, 2], "y": [-2, 2], "z": [-0.6, 0.6]},
   "surfaces": [{"fn": "(x*x + y*y) < 1e-9 ? 0 : x*y/(x*x + y*y)", "x": [-2, 2], "y": [-2, 2], "grid": 40, "color": "#5b8fd1"}],
   "curves3d": [
-    {"x": "t", "y": "t", "z": "0.5", "t": [-2, 2], "color": "#b04a2f"},
+    {"x": "t", "y": "t", "z": "0.5", "t": [-2, 2], "color": "#24603a"},
     {"x": "t", "y": "-t", "z": "-0.5", "t": [-2, 2], "color": "#2f8f4a"}
   ] }
 ```

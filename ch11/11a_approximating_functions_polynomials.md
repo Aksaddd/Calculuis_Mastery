@@ -31,14 +31,14 @@ Look again at $y = e^x$ and its first Taylor polynomials at $0$. $T_1(x) = 1 + x
 { "title": "Figure 1 — y = eˣ and T₁, T₂, T₃", "width": 460, "height": 340, "xRange": [-2.5, 2], "yRange": [-1, 5], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "exp(x)", "color": "#1f2a44", "width": 2.5, "label": "y = eˣ"},
-    {"fn": "1 + x", "color": "#b04a2f", "label": "T₁"},
+    {"fn": "1 + x", "color": "#24603a", "label": "T₁"},
     {"fn": "1 + x + x*x/2", "color": "#2e7d32", "label": "T₂"},
     {"fn": "1 + x + x*x/2 + x*x*x/6", "color": "#1f6fb2", "label": "T₃"}
   ],
   "points": [{"x": 0, "y": 1, "label": "(0, 1)"}],
   "annotations": [
     {"x": 1.35, "y": 4.6, "text": "y = eˣ", "color": "#1f2a44"},
-    {"x": 1.6, "y": 2.3, "text": "T₁", "color": "#b04a2f"},
+    {"x": 1.6, "y": 2.3, "text": "T₁", "color": "#24603a"},
     {"x": -2.2, "y": 1.6, "text": "T₂", "color": "#2e7d32"},
     {"x": -2.0, "y": -0.6, "text": "T₃", "color": "#1f6fb2"}
   ] }
@@ -120,13 +120,13 @@ Now check the work graphically. Near $x = 8$ the graphs of $y = \sqrt[3]{x}$ and
 ```plot
 { "title": "Figure 2 — y = ∛x and y = T₂(x)", "width": 460, "height": 300, "xRange": [0, 15], "yRange": [0, 2.5], "xStep": 5, "yStep": 0.5,
   "curves": [
-    {"fn": "Math.cbrt(x)", "domain": [0, 15], "color": "#b04a2f", "width": 2, "label": "y = ∛x"},
+    {"fn": "Math.cbrt(x)", "domain": [0, 15], "color": "#24603a", "width": 2, "label": "y = ∛x"},
     {"fn": "2 + (x-8)/12 - (x-8)*(x-8)/288", "color": "#1f6fb2", "label": "T₂"}
   ],
   "points": [{"x": 8, "y": 2, "label": "(8, 2)"}],
   "annotations": [
     {"x": 1.2, "y": 1.75, "text": "T₂", "color": "#1f6fb2"},
-    {"x": 2.8, "y": 1.05, "text": "y = ∛x", "color": "#b04a2f"}
+    {"x": 2.8, "y": 1.05, "text": "y = ∛x", "color": "#24603a"}
   ] }
 ```
 
@@ -217,13 +217,13 @@ $$T_1(x) = x, \quad T_3(x) = x - \frac{x^3}{3!}, \quad T_5(x) = x - \frac{x^3}{3
 { "title": "Figure 6 — sin x and T₁, T₃, T₅, T₇", "width": 520, "height": 320, "xRange": [-5, 6], "yRange": [-2, 2], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "sin(x)", "color": "#1f2a44", "width": 2.5, "label": "y = sin x"},
-    {"fn": "x", "color": "#b04a2f", "label": "T₁"},
+    {"fn": "x", "color": "#24603a", "label": "T₁"},
     {"fn": "x - x^3/6", "color": "#2e7d32", "label": "T₃"},
     {"fn": "x - x^3/6 + x^5/120", "color": "#1f6fb2", "label": "T₅"},
     {"fn": "x - x^3/6 + x^5/120 - x^7/5040", "color": "#8e24aa", "label": "T₇"}
   ],
   "annotations": [
-    {"x": 1.7, "y": 1.85, "text": "T₁", "color": "#b04a2f"},
+    {"x": 1.7, "y": 1.85, "text": "T₁", "color": "#24603a"},
     {"x": 2.6, "y": -1.8, "text": "T₃", "color": "#2e7d32"},
     {"x": 3.5, "y": 1.85, "text": "T₅", "color": "#1f6fb2"},
     {"x": 4.4, "y": -1.8, "text": "T₇", "color": "#8e24aa"},

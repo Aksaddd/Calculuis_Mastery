@@ -63,7 +63,7 @@ Determine an appropriate viewing rectangle for $f(x) = \sqrt{8 - 2x^2}$ and grap
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(8 - 2*x*x)", "domain": [-2, 2], "color": "#b04a2f", "width": 2.2}
+    {"fn": "sqrt(8 - 2*x*x)", "domain": [-2, 2], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  0, "y": 2.828, "style": "filled", "color": "#1f2430", "label": "(0, 2√2)", "labelDx": 8, "labelDy": -8},
@@ -111,7 +111,7 @@ The period is $\dfrac{2\pi}{50} = \dfrac{\pi}{25} \approx 0.126$ — very short.
   "xStep": 0.0628318530717959, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(50*x)", "color": "#b04a2f", "width": 2, "samples": 1500}
+    {"fn": "sin(50*x)", "color": "#24603a", "width": 2, "samples": 1500}
   ],
   "caption": "Period = 2π/50 ≈ 0.126. Each tick is one period (π/25)."
 }
@@ -176,14 +176,14 @@ Graph $y = x^3 + cx$ for $c = 2, 1, 0, -1, -2$.
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x*x + 2*x",  "color": "#b04a2f", "width": 1.8},
+    {"fn": "x*x*x + 2*x",  "color": "#24603a", "width": 1.8},
     {"fn": "x*x*x + x",    "color": "#c87d3b", "width": 1.8},
     {"fn": "x*x*x",        "color": "#1f2430", "width": 2.0},
     {"fn": "x*x*x - x",    "color": "#2867b2", "width": 1.8},
     {"fn": "x*x*x - 2*x",  "color": "#6b3aa0", "width": 1.8}
   ],
   "annotations": [
-    {"x":  2.05, "y":  5.7, "text": "c = 2",  "color": "#b04a2f", "anchor": "start"},
+    {"x":  2.05, "y":  5.7, "text": "c = 2",  "color": "#24603a", "anchor": "start"},
     {"x":  1.85, "y":  5.6, "text": "c = 1",  "color": "#c87d3b", "anchor": "start"},
     {"x":  1.65, "y":  4.5, "text": "c = 0",  "color": "#1f2430", "anchor": "start"},
     {"x":  1.85, "y":  3.6, "text": "c = −1", "color": "#2867b2", "anchor": "start"},

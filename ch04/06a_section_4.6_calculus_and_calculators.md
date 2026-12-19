@@ -55,7 +55,7 @@ Graph $f'$ (Figure 3). It changes from negative to positive at $x \approx -1.62$
 ```plot
 { "title": "Figure 3 — y = f′(x)", "width": 460, "height": 300,
   "xRange": [-3, 2], "yRange": [-5, 20], "xStep": 1, "yStep": 5,
-  "curves": [{"fn": "12*x^5 + 15*x^4 + 9*x^2 - 4*x", "color": "#b04a2f", "label": "y = f′(x)"}],
+  "curves": [{"fn": "12*x^5 + 15*x^4 + 9*x^2 - 4*x", "color": "#24603a", "label": "y = f′(x)"}],
   "points": [{"x": -1.62, "y": 0, "label": "−1.62"}, {"x": 0, "y": 0}, {"x": 0.35, "y": 0, "label": "0.35"}] }
 ```
 

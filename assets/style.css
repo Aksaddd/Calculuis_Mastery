@@ -8,8 +8,8 @@
   --ink: #1f2430;
   --muted: #5b6477;
   --rule: #e3e1d8;
-  --accent: #b04a2f;          /* warm Stewart-orange */
-  --accent-soft: #fbe9e2;
+  --accent: #24603a;          /* forest green, the color of all math */
+  --accent-soft: #e2efe5;
   --link: #1f5fa6;
   --def-bg: #eef5ff;
   --def-border: #2867b2;
@@ -674,7 +674,7 @@ kbd {
   padding: 18px 20px; margin-bottom: 30px;
   border-radius: 14px;
   background: var(--accent); color: #fff;
-  box-shadow: 0 6px 18px rgba(176, 74, 47, 0.25);
+  box-shadow: 0 6px 18px rgba(36, 96, 58, 0.25);
 }
 .home-continue:hover { text-decoration: none; filter: brightness(1.05); }
 .hc-label { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
@@ -723,3 +723,7 @@ kbd {
 @media (max-width: 600px) {
   #sidebar .brand .subtitle { display: none; }
 }
+
+/* All math is forest green (the rule for every Reader). Formulas on a green background keep their white. */
+#content .katex { color: #24603a; }
+#content :is(.home-continue, .nav-link.active, .ex-check) .katex { color: inherit; }

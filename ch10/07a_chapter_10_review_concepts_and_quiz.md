@@ -47,10 +47,10 @@ Here $L$ is the arc length, $S$ the surface area, $dx/dt$ and $dy/dt$ the compon
 ```plot
 { "title": "Figure A — P(r, θ) with r = 2, θ = 0.9", "width": 420, "height": 320, "xRange": [-0.5, 2.5], "yRange": [-0.5, 2.2], "xStep": 0.5, "yStep": 0.5,
   "arrows": [{"from": [0, 0], "to": [1.2432, 1.5667], "color": "#1f6fb2", "label": "r"}],
-  "curves": [{"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, 0.9], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, 0.9], "color": "#24603a", "arrow": true}],
   "lines": [{"type": "vertical", "x": 1.2432, "color": "#888", "dash": "4 4"}, {"type": "horizontal", "y": 1.5667, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 1.2432, "y": 1.5667, "label": "P(r, θ)"}, {"x": 0, "y": 0, "label": "O"}],
-  "annotations": [{"x": 0.62, "y": 0.28, "text": "θ", "color": "#b04a2f"}, {"x": 1.5, "y": -0.25, "text": "polar axis"}] }
+  "annotations": [{"x": 0.62, "y": 0.28, "text": "θ", "color": "#24603a"}, {"x": 1.5, "y": -0.25, "text": "polar axis"}] }
 ```
 
 (b)
@@ -180,7 +180,7 @@ so $(-r, \theta + \pi)$ satisfies the second equation. The argument also works i
 
 ```plot
 { "title": "Figure D — x = t², y = t⁴ (solid) vs. x = t³, y = t⁶ (whole parabola)", "width": 460, "height": 300, "xRange": [-2, 2], "yRange": [-0.5, 4.5], "xStep": 0.5, "yStep": 1,
-  "curves": [{"fn": "x*x", "domain": [-2, 0], "color": "#b04a2f", "dash": "5 4", "label": "only x = t³, y = t⁶"},
+  "curves": [{"fn": "x*x", "domain": [-2, 0], "color": "#24603a", "dash": "5 4", "label": "only x = t³, y = t⁶"},
              {"param": {"x": "t*t", "y": "t^4"}, "t": [0, 1.4142], "color": "#1f6fb2", "width": 3, "label": "both"}] }
 ```
 

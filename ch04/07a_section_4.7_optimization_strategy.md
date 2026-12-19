@@ -42,7 +42,7 @@ A farmer has 2400 ft of fencing to enclose a rectangular field bordering a strai
   "fills": [
     {"polygon": [[0,0],[22,0],[22,-1],[0,-1]], "color": "#5b8fd1"},
     {"polygon": [[24,0],[34,0],[34,-7],[24,-7]], "color": "#2f9e44"},
-    {"polygon": [[36,0],[40,0],[40,-10],[36,-10]], "color": "#b04a2f"}
+    {"polygon": [[36,0],[40,0],[40,-10],[36,-10]], "color": "#24603a"}
   ],
   "annotations": [
     {"x": 6, "y": 1.2, "text": "river", "color": "#1f6fb2"},
@@ -177,7 +177,7 @@ $$d = \sqrt{\left(\tfrac12 y^2 - 1\right)^2 + (y - 4)^2}.$$
 { "title": "Figure 6 — Closest point on y² = 2x to (1, 4)", "width": 420, "height": 340,
   "xRange": [-0.5, 5], "yRange": [-3.5, 5], "xStep": 1, "yStep": 1,
   "curves": [{"param": {"x": "t*t/2", "y": "t"}, "t": [-3.2, 3.2], "label": "y² = 2x"},
-             {"data": [[1,4],[2,2]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[1,4],[2,2]], "mode": "line", "color": "#24603a"}],
   "points": [{"x": 1, "y": 4, "label": "(1, 4)"}, {"x": 2, "y": 2, "label": "(2, 2)"}],
   "annotations": [{"x": 4.3, "y": 3.3, "text": "y² = 2x"}] }
 ```

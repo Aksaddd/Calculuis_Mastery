@@ -19,7 +19,7 @@ The one genuinely new ingredient is **orientation**. A surface in space has two 
   "box": {"x": [-1.6, 1.6], "y": [-1.6, 1.6], "z": [0, 2.4]},
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "0.6 + 1.4*(1 - v*v)", "u": [0, 6.2832], "v": [0, 1.2], "grid": 22, "color": "#7fb3d5"}],
-  "curves3d": [{"x": "1.2*cos(t)", "y": "1.2*sin(t)", "z": "0.6 + 1.4*(1 - 1.44)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1.2*cos(t)", "y": "1.2*sin(t)", "z": "0.6 + 1.4*(1 - 1.44)", "t": [0, 6.2832], "color": "#24603a"}],
   "vectors3d": [{"from": [0, 0, 2.0], "to": [0, 0, 2.6], "label": "n"},
                 {"from": [0.8, 0, 1.104], "to": [1.15, 0, 1.25], "label": "n"},
                 {"from": [-0.8, 0, 1.104], "to": [-1.15, 0, 1.25]}],
@@ -84,7 +84,7 @@ The general theorem needs machinery beyond this course, but when $S$ is the grap
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "1.6 + 0.5*v*cos(u) - 0.3*v*v*sin(u)", "u": [0, 6.2832], "v": [0, 1.2], "grid": 22, "color": "#7fb3d5"},
                     {"x": "v*cos(u)", "y": "v*sin(u)", "z": "0", "u": [0, 6.2832], "v": [0, 1.2], "grid": 10, "color": "#e8d8a8"}],
-  "curves3d": [{"x": "1.2*cos(t)", "y": "1.2*sin(t)", "z": "1.6 + 0.6*cos(t) - 0.432*sin(t)", "t": [0, 6.2832], "color": "#b04a2f"},
+  "curves3d": [{"x": "1.2*cos(t)", "y": "1.2*sin(t)", "z": "1.6 + 0.6*cos(t) - 0.432*sin(t)", "t": [0, 6.2832], "color": "#24603a"},
                {"x": "1.2*cos(t)", "y": "1.2*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#2f7a4a"}],
   "vectors3d": [{"from": [0, 0, 1.6], "to": [-0.25, 0, 2.3], "label": "n"}],
   "points3d": [{"at": [0, -1.2, 2.03], "label": "C"}, {"at": [0, -1.2, 0], "label": "C₁"}, {"at": [0.3, 0.3, 0], "label": "D"}, {"at": [0.5, 0.5, 1.8], "label": "S"}] }
@@ -144,7 +144,7 @@ Evaluate $\int_C \mathbf{F}\cdot d\mathbf{r}$, where $\mathbf{F}(x, y, z) = -y^2
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [0, 3.3], "grid": 20, "color": "#d9d4c4"},
                     {"x": "v*cos(u)", "y": "v*sin(u)", "z": "2 - v*sin(u)", "u": [0, 6.2832], "v": [0, 1], "grid": 16, "color": "#7fb3d5"},
                     {"x": "v*cos(u)", "y": "v*sin(u)", "z": "0", "u": [0, 6.2832], "v": [0, 1], "grid": 8, "color": "#e8d8a8"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 2], "label": "C"}, {"at": [0, 0, 2], "label": "S"}, {"at": [0, 0, 0], "label": "D"}] }
 ```
 
@@ -183,7 +183,7 @@ Use Stokes' Theorem to compute $\iint_S \operatorname{curl}\mathbf{F}\cdot d\mat
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [0, 1.732], "grid": 18, "color": "#d9d4c4"},
                     {"x": "2*sin(v)*cos(u)", "y": "2*sin(v)*sin(u)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0.5236, 1.5708], "grid": 18, "color": "#eef2f6"},
                     {"x": "2*sin(v)*cos(u)", "y": "2*sin(v)*sin(u)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0, 0.5236], "grid": 14, "color": "#7fb3d5"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "1.732", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "1.732", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 1.732], "label": "C"}, {"at": [0, 0, 2], "label": "S"}] }
 ```
 
@@ -235,7 +235,7 @@ adds up $\mathbf{v}\cdot\mathbf{T}$, the component of the velocity along the uni
 ```plot
 { "title": "Figure 5(a) — ∫C v · dr > 0, positive circulation", "width": 420, "height": 300, "xRange": [-3, 3], "yRange": [-2.2, 2.2],
   "curves": [{"param": {"x": "2*cos(t)", "y": "1.3*sin(t)"}, "t": [0, 6.2832], "color": "#1f2430", "arrow": true, "label": "C"}],
-  "arrows": [{"from": [2, 0], "to": [2, 0.9], "color": "#b04a2f", "label": "T"},
+  "arrows": [{"from": [2, 0], "to": [2, 0.9], "color": "#24603a", "label": "T"},
              {"from": [0, 1.3], "to": [-1.1, 1.45], "color": "#1f6fb2", "label": "v"},
              {"from": [-2, 0], "to": [-2.05, -1.0], "color": "#1f6fb2", "label": "v"},
              {"from": [0, -1.3], "to": [1.1, -1.4], "color": "#1f6fb2", "label": "v"},
@@ -246,7 +246,7 @@ adds up $\mathbf{v}\cdot\mathbf{T}$, the component of the velocity along the uni
 ```plot
 { "title": "Figure 5(b) — ∫C v · dr < 0, negative circulation", "width": 420, "height": 300, "xRange": [-3, 3], "yRange": [-2.2, 2.2],
   "curves": [{"param": {"x": "2*cos(t)", "y": "1.3*sin(t)"}, "t": [0, 6.2832], "color": "#1f2430", "arrow": true, "label": "C"}],
-  "arrows": [{"from": [2, 0], "to": [2, 0.9], "color": "#b04a2f", "label": "T"},
+  "arrows": [{"from": [2, 0], "to": [2, 0.9], "color": "#24603a", "label": "T"},
              {"from": [0, 1.3], "to": [1.1, 1.15], "color": "#1f6fb2", "label": "v"},
              {"from": [-2, 0], "to": [-1.95, 1.0], "color": "#1f6fb2", "label": "v"},
              {"from": [0, -1.3], "to": [-1.1, -1.2], "color": "#1f6fb2", "label": "v"},
@@ -274,7 +274,7 @@ Read every piece: $\mathbf{v}$ is the velocity field, $P_0$ the point, $\mathbf{
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "0", "u": [0, 6.2832], "v": [0, 1], "grid": 12, "color": "#7fb3d5"},
                     {"x": "v*cos(u)", "y": "0", "z": "v*sin(u)", "u": [0, 6.2832], "v": [0, 0.9], "grid": 2, "color": "#e8d8a8"},
                     {"x": "0", "y": "v*cos(u)", "z": "v*sin(u)", "u": [0, 6.2832], "v": [0, 0.9], "grid": 2, "color": "#e8d8a8"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}],
   "vectors3d": [{"from": [0, 0, 0], "to": [0, 0, 1.8], "label": "curl v"}],
   "points3d": [{"at": [0, 0, 0], "label": "P"}, {"at": [1, 0, 0], "label": "Cₐ"}] }
 ```

@@ -11,7 +11,7 @@
  *   "xStep": 1, "yStep": 2,
  *   "xLabel": "x", "yLabel": "y",
  *   "curves": [
- *     {"fn": "3*x - 2", "color": "#b04a2f", "width": 2, "label": "y = 3x − 2"}
+ *     {"fn": "3*x - 2", "color": "#24603a", "width": 2, "label": "y = 3x − 2"}
  *   ],
  *   "points": [
  *     {"x": 1, "y": 0, "style": "filled", "label": "(1, 0)"},
@@ -22,7 +22,7 @@
  *     {"type": "horizontal", "y": 0, "color": "#000"}
  *   ],
  *   "annotations": [
- *     {"x": 1.5, "y": 4, "text": "y = 3x − 2", "color": "#b04a2f"}
+ *     {"x": 1.5, "y": 4, "text": "y = 3x − 2", "color": "#24603a"}
  *   ]
  * }
  *
@@ -65,7 +65,7 @@
  *   "axesLabels": ["x", "y", "z"],
  *   "surfaces": [{"fn": "x*x + y*y", "x": [-2, 2], "y": [-2, 2], "grid": 24, "color": "#5b8fd1"}],      z = f(x, y)
  *   "paramSurfaces": [{"x": "cos(u)*sin(v)", "y": "sin(u)*sin(v)", "z": "cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 24}],
- *   "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t/4", "t": [0, 12.57], "color": "#b04a2f"}],
+ *   "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t/4", "t": [0, 12.57], "color": "#24603a"}],
  *   "points3d": [{"at": [1, 1, 2], "label": "P"}],
  *   "vectors3d": [{"from": [0, 0, 0], "to": [1, 2, 2], "label": "a"}] }
  *   Surface expressions use x, y (or u, v); curve expressions use t.
@@ -301,7 +301,7 @@ window.CalcPlot = (function () {
 
   // ---------- curve rendering ----------------------------------------
   function renderCurve(curve, X, Y, xMin, xMax, yMin, yMax, plotW) {
-    const color = curve.color || "#b04a2f";
+    const color = curve.color || "#24603a";
     const w = curve.width || 2;
     const dash = curve.dash || "";
     const samples = curve.samples || Math.max(200, Math.round(plotW || 400));
@@ -546,8 +546,8 @@ window.CalcPlot = (function () {
       const fx = compile(c.x, ["t"]), fy = compile(c.y, ["t"]), fz = compile(c.z, ["t"]), t = c.t || [0, 2 * Math.PI], n = c.samples || 400;
       let d = "", pen = false, last = null, prev = null;
       for (let i = 0; i <= n; i++) { const u = t[0] + (i / n) * (t[1] - t[0]), p = [safe(fx, u), safe(fy, u), safe(fz, u)]; if (!p.every(isFinite)) { pen = false; continue } const q = P(p); d += (pen ? " L " : " M ") + q[0].toFixed(1) + " " + q[1].toFixed(1); pen = true; prev = last; last = q }
-      out.push(el("path", { d, fill: "none", stroke: c.color || "#b04a2f", "stroke-width": c.width || 2, "stroke-dasharray": c.dash || "", "stroke-linejoin": "round", "stroke-linecap": "round" }));
-      if (c.arrow && prev) out.push(arrowHead(prev[0], prev[1], last[0], last[1], c.color || "#b04a2f"));
+      out.push(el("path", { d, fill: "none", stroke: c.color || "#24603a", "stroke-width": c.width || 2, "stroke-dasharray": c.dash || "", "stroke-linejoin": "round", "stroke-linecap": "round" }));
+      if (c.arrow && prev) out.push(arrowHead(prev[0], prev[1], last[0], last[1], c.color || "#24603a"));
     }
     for (const v of spec.vectors3d || []) { const a = P(v.from), b = P(v.to), col = v.color || "#1f6fb2"; out.push(renderArrow(a[0], a[1], b[0], b[1], col, v.width || 2)); if (v.label) out.push(el("text", { x: b[0] + 6, y: b[1] - 6, "font-size": 12, "font-style": "italic", "font-weight": 600, fill: col, "font-family": "'Times New Roman', Times, serif" }, escapeText(v.label))) }
     for (const p of spec.points3d || []) { const q = P(p.at), col = p.color || "#1f2430"; out.push(el("circle", { cx: q[0], cy: q[1], r: p.r || 3.5, fill: p.style === "open" ? "#fdfcf6" : col, stroke: col, "stroke-width": 1.4 })); if (p.label) out.push(el("text", { x: q[0] + 7, y: q[1] - 7, "font-size": 11, "font-style": "italic", fill: "#1f2430", "font-family": "'Times New Roman', Times, serif" }, escapeText(p.label))) }

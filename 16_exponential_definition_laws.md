@@ -91,7 +91,7 @@ $$2^{\sqrt{3}} \approx 3.321997$$
     {"fn": "1",            "color": "#888",    "width": 1.4, "dash": "5 4"},
     {"fn": "pow(1.5,  x)", "color": "#5a8f3a", "width": 1.8},
     {"fn": "pow(2,    x)", "color": "#c87d3b", "width": 1.8},
-    {"fn": "pow(4,    x)", "color": "#b04a2f", "width": 1.8},
+    {"fn": "pow(4,    x)", "color": "#24603a", "width": 1.8},
     {"fn": "pow(10,   x)", "color": "#7a2515", "width": 1.8}
   ],
   "annotations": [
@@ -100,7 +100,7 @@ $$2^{\sqrt{3}} \approx 3.321997$$
     {"x":  2.05,"y": 1.1, "text": "1ˣ",    "color": "#666"},
     {"x":  2.05,"y": 2.5, "text": "1.5ˣ",  "color": "#5a8f3a"},
     {"x":  2.05,"y": 4.2, "text": "2ˣ",    "color": "#c87d3b"},
-    {"x":  1.50,"y": 6.5, "text": "4ˣ",    "color": "#b04a2f"},
+    {"x":  1.50,"y": 6.5, "text": "4ˣ",    "color": "#24603a"},
     {"x":  0.85,"y": 7.4, "text": "10ˣ",   "color": "#7a2515"}
   ],
   "points": [
@@ -178,7 +178,7 @@ $$\text{range} = (-\infty, 3)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(2, x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "pow(2, x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": -8, "labelDy": -8}
@@ -194,7 +194,7 @@ $$\text{range} = (-\infty, 3)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "-pow(2, x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "-pow(2, x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": -1, "style": "filled", "color": "#1f2430", "label": "(0, −1)", "labelDx": -8, "labelDy": 14}
@@ -210,7 +210,7 @@ $$\text{range} = (-\infty, 3)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "3 - pow(2, x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "3 - pow(2, x)", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y": 3, "color": "#888", "dash": "5 4"}
@@ -242,11 +242,11 @@ Use a graphing device to compare the exponential function $f(x) = 2^x$ and the p
   "xStep": 1, "yStep": 5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(2, x)", "color": "#b04a2f", "width": 2.0},
+    {"fn": "pow(2, x)", "color": "#24603a", "width": 2.0},
     {"fn": "x*x",       "color": "#2867b2", "width": 2.0}
   ],
   "annotations": [
-    {"x": 5.8, "y": 36, "text": "2ˣ", "color": "#b04a2f", "anchor": "end"},
+    {"x": 5.8, "y": 36, "text": "2ˣ", "color": "#24603a", "anchor": "end"},
     {"x": 5.8, "y": 28, "text": "x²", "color": "#2867b2", "anchor": "end"}
   ]
 }
@@ -264,11 +264,11 @@ Widen to $[0, 8] \times [0, 250]$:
   "xStep": 1, "yStep": 50,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(2, x)", "color": "#b04a2f", "width": 2.2},
+    {"fn": "pow(2, x)", "color": "#24603a", "width": 2.2},
     {"fn": "x*x",       "color": "#2867b2", "width": 2.2}
   ],
   "annotations": [
-    {"x": 7.8, "y": 240, "text": "2ˣ", "color": "#b04a2f", "anchor": "end"},
+    {"x": 7.8, "y": 240, "text": "2ˣ", "color": "#24603a", "anchor": "end"},
     {"x": 7.8, "y":  55, "text": "x²", "color": "#2867b2", "anchor": "end"}
   ]
 }

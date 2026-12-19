@@ -28,7 +28,7 @@
   "xStep": 1.5707963267948966, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "sin(x)", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y":  1, "color": "#ddd", "dash": "3 3"},
@@ -129,11 +129,11 @@ $$\tan(x + \pi) = \tan x \qquad \text{for all } x \text{ in the domain}$$
   "xStep": 1.5707963267948966, "yStep": 2,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "tan(x)", "domain": [-7.7, -4.78], "color": "#b04a2f", "width": 2},
-    {"fn": "tan(x)", "domain": [-4.61, -1.64], "color": "#b04a2f", "width": 2},
-    {"fn": "tan(x)", "domain": [-1.50, 1.50],  "color": "#b04a2f", "width": 2},
-    {"fn": "tan(x)", "domain": [1.64, 4.61],   "color": "#b04a2f", "width": 2},
-    {"fn": "tan(x)", "domain": [4.78, 7.7],    "color": "#b04a2f", "width": 2}
+    {"fn": "tan(x)", "domain": [-7.7, -4.78], "color": "#24603a", "width": 2},
+    {"fn": "tan(x)", "domain": [-4.61, -1.64], "color": "#24603a", "width": 2},
+    {"fn": "tan(x)", "domain": [-1.50, 1.50],  "color": "#24603a", "width": 2},
+    {"fn": "tan(x)", "domain": [1.64, 4.61],   "color": "#24603a", "width": 2},
+    {"fn": "tan(x)", "domain": [4.78, 7.7],    "color": "#24603a", "width": 2}
   ],
   "lines": [
     {"type": "vertical", "x": -4.71238898, "color": "#999", "dash": "5 4"},

@@ -208,7 +208,7 @@ Then use the formula to find the distance from $(-2, 3)$ to the line $3x - 4y + 
     {"x": "0.5 + 0.5*t", "y": "0.5 + 0.5*t", "z": "0.5 + 0.5*t", "t": [0, 1], "color": "#1f6fb2"}
   ],
   "points3d": [
-    {"at": [0.5, 0.5, 0.5], "label": "C", "color": "#b04a2f"},
+    {"at": [0.5, 0.5, 0.5], "label": "C", "color": "#24603a"},
     {"at": [1, 0, 0], "label": "H"}, {"at": [0, 1, 0], "label": "H"}, {"at": [0, 0, 1], "label": "H"}, {"at": [1, 1, 1], "label": "H"}
   ] }
 ```

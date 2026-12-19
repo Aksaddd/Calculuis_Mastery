@@ -104,7 +104,7 @@ $$\int_c^d F(x,y)\,dy = \int_{g_1(x)}^{g_2(x)} F(x,y)\,dy = \int_{g_1(x)}^{g_2(x
   "fills": [{"polygon": [[1,0.5],[4,0.5],[4,3.6],[1,3.6]], "color": "#9fb6d6", "opacity": 0.18},
             {"fn": "3 + 0.4*sin(1.5*x)", "fn2": "0.9 + 0.3*cos(x)", "domain": [1, 4]}],
   "curves": [{"fn": "3 + 0.4*sin(1.5*x)", "domain": [1, 4], "label": "y = g₂(x)"}, {"fn": "0.9 + 0.3*cos(x)", "domain": [1, 4], "label": "y = g₁(x)"}],
-  "arrows": [{"from": [2.6, 0.64], "to": [2.6, 2.7], "color": "#b04a2f"}],
+  "arrows": [{"from": [2.6, 0.64], "to": [2.6, 2.7], "color": "#24603a"}],
   "annotations": [{"x": 1.8, "y": 2, "text": "D"}, {"x": 1, "y": 0.2, "text": "a"}, {"x": 4, "y": 0.2, "text": "b"}, {"x": 2.6, "y": 0.2, "text": "x"}, {"x": 0.7, "y": 0.5, "text": "c"}, {"x": 0.7, "y": 3.6, "text": "d"}] }
 ```
 
@@ -167,7 +167,7 @@ A shortcut for the last step: on the symmetric interval $[-1,1]$ the odd terms $
 ```plot
 { "title": "Figure 8 — D between y = 2x² and y = 1 + x²", "width": 440, "height": 320, "xRange": [-1.6, 1.6], "yRange": [-0.3, 2.8],
   "fills": [{"fn": "1 + x*x", "fn2": "2*x*x", "domain": [-1, 1]}],
-  "curves": [{"fn": "1 + x*x", "domain": [-1.4, 1.4], "label": "y = 1 + x²"}, {"fn": "2*x*x", "domain": [-1.15, 1.15], "label": "y = 2x²", "color": "#b04a2f"}],
+  "curves": [{"fn": "1 + x*x", "domain": [-1.4, 1.4], "label": "y = 1 + x²"}, {"fn": "2*x*x", "domain": [-1.15, 1.15], "label": "y = 2x²", "color": "#24603a"}],
   "arrows": [{"from": [0.4, 0.32], "to": [0.4, 1.16], "color": "#1f6fb2"}],
   "points": [{"x": -1, "y": 2, "label": "(−1, 2)"}, {"x": 1, "y": 2, "label": "(1, 2)"}],
   "annotations": [{"x": -0.3, "y": 0.75, "text": "D"}] }
@@ -193,7 +193,7 @@ $$= \Big[-\frac{x^7}{21} - \frac{x^5}{5} + \frac{7x^4}{6}\Big]_0^2 = -\frac{128}
 ```plot
 { "title": "Figure 9 — D as a type I region", "width": 400, "height": 360, "xRange": [-0.3, 2.6], "yRange": [-0.3, 4.8],
   "fills": [{"fn": "2*x", "fn2": "x*x", "domain": [0, 2]}],
-  "curves": [{"fn": "2*x", "domain": [-0.1, 2.3], "label": "y = 2x"}, {"fn": "x*x", "domain": [-0.3, 2.15], "label": "y = x²", "color": "#b04a2f"}],
+  "curves": [{"fn": "2*x", "domain": [-0.1, 2.3], "label": "y = 2x"}, {"fn": "x*x", "domain": [-0.3, 2.15], "label": "y = x²", "color": "#24603a"}],
   "arrows": [{"from": [1.2, 1.44], "to": [1.2, 2.4], "color": "#1f6fb2"}],
   "points": [{"x": 2, "y": 4, "label": "(2, 4)"}] }
 ```
@@ -210,7 +210,7 @@ Same number, as it must be. Computing a volume two ways is the best self-check y
 ```plot
 { "title": "Figure 10 — D as a type II region", "width": 400, "height": 360, "xRange": [-0.3, 2.6], "yRange": [-0.3, 4.8],
   "fills": [{"fn": "2*x", "fn2": "x*x", "domain": [0, 2]}],
-  "curves": [{"fn": "2*x", "domain": [-0.1, 2.3], "label": "x = y/2"}, {"fn": "x*x", "domain": [0, 2.15], "label": "x = √y", "color": "#b04a2f"}],
+  "curves": [{"fn": "2*x", "domain": [-0.1, 2.3], "label": "x = y/2"}, {"fn": "x*x", "domain": [0, 2.15], "label": "x = √y", "color": "#24603a"}],
   "arrows": [{"from": [1, 2], "to": [1.414, 2], "color": "#1f6fb2"}],
   "points": [{"x": 2, "y": 4, "label": "(2, 4)"}] }
 ```
@@ -223,7 +223,7 @@ Same number, as it must be. Computing a volume two ways is the best self-check y
   "paramSurfaces": [
     {"x": "u", "y": "u*u + v*(2*u - u*u)", "z": "u*u + (u*u + v*(2*u - u*u))^2", "u": [0, 2], "v": [0, 1], "grid": 20, "color": "#5b8fd1"},
     {"x": "u", "y": "2*u", "z": "v*5*u*u", "u": [0, 2], "v": [0, 1], "grid": 14, "color": "#e8a33d"},
-    {"x": "u", "y": "u*u", "z": "v*(u*u + u^4)", "u": [0, 2], "v": [0, 1], "grid": 14, "color": "#b04a2f"}] }
+    {"x": "u", "y": "u*u", "z": "v*(u*u + u^4)", "u": [0, 2], "v": [0, 1], "grid": 14, "color": "#24603a"}] }
 ```
 
 ### Example 3 — When type II is the better choice
@@ -247,7 +247,7 @@ which is correct but twice the work. (The first piece is actually $0$, since $xy
   "fills": [{"fn": "sqrt(2*x + 6)", "fn2": "-sqrt(2*x + 6)", "domain": [-3, -1], "color": "#e8a33d", "opacity": 0.45},
             {"fn": "sqrt(2*x + 6)", "fn2": "x - 1", "domain": [-1, 5]}],
   "curves": [{"fn": "sqrt(2*x + 6)", "domain": [-3, 5.6], "label": "y = √(2x + 6)"}, {"fn": "-sqrt(2*x + 6)", "domain": [-3, 1], "label": "y = −√(2x + 6)"},
-             {"fn": "x - 1", "domain": [-2, 5.6], "label": "y = x − 1", "color": "#b04a2f"}],
+             {"fn": "x - 1", "domain": [-2, 5.6], "label": "y = x − 1", "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -1, "dash": "4 4", "color": "#888"}],
   "points": [{"x": 5, "y": 4, "label": "(5, 4)"}, {"x": -1, "y": -2, "label": "(−1, −2)"}] }
 ```
@@ -255,7 +255,7 @@ which is correct but twice the work. (The first piece is actually $0$, since $xy
 ```plot
 { "title": "Figure 12(b) — D as a type II region", "width": 440, "height": 340, "xRange": [-3.5, 6], "yRange": [-3, 5],
   "fills": [{"polygon": [[-1,-2],[-1.38,-1.8],[-1.72,-1.6],[-2.02,-1.4],[-2.28,-1.2],[-2.5,-1],[-2.68,-0.8],[-2.82,-0.6],[-2.92,-0.4],[-2.98,-0.2],[-3,0],[-2.98,0.2],[-2.92,0.4],[-2.82,0.6],[-2.68,0.8],[-2.5,1],[-2.28,1.2],[-2.02,1.4],[-1.72,1.6],[-1.38,1.8],[-1,2],[-0.58,2.2],[-0.12,2.4],[0.38,2.6],[0.92,2.8],[1.5,3],[2.12,3.2],[2.78,3.4],[3.48,3.6],[4.22,3.8],[5,4],[5,4],[4.8,3.8],[4.6,3.6],[4.4,3.4],[4.2,3.2],[4,3],[3.8,2.8],[3.6,2.6],[3.4,2.4],[3.2,2.2],[3,2],[2.8,1.8],[2.6,1.6],[2.4,1.4],[2.2,1.2],[2,1],[1.8,0.8],[1.6,0.6],[1.4,0.4],[1.2,0.2],[1,0],[0.8,-0.2],[0.6,-0.4],[0.4,-0.6],[0.2,-0.8],[0,-1],[-0.2,-1.2],[-0.4,-1.4],[-0.6,-1.6],[-0.8,-1.8],[-1,-2]], "color": "#e8a33d", "opacity": 0.45}],
-  "curves": [{"param": {"x": "t*t/2 - 3", "y": "t"}, "t": [-2.6, 4.4], "label": "x = y²/2 − 3"}, {"param": {"x": "t + 1", "y": "t"}, "t": [-2.6, 4.4], "label": "x = y + 1", "color": "#b04a2f"}],
+  "curves": [{"param": {"x": "t*t/2 - 3", "y": "t"}, "t": [-2.6, 4.4], "label": "x = y²/2 − 3"}, {"param": {"x": "t + 1", "y": "t"}, "t": [-2.6, 4.4], "label": "x = y + 1", "color": "#24603a"}],
   "arrows": [{"from": [-1.875, 1.5], "to": [2.5, 1.5], "color": "#1f6fb2"}],
   "points": [{"x": 5, "y": 4, "label": "(5, 4)"}, {"x": -1, "y": -2, "label": "(−1, −2)"}] }
 ```
@@ -281,7 +281,7 @@ Sanity check with geometry: a tetrahedron's volume is $\tfrac13(\text{base area}
   "paramSurfaces": [
     {"x": "u*v", "y": "u*(1 - v/2)", "z": "2*(1 - u)", "u": [0, 1], "v": [0, 1], "grid": 12, "color": "#5b8fd1"},
     {"x": "u*v", "y": "u*v/2", "z": "2*(1 - u)", "u": [0, 1], "v": [0, 1], "grid": 10, "color": "#e8a33d"},
-    {"x": "u*v", "y": "u*(1 - v/2)", "z": "0", "u": [0, 1], "v": [0, 1], "grid": 8, "color": "#b04a2f"},
+    {"x": "u*v", "y": "u*(1 - v/2)", "z": "0", "u": [0, 1], "v": [0, 1], "grid": 8, "color": "#24603a"},
     {"x": "0", "y": "u*(1 - v)", "z": "2*u*v", "u": [0, 1], "v": [0, 1], "grid": 8, "color": "#9fb6d6"}],
   "points3d": [{"at": [0, 0, 2], "label": "(0, 0, 2)"}, {"at": [0, 1, 0], "label": "(0, 1, 0)"}, {"at": [1, 0.5, 0], "label": "(1, 1/2, 0)"}] }
 ```
@@ -291,7 +291,7 @@ Sanity check with geometry: a tetrahedron's volume is $\tfrac13(\text{base area}
 ```plot
 { "title": "Figure 14 — D for the tetrahedron", "width": 400, "height": 320, "xRange": [-0.2, 1.6], "yRange": [-0.2, 1.3],
   "fills": [{"fn": "1 - x/2", "fn2": "x/2", "domain": [0, 1]}],
-  "curves": [{"fn": "1 - x/2", "domain": [0, 1.5], "label": "y = 1 − x/2"}, {"fn": "x/2", "domain": [0, 1.5], "label": "y = x/2", "color": "#b04a2f"}],
+  "curves": [{"fn": "1 - x/2", "domain": [0, 1.5], "label": "y = 1 − x/2"}, {"fn": "x/2", "domain": [0, 1.5], "label": "y = x/2", "color": "#24603a"}],
   "points": [{"x": 1, "y": 0.5, "label": "(1, 1/2)"}, {"x": 0, "y": 1, "label": "1"}],
   "annotations": [{"x": 0.35, "y": 0.5, "text": "D"}] }
 ```
@@ -315,7 +315,7 @@ This is the signature move of the section: when the inner integral is impossible
 ```plot
 { "title": "Figure 15 — D as a type I region", "width": 340, "height": 320, "xRange": [-0.2, 1.4], "yRange": [-0.2, 1.4],
   "fills": [{"fn": "1", "fn2": "x", "domain": [0, 1]}],
-  "curves": [{"fn": "x", "domain": [0, 1.3], "label": "y = x", "color": "#b04a2f"}, {"fn": "1", "domain": [0, 1.3], "label": "y = 1"}],
+  "curves": [{"fn": "x", "domain": [0, 1.3], "label": "y = x", "color": "#24603a"}, {"fn": "1", "domain": [0, 1.3], "label": "y = 1"}],
   "arrows": [{"from": [0.4, 0.4], "to": [0.4, 1], "color": "#1f6fb2"}],
   "annotations": [{"x": 0.2, "y": 0.75, "text": "D"}] }
 ```
@@ -325,7 +325,7 @@ This is the signature move of the section: when the inner integral is impossible
 ```plot
 { "title": "Figure 16 — D as a type II region", "width": 340, "height": 320, "xRange": [-0.2, 1.4], "yRange": [-0.2, 1.4],
   "fills": [{"fn": "1", "fn2": "x", "domain": [0, 1]}],
-  "curves": [{"fn": "x", "domain": [0, 1.3], "label": "x = y", "color": "#b04a2f"}],
+  "curves": [{"fn": "x", "domain": [0, 1.3], "label": "x = y", "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": 0, "color": "#1f6fb2"}],
   "arrows": [{"from": [0, 0.6], "to": [0.6, 0.6], "color": "#1f6fb2"}],
   "annotations": [{"x": 0.12, "y": 0.85, "text": "x = 0"}] }

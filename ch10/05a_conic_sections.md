@@ -15,7 +15,7 @@ Stewart starts from geometry, not algebra. A parabola, an ellipse and a hyperbol
   "box": {"x": [-2.2, 2.2], "y": [-2.2, 2.2], "z": [-2.2, 2.2]}, "view": {"azimuth": 35, "elevation": 15},
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "v", "u": [0, 6.2832], "v": [-2.2, 2.2], "grid": 26, "color": "#c9d6ea", "opacity": 0.45}],
   "curves3d": [
-    {"x": "cos(t)/(1 - 0.4*cos(t))", "y": "sin(t)/(1 - 0.4*cos(t))", "z": "1/(1 - 0.4*cos(t))", "t": [0, 6.2832], "color": "#b04a2f", "width": 2.5},
+    {"x": "cos(t)/(1 - 0.4*cos(t))", "y": "sin(t)/(1 - 0.4*cos(t))", "z": "1/(1 - 0.4*cos(t))", "t": [0, 6.2832], "color": "#24603a", "width": 2.5},
     {"x": "cos(t)/(1 - cos(t))", "y": "sin(t)/(1 - cos(t))", "z": "1/(1 - cos(t))", "t": [1.25, 5.03], "color": "#2e8b57", "width": 2.5},
     {"x": "0.5", "y": "0.5*sinh(t)", "z": "0.5*cosh(t)", "t": [-2.06, 2.06], "color": "#1f6fb2", "width": 2.5},
     {"x": "0.5", "y": "0.5*sinh(t)", "z": "-0.5*cosh(t)", "t": [-2.06, 2.06], "color": "#1f6fb2", "width": 2.5}
@@ -86,11 +86,11 @@ Interchanging $x$ and $y$ in (1) reflects everything in the line $y = x$:
 
 ```plot
 { "title": "Figure 4 — (a) red, (b) blue, (c) green, (d) purple; |p| = 1", "width": 460, "height": 420, "xRange": [-5, 5], "yRange": [-5, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "x*x/4", "color": "#b04a2f", "label": "(a) x² = 4y"},
+  "curves": [{"fn": "x*x/4", "color": "#24603a", "label": "(a) x² = 4y"},
              {"fn": "-x*x/4", "color": "#1f6fb2", "label": "(b) x² = −4y"},
              {"param": {"x": "t*t/4", "y": "t"}, "t": [-4.4, 4.4], "color": "#2e8b57", "label": "(c) y² = 4x"},
              {"param": {"x": "-t*t/4", "y": "t"}, "t": [-4.4, 4.4], "color": "#7a3fa0", "label": "(d) y² = −4x"}],
-  "lines": [{"type": "horizontal", "y": -1, "color": "#b04a2f", "dash": "5 4"}, {"type": "horizontal", "y": 1, "color": "#1f6fb2", "dash": "5 4"},
+  "lines": [{"type": "horizontal", "y": -1, "color": "#24603a", "dash": "5 4"}, {"type": "horizontal", "y": 1, "color": "#1f6fb2", "dash": "5 4"},
             {"type": "vertical", "x": -1, "color": "#2e8b57", "dash": "5 4"}, {"type": "vertical", "x": 1, "color": "#7a3fa0", "dash": "5 4"}],
   "points": [{"x": 0, "y": 1, "label": "(0, p)"}, {"x": 0, "y": -1}, {"x": 1, "y": 0, "label": "(p, 0)"}, {"x": -1, "y": 0}] }
 ```

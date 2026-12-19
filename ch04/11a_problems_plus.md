@@ -48,9 +48,9 @@ which is $0$ exactly when $x^2 = 1$, that is, $x = 1$ (the only positive root). 
   "xRange": [0, 4], "yRange": [0, 6], "xStep": 1, "yStep": 1,
   "curves": [{"fn": "x + 1/x", "domain": [0.17, 4], "color": "#1f6fb2", "label": "y = x + 1/x"},
              {"fn": "x", "color": "#999", "width": 1}],
-  "lines": [{"type": "horizontal", "y": 2, "color": "#b04a2f", "dash": "4 4"}],
+  "lines": [{"type": "horizontal", "y": 2, "color": "#24603a", "dash": "4 4"}],
   "points": [{"x": 1, "y": 2, "style": "filled", "label": "(1, 2)"}],
-  "annotations": [{"x": 3.2, "y": 2.5, "text": "y = x", "color": "#999"}, {"x": 3.0, "y": 1.6, "text": "y = 2", "color": "#b04a2f"}] }
+  "annotations": [{"x": 3.2, "y": 2.5, "text": "y = x", "color": "#999"}, {"x": 3.0, "y": 1.6, "text": "y = 2", "color": "#24603a"}] }
 ```
 
 **Look back.** The inequality (1) also has a calculus-free proof. For $x > 0$ you can multiply by $x$ without reversing the inequality:

@@ -57,7 +57,7 @@ where $dy/dx$ is the slope of the path at $(x, y)$. That ODE is separable (Secti
     {"param": {"x": "2*cos(t)", "y": "(2/sqrt(2))*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"},
     {"param": {"x": "3*cos(t)", "y": "(3/sqrt(2))*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"},
     {"param": {"x": "4*cos(t)", "y": "(4/sqrt(2))*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2", "label": "x² + 2y² = c"},
-    {"param": {"x": "4 - t", "y": "0.1*(4 - t)^2"}, "t": [0, 4], "color": "#b04a2f", "width": 2.5, "arrow": true, "label": "path"}
+    {"param": {"x": "4 - t", "y": "0.1*(4 - t)^2"}, "t": [0, 4], "color": "#24603a", "width": 2.5, "arrow": true, "label": "path"}
   ],
   "points": [{"x": 4, "y": 1.6, "label": "(x₀, y₀)"}, {"x": 0, "y": 0, "label": "source"}] }
 ```

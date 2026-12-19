@@ -26,7 +26,7 @@ Let $P(x, y, z)$ be any point of the plane, with position vector $\mathbf r$, an
   "vectors3d": [
     {"from": [0, 0, 0], "to": [2.8, 2.6, 2.06], "label": "r₀", "color": "#1f6fb2"},
     {"from": [0, 0, 0], "to": [1.2, 1.4, 1.94], "label": "r", "color": "#1f6fb2"},
-    {"from": [2.8, 2.6, 2.06], "to": [1.2, 1.4, 1.94], "label": "r − r₀", "color": "#b04a2f"},
+    {"from": [2.8, 2.6, 2.06], "to": [1.2, 1.4, 1.94], "label": "r − r₀", "color": "#24603a"},
     {"from": [2.8, 2.6, 2.06], "to": [2.65, 2.7, 3.36], "label": "n", "color": "#2f8f4a"}
   ],
   "points3d": [{"at": [2.8, 2.6, 2.06], "label": "P₀"}, {"at": [1.2, 1.4, 1.94], "label": "P"}] }
@@ -121,7 +121,7 @@ If two planes are not parallel they meet in a line, and the **angle between the 
   ],
   "vectors3d": [
     {"from": [0, 0, 0], "to": [0, 0, 2], "label": "n₁", "color": "#1f6fb2"},
-    {"from": [0, 0, 0], "to": [-1.34, 0, 1.49], "label": "n₂", "color": "#b04a2f"}
+    {"from": [0, 0, 0], "to": [-1.34, 0, 1.49], "label": "n₂", "color": "#24603a"}
   ],
   "curves3d": [{"x": "-0.6*sin(t)", "y": "0", "z": "0.6*cos(t)", "t": [0, 0.733], "color": "#555", "width": 1}],
   "points3d": [{"at": [-0.35, 0, 0.9], "label": "θ"}] }
@@ -209,7 +209,7 @@ In words: plug the point into the left side of the plane's equation (written wit
   "box": {"x": [0, 4], "y": [0, 4], "z": [0, 3]}, "axesLabels": ["x", "y", "z"],
   "surfaces": [{"fn": "0.5", "x": [0, 4], "y": [0, 4], "grid": 8, "color": "#c9d6e8"}],
   "vectors3d": [
-    {"from": [1, 1, 0.5], "to": [3, 3, 2.5], "label": "b", "color": "#b04a2f"},
+    {"from": [1, 1, 0.5], "to": [3, 3, 2.5], "label": "b", "color": "#24603a"},
     {"from": [1, 1, 0.5], "to": [1, 1, 1.7], "label": "n", "color": "#2f8f4a"}
   ],
   "curves3d": [{"x": "3", "y": "3", "z": "0.5 + 2*t", "t": [0, 1], "color": "#1f6fb2", "width": 1.5, "dash": "4 4"}],

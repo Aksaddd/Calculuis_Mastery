@@ -105,7 +105,7 @@ $$\sum_{n=0}^{\infty} \frac{(n!)^k}{(kn)!} x^n .$$
   "curves": [
     {"fn": "1/(1-x)", "domain": [-2, 0.84], "color": "#000000", "width": 2.5, "label": "f"},
     {"fn": "1/(1-x)", "domain": [1.15, 2], "color": "#000000", "width": 2.5},
-    {"fn": "1 + x", "color": "#b04a2f", "label": "s₁"},
+    {"fn": "1 + x", "color": "#24603a", "label": "s₁"},
     {"fn": "1 + x + x^2 + x^3", "color": "#1f6fb2", "label": "s₃"},
     {"fn": "1 + x + x^2 + x^3 + x^4 + x^5 + x^6", "color": "#2e8b57", "label": "s₆"},
     {"fn": "(1 - x^11)/(1 - x)", "color": "#8e44ad", "label": "s₁₀"}

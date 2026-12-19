@@ -179,7 +179,7 @@ $$= 1570\pi\left(\frac{2048}{3}\right) \approx 3.4 \times 10^6\ \text{J}.$$
 { "title": "Figure 3 — cross-section of the tank (height above vertex)", "width": 420, "height": 380,
   "xRange": [-5, 5], "yRange": [0, 11], "xStep": 1, "yStep": 1, "xLabel": "radius (m)", "yLabel": "height (m)",
   "fills": [{"polygon": [[-3.2, 8], [3.2, 8], [0, 0]], "color": "#5b8fd1", "opacity": 0.25},
-            {"polygon": [[-2, 4.8], [2, 4.8], [2, 5.2], [-2, 5.2]], "color": "#b04a2f", "opacity": 0.5}],
+            {"polygon": [[-2, 4.8], [2, 4.8], [2, 5.2], [-2, 5.2]], "color": "#24603a", "opacity": 0.5}],
   "curves": [{"data": [[-4, 10], [0, 0], [4, 10], [-4, 10]], "mode": "line"}],
   "lines": [{"type": "horizontal", "y": 8, "color": "#1f6fb2", "dash": "4 4"}],
   "annotations": [{"x": 2.6, "y": 5.4, "text": "layer at depth x*ᵢ, radius rᵢ"},
@@ -193,9 +193,9 @@ $$= 1570\pi\left(\frac{2048}{3}\right) \approx 3.4 \times 10^6\ \text{J}.$$
 { "title": "Figure 4 — rᵢ / (10 − x*ᵢ) = 4 / 10", "width": 300, "height": 380,
   "xRange": [-1, 5], "yRange": [0, 11], "xStep": 1, "yStep": 2,
   "curves": [{"data": [[0, 0], [0, 10], [4, 10], [0, 0]], "mode": "line"},
-             {"data": [[0, 5], [2, 5]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[0, 5], [2, 5]], "mode": "line", "color": "#24603a"}],
   "annotations": [{"x": 2, "y": 10.5, "text": "4"}, {"x": -0.5, "y": 7.5, "text": "10"},
-                  {"x": 1, "y": 5.5, "text": "rᵢ", "color": "#b04a2f"}, {"x": -0.7, "y": 2.5, "text": "10 − x*ᵢ"}] }
+                  {"x": 1, "y": 5.5, "text": "rᵢ", "color": "#24603a"}, {"x": -0.7, "y": 2.5, "text": "10 − x*ᵢ"}] }
 ```
 
 ### The pumping recipe, distilled

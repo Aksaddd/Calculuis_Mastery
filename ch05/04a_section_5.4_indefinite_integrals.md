@@ -107,7 +107,7 @@ Only one constant $C$ is needed at the end: the constants from the two separate 
   "curves": [
     {"fn": "2*x^5 - 2*tan(x) - 2", "color": "#7a8597"},
     {"fn": "2*x^5 - 2*tan(x) - 1", "color": "#5b8fd1"},
-    {"fn": "2*x^5 - 2*tan(x)", "color": "#b04a2f", "width": 2.5, "label": "C = 0"},
+    {"fn": "2*x^5 - 2*tan(x)", "color": "#24603a", "width": 2.5, "label": "C = 0"},
     {"fn": "2*x^5 - 2*tan(x) + 1", "color": "#5b8fd1"},
     {"fn": "2*x^5 - 2*tan(x) + 2", "color": "#7a8597"}
   ],
@@ -178,7 +178,7 @@ $$\int_0^2 \left(2x^3 - 6x + \frac{3}{x^2+1}\right)dx \approx -0.67855 .$$
     {"fn": "2*x^3 - 6*x + 3/(x*x + 1)", "domain": [0.452, 1.659], "color": "#5bb0d9"},
     {"fn": "2*x^3 - 6*x + 3/(x*x + 1)", "domain": [1.659, 2], "color": "#e0a030"}
   ],
-  "curves": [{"fn": "2*x^3 - 6*x + 3/(x*x + 1)", "domain": [0, 2], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "2*x^3 - 6*x + 3/(x*x + 1)", "domain": [0, 2], "color": "#24603a", "width": 2}],
   "annotations": [{"x": 0.15, "y": 1, "text": "+"}, {"x": 1.05, "y": -1.2, "text": "−"}, {"x": 1.88, "y": 1.2, "text": "+"}] }
 ```
 

@@ -106,7 +106,7 @@ Interpretation: $y = 2$ is an equilibrium (put $y = 2$ in the equation: $0 + 6x^
 { "title": "Figure 1 — y = 2 + Ce^(−x³)", "width": 460, "height": 320, "xRange": [-1.5, 1.8], "yRange": [-3, 6],
   "xStep": 0.5, "yStep": 1,
   "curves": [
-    {"fn": "2 + 2*exp(-x*x*x)", "color": "#b04a2f", "label": "C = 2"},
+    {"fn": "2 + 2*exp(-x*x*x)", "color": "#24603a", "label": "C = 2"},
     {"fn": "2 + 1*exp(-x*x*x)", "color": "#d07a2f", "label": "C = 1"},
     {"fn": "2", "color": "#333333", "label": "C = 0"},
     {"fn": "2 - 1*exp(-x*x*x)", "color": "#2f7ab0", "label": "C = −1"},
@@ -148,7 +148,7 @@ which vanishes at $x = e^{-1} \approx 0.37$, where $y = e \approx 2.72$. So the 
 ```plot
 { "title": "Figure 2 — y = (ln x + 2)/x", "width": 460, "height": 300, "xRange": [0, 4], "yRange": [-5, 5],
   "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "(log(x) + 2)/x", "domain": [0.08, 4], "color": "#b04a2f"}],
+  "curves": [{"fn": "(log(x) + 2)/x", "domain": [0.08, 4], "color": "#24603a"}],
   "points": [{"x": 1, "y": 2, "style": "filled", "label": "(1, 2)"}] }
 ```
 
@@ -180,7 +180,7 @@ where $t$ is a dummy variable of integration. Any fixed number could serve as th
 { "title": "Figure 3 — y = e^(−x²)∫₀ˣ e^(t²) dt + Ce^(−x²)", "width": 460, "height": 320, "xRange": [-2.5, 2.5], "yRange": [-2.5, 2.5],
   "xStep": 0.5, "yStep": 0.5,
   "curves": [
-    {"fn": "(()=>{const n=60,h=x/n;let s=0;for(let i=0;i<=n;i++){const t=i*h;s+=(i===0||i===n?1:(i%2?4:2))*exp(t*t-x*x);}return s*h/3 + 2*exp(-x*x);})()", "color": "#b04a2f", "label": "C = 2"},
+    {"fn": "(()=>{const n=60,h=x/n;let s=0;for(let i=0;i<=n;i++){const t=i*h;s+=(i===0||i===n?1:(i%2?4:2))*exp(t*t-x*x);}return s*h/3 + 2*exp(-x*x);})()", "color": "#24603a", "label": "C = 2"},
     {"fn": "(()=>{const n=60,h=x/n;let s=0;for(let i=0;i<=n;i++){const t=i*h;s+=(i===0||i===n?1:(i%2?4:2))*exp(t*t-x*x);}return s*h/3 + 1*exp(-x*x);})()", "color": "#d07a2f"},
     {"fn": "(()=>{const n=60,h=x/n;let s=0;for(let i=0;i<=n;i++){const t=i*h;s+=(i===0||i===n?1:(i%2?4:2))*exp(t*t-x*x);}return s*h/3;})()", "color": "#3c9a4a"},
     {"fn": "(()=>{const n=60,h=x/n;let s=0;for(let i=0;i<=n;i++){const t=i*h;s+=(i===0||i===n?1:(i%2?4:2))*exp(t*t-x*x);}return s*h/3 - 1*exp(-x*x);})()", "color": "#2f7ab0"},
@@ -243,7 +243,7 @@ Physically: once the current stops changing the inductor drops no voltage, so th
 ```plot
 { "title": "Figure 5 — I(t) = 5(1 − e^(−3t))", "width": 460, "height": 300, "xRange": [0, 2.5], "yRange": [0, 6],
   "xStep": 0.5, "yStep": 1, "xLabel": "t", "yLabel": "I",
-  "curves": [{"fn": "5*(1 - exp(-3*x))", "color": "#b04a2f"}],
+  "curves": [{"fn": "5*(1 - exp(-3*x))", "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 5, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 0.3, "y": 5.4, "text": "y = 5"}] }
 ```
@@ -277,7 +277,7 @@ Read the two pieces separately. The term $\frac{50}{101}e^{-3t}$ is the **transi
 ```plot
 { "title": "Figure 6 — I(t) = (5/101)(sin 30t − 10 cos 30t) + (50/101)e^(−3t)", "width": 460, "height": 300, "xRange": [0, 2.5], "yRange": [-2, 2],
   "xStep": 0.5, "yStep": 1, "xLabel": "t", "yLabel": "I",
-  "curves": [{"fn": "(5/101)*(sin(30*x) - 10*cos(30*x)) + (50/101)*exp(-3*x)", "color": "#b04a2f", "samples": 1200}] }
+  "curves": [{"fn": "(5/101)*(sin(30*x) - 10*cos(30*x)) + (50/101)*exp(-3*x)", "color": "#24603a", "samples": 1200}] }
 ```
 
 ---

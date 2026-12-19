@@ -284,7 +284,7 @@ $$\frac{d}{dx}[f(2x)] = x^2$$
 { "title": "Exercise 112 — astroid x^(2/3) + y^(2/3) = 1 and a tangent segment of length 1", "width": 420, "height": 400,
   "xRange": [-1.2, 1.2], "yRange": [-1.2, 1.2], "xStep": 0.5, "yStep": 0.5,
   "curves": [{"param": {"x": "cos(t)^3", "y": "sin(t)^3"}, "t": [0, 6.2832], "color": "#1f6fb2", "width": 2},
-             {"data": [[0.5, 0], [0, 0.8660]], "mode": "line", "color": "#b04a2f", "width": 2.5}],
+             {"data": [[0.5, 0], [0, 0.8660]], "mode": "line", "color": "#24603a", "width": 2.5}],
   "points": [{"x": 0.125, "y": 0.6495, "label": "point of tangency"}, {"x": 0.5, "y": 0, "label": "(0.5, 0)"},
              {"x": 0, "y": 0.866, "label": "(0, 0.866)"}] }
 ```

@@ -19,7 +19,7 @@
 ```plot
 { "title": "Exercise 1 — y = f(x)", "width": 420, "height": 300,
   "xRange": [0, 10.5], "yRange": [0, 8], "xStep": 1, "yStep": 1,
-  "curves": [{"data": [[0,1.0],[10,7.0]], "mode": "line", "color": "#b04a2f", "width": 2, "label": "y = f(x)"}] }
+  "curves": [{"data": [[0,1.0],[10,7.0]], "mode": "line", "color": "#24603a", "width": 2, "label": "y = f(x)"}] }
 ```
 
 **2.** `[HINT]` (a) Using six rectangles, estimate the area under the graph of $f$ below from $x = 0$ to $x = 12$ in three ways:
@@ -33,7 +33,7 @@
 ```plot
 { "title": "Exercise 2 — y = f(x)", "width": 440, "height": 320,
   "xRange": [0, 12.5], "yRange": [0, 10], "xStep": 1, "yStep": 1,
-  "curves": [{"data": [[0,9.0],[12,1.0]], "mode": "line", "color": "#b04a2f", "width": 2, "label": "y = f(x)"}] }
+  "curves": [{"data": [[0,9.0],[12,1.0]], "mode": "line", "color": "#24603a", "width": 2, "label": "y = f(x)"}] }
 ```
 
 **3.** (a) Estimate the area under $f(x) = \cos x$ from $x = 0$ to $x = \pi/2$ with four rectangles and right endpoints. Sketch the graph and rectangles. Is the estimate an under- or overestimate?
@@ -115,7 +115,7 @@
 ```plot
 { "title": "Exercise 15 — velocity of a braking car", "width": 400, "height": 300,
   "xRange": [0, 6.5], "yRange": [0, 80], "xStep": 1, "yStep": 10, "xLabel": "t (s)", "yLabel": "v (ft/s)",
-  "curves": [{"data": [[0,70],[6,0]], "mode": "line", "color": "#b04a2f", "width": 2}] }
+  "curves": [{"data": [[0,70],[6,0]], "mode": "line", "color": "#24603a", "width": 2}] }
 ```
 
 **16.** The velocity graph of a car accelerating from rest to $120$ km/h over $30$ seconds is shown. Estimate the distance travelled in this period.
@@ -125,7 +125,7 @@
 ```plot
 { "title": "Exercise 16 — velocity of an accelerating car", "width": 420, "height": 300,
   "xRange": [0, 32], "yRange": [0, 140], "xStep": 5, "yStep": 20, "xLabel": "t (s)", "yLabel": "v (km/h)",
-  "curves": [{"data": [[0,0],[27,119.5],[28,120],[29,120],[30,120]], "mode": "line", "color": "#b04a2f", "width": 2}] }
+  "curves": [{"data": [[0,0],[27,119.5],[28,120],[29,120],[30,120]], "mode": "line", "color": "#24603a", "width": 2}] }
 ```
 
 ---

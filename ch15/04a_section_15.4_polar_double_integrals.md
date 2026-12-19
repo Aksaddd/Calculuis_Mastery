@@ -61,7 +61,7 @@ where $a$ and $b$ are the inner and outer radii and $\alpha$ and $\beta$ are the
   "curves": [{"data": [[0, 0], [1.732, 1]], "mode": "line", "color": "#888"},
              {"data": [[0, 0], [0.518, 1.932]], "mode": "line", "color": "#888"},
              {"param": {"x": "0.35*cos(t)", "y": "0.35*sin(t)"}, "t": [0, 0.5236], "color": "#1f6fb2"},
-             {"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, 1.309], "color": "#b04a2f"}],
+             {"param": {"x": "0.5*cos(t)", "y": "0.5*sin(t)"}, "t": [0, 1.309], "color": "#24603a"}],
   "annotations": [{"x": 1.85, "y": 1.6, "text": "r = b"}, {"x": 0.7, "y": 0.4, "text": "r = a"}, {"x": 1.05, "y": 1.2, "text": "R"},
                   {"x": 1.95, "y": 1.05, "text": "θ = α"}, {"x": 0.45, "y": 2.15, "text": "θ = β"},
                   {"x": 0.45, "y": 0.1, "text": "α"}, {"x": 0.2, "y": 0.6, "text": "β"}, {"x": -0.15, "y": -0.15, "text": "O"}] }
@@ -183,7 +183,7 @@ $$V = \int_0^{2\pi} d\theta \int_0^1 (r - r^3)\,dr = 2\pi\Big[\frac{r^2}{2} - \f
 { "type": "3d", "title": "Figure 6 — z = 1 − x² − y² above x² + y² ≤ 1", "width": 460, "height": 360,
   "box": {"x": [-1.2, 1.2], "y": [-1.2, 1.2], "z": [0, 1.2]},
   "paramSurfaces": [{"x": "u*cos(v)", "y": "u*sin(v)", "z": "1 - u*u", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [0, 0, 1], "label": "(0, 0, 1)"}] }
 ```
 

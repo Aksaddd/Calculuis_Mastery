@@ -31,7 +31,7 @@ so a probability is now a **volume** under the density surface.
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 1.2]},
   "axesLabels": ["x", "y", "z"],
   "surfaces": [{"fn": "exp(-((x-1.5)^2 + (y-1.5)^2))", "x": [0, 3], "y": [0, 3], "grid": 24, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "t < 1 ? 1 + t : (t < 2 ? 2 : (t < 3 ? 2 - (t-2) : 1))", "y": "t < 1 ? 1 : (t < 2 ? 1 + (t-1) : (t < 3 ? 2 : 2 - (t-3)))", "z": "0", "t": [0, 4], "color": "#b04a2f"}],
+  "curves3d": [{"x": "t < 1 ? 1 + t : (t < 2 ? 2 : (t < 3 ? 2 - (t-2) : 1))", "y": "t < 1 ? 1 : (t < 2 ? 1 + (t-1) : (t < 3 ? 2 : 2 - (t-3)))", "z": "0", "t": [0, 4], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 0], "label": "a"}, {"at": [2, 0, 0], "label": "b"}, {"at": [0, 1, 0], "label": "c"}, {"at": [0, 2, 0], "label": "d"}] }
 ```
 
@@ -106,7 +106,7 @@ The event "total wait under 20" is $X + Y < 20$, i.e. $(X, Y) \in D$, where (sin
 { "title": "Figure 8 — D: x ≥ 0, y ≥ 0, x + y < 20", "width": 360, "height": 340, "xRange": [-2, 24], "yRange": [-2, 24], "xStep": 5, "yStep": 5,
   "fills": [{"polygon": [[0, 0], [20, 0], [0, 20]]}],
   "curves": [{"fn": "20 - x", "domain": [-1, 21], "label": "x + y = 20"}],
-  "annotations": [{"x": 6, "y": 6, "text": "D"}, {"x": 14, "y": 9, "text": "x + y = 20", "color": "#b04a2f"}] }
+  "annotations": [{"x": 6, "y": 6, "text": "D"}, {"x": 14, "y": 9, "text": "x + y = 20", "color": "#24603a"}] }
 ```
 
 Integrate $y$ first, from $0$ to $20 - x$:

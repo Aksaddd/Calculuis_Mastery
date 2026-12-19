@@ -34,7 +34,7 @@ Here $(x_0, y_0)$ is the touching point and $\lambda$ (lambda) is the proportion
   "curves": [
     {"fn": "7/x",  "domain": [1, 7], "color": "#7a8597", "label": "f = 7"},
     {"fn": "8/x",  "domain": [1.15, 7], "color": "#7a8597", "label": "f = 8"},
-    {"fn": "9/x",  "domain": [1.3, 7], "color": "#b04a2f", "width": 2.5, "label": "f = 9"},
+    {"fn": "9/x",  "domain": [1.3, 7], "color": "#24603a", "width": 2.5, "label": "f = 9"},
     {"fn": "10/x", "domain": [1.45, 7], "color": "#7a8597", "label": "f = 10"},
     {"fn": "11/x", "domain": [1.6, 7], "color": "#7a8597", "label": "f = 11"},
     {"fn": "6 - x", "domain": [0, 6], "color": "#1f6fb2", "width": 2.5, "label": "g(x, y) = k"}
@@ -174,7 +174,7 @@ The circle is closed and bounded, so the extremes exist and are among these valu
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "u*cos(v)", "y": "u*sin(v)", "z": "u*u*(cos(v)^2 + 2*sin(v)^2)", "u": [0, 1.3], "v": [0, 6.2832], "grid": 24, "color": "#d9a441"}],
   "curves3d": [
-    {"x": "cos(t)", "y": "sin(t)", "z": "1 + sin(t)^2", "t": [0, 6.2832], "color": "#b04a2f"},
+    {"x": "cos(t)", "y": "sin(t)", "z": "1 + sin(t)^2", "t": [0, 6.2832], "color": "#24603a"},
     {"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#1f6fb2"}
   ],
   "points3d": [{"at": [0, 1, 2], "label": "max 2"}, {"at": [1, 0, 1], "label": "min 1"}] }
@@ -190,9 +190,9 @@ The circle is closed and bounded, so the extremes exist and are among these valu
   "curves": [
     {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2", "width": 2.5, "label": "x² + y² = 1"},
     {"param": {"x": "sqrt(0.5)*cos(t)", "y": "0.5*sin(t)"}, "t": [0, 6.2832], "color": "#7a8597"},
-    {"param": {"x": "cos(t)", "y": "sqrt(0.5)*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f", "width": 2, "label": "x² + 2y² = 1"},
+    {"param": {"x": "cos(t)", "y": "sqrt(0.5)*sin(t)"}, "t": [0, 6.2832], "color": "#24603a", "width": 2, "label": "x² + 2y² = 1"},
     {"param": {"x": "sqrt(1.5)*cos(t)", "y": "sqrt(0.75)*sin(t)"}, "t": [0, 6.2832], "color": "#7a8597"},
-    {"param": {"x": "sqrt(2)*cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f", "width": 2, "label": "x² + 2y² = 2"}
+    {"param": {"x": "sqrt(2)*cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#24603a", "width": 2, "label": "x² + 2y² = 2"}
   ],
   "points": [{"x": 1, "y": 0}, {"x": -1, "y": 0}, {"x": 0, "y": 1}, {"x": 0, "y": -1}] }
 ```
@@ -260,7 +260,7 @@ The first lies on the same side of the origin as $(3, 1, -1)$, so $f$ is clearly
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "2*cos(u)*sin(v)", "y": "2*sin(u)*sin(v)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 22, "color": "#5b8fd1"}],
   "points3d": [{"at": [3, 1, -1], "label": "(3, 1, −1)"}, {"at": [1.809, 0.603, -0.603], "label": "P"}],
-  "vectors3d": [{"from": [3, 1, -1], "to": [1.809, 0.603, -0.603], "color": "#b04a2f"}] }
+  "vectors3d": [{"from": [3, 1, -1], "to": [1.809, 0.603, -0.603], "color": "#24603a"}] }
 ```
 
 Distance problems are the bread and butter of Lagrange multipliers: in statistics, projecting onto a constraint set is exactly least-squares fitting, and "nearest point on a sphere" is the normalization step that appears whenever you rescale a vector to unit length.

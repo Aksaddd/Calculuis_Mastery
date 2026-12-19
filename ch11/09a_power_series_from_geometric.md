@@ -38,7 +38,7 @@ where $s_n(x)$ is the $n$th partial sum (a polynomial of degree $n$ in $x$). As 
 { "title": "Figure 1 — f(x) = 1/(1 − x) and partial sums s₂, s₃, s₅, s₈, s₁₁", "width": 500, "height": 340,
   "xRange": [-1.4, 1.4], "yRange": [-1, 5], "xStep": 0.5, "yStep": 1,
   "curves": [
-    {"fn": "1/(1 - x)", "domain": [-1.4, 0.8], "color": "#b04a2f", "width": 2.5, "label": "f"},
+    {"fn": "1/(1 - x)", "domain": [-1.4, 0.8], "color": "#24603a", "width": 2.5, "label": "f"},
     {"fn": "1 + x + x^2", "color": "#1f6fb2", "label": "s₂"},
     {"fn": "1 + x + x^2 + x^3", "color": "#2e8b57", "label": "s₃"},
     {"fn": "1 + x + x^2 + x^3 + x^4 + x^5", "color": "#8a5cc2", "label": "s₅"},
@@ -46,7 +46,7 @@ where $s_n(x)$ is the $n$th partial sum (a polynomial of degree $n$ in $x$). As 
     {"fn": "(1 - x^12)/(1 - x)", "color": "#6a7a8a", "label": "s₁₁"}
   ],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": -1, "color": "#888", "dash": "4 4"}],
-  "annotations": [{"x": 0.55, "y": 4.4, "text": "f", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.55, "y": 4.4, "text": "f", "color": "#24603a"}] }
 ```
 
 Notice the asymmetry of the picture: near $x = -1$ the partial sums wobble around the value $f(-1) = \tfrac12$ (alternately $1$ and $0$ at $x = -1$ itself), while near $x = 1$ they all lag below $f$. Both endpoints fail, for different reasons: at $x = -1$ the series oscillates, at $x = 1$ it grows without bound.

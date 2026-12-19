@@ -143,9 +143,9 @@ $$f(x, y) = \begin{cases} 0 & \text{if } y \le 0 \text{ or } y \ge x^4 \\ 1 & \t
 
 ```plot
 { "title": "Exercise 44 — where f = 1 (shaded)", "width": 420, "height": 300, "xRange": [-1.5, 1.5], "yRange": [-0.5, 2],
-  "fills": [{"fn": "x^4", "domain": [-1.5, 1.5], "color": "#b04a2f"}],
-  "curves": [{"fn": "x^4", "color": "#b04a2f", "label": "y = x⁴"}, {"fn": "0.5*x*x", "color": "#1f6fb2", "label": "y = x²/2"}],
-  "annotations": [{"x": 1.25, "y": 1.2, "text": "f = 1 below y = x⁴", "color": "#b04a2f"}, {"x": 0.55, "y": 0.35, "text": "y = mx^a, a < 4", "color": "#1f6fb2"}] }
+  "fills": [{"fn": "x^4", "domain": [-1.5, 1.5], "color": "#24603a"}],
+  "curves": [{"fn": "x^4", "color": "#24603a", "label": "y = x⁴"}, {"fn": "0.5*x*x", "color": "#1f6fb2", "label": "y = x²/2"}],
+  "annotations": [{"x": 1.25, "y": 1.2, "text": "f = 1 below y = x⁴", "color": "#24603a"}, {"x": 0.55, "y": 0.35, "text": "y = mx^a, a < 4", "color": "#1f6fb2"}] }
 ```
 
 **45.** Show that $f(\mathbf{x}) = |\mathbf{x}|$ is continuous on $\mathbb{R}^n$. [*Hint*: Consider $|\mathbf{x} - \mathbf{a}|^2 = (\mathbf{x} - \mathbf{a}) \cdot (\mathbf{x} - \mathbf{a})$.]

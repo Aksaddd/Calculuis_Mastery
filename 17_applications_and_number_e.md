@@ -55,7 +55,7 @@ Table 1 shows the world population from 1900 to 2000 (same table we saw in Secti
         [1940, 2300], [1950, 2560], [1960, 3040], [1970, 3710],
         [1980, 4450], [1990, 5280], [2000, 6080]
       ],
-      "mode": "scatter", "color": "#b04a2f", "r": 4
+      "mode": "scatter", "color": "#24603a", "r": 4
     }
   ]
 }
@@ -84,7 +84,7 @@ This is an exponential function with base $a = 1.013731$ — an annual growth ra
         [1940, 2300], [1950, 2560], [1960, 3040], [1970, 3710],
         [1980, 4450], [1990, 5280], [2000, 6080]
       ],
-      "mode": "scatter", "color": "#b04a2f", "r": 4
+      "mode": "scatter", "color": "#24603a", "r": 4
     }
   ]
 }
@@ -120,14 +120,14 @@ Measuring the tangent slopes experimentally:
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(2, x)",        "color": "#b04a2f", "width": 2.2},
+    {"fn": "pow(2, x)",        "color": "#24603a", "width": 2.2},
     {"fn": "1 + log(2) * x",   "color": "#5a8f3a", "width": 1.6, "dash": "5 4"}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8}
   ],
   "annotations": [
-    {"x": 1.6, "y": 2.5, "text": "y = 2ˣ", "color": "#b04a2f", "anchor": "end"},
+    {"x": 1.6, "y": 2.5, "text": "y = 2ˣ", "color": "#24603a", "anchor": "end"},
     {"x": 1.9, "y": 2.0, "text": "tangent (slope ≈ 0.69)", "color": "#5a8f3a", "anchor": "end"}
   ]
 }
@@ -143,14 +143,14 @@ Measuring the tangent slopes experimentally:
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(3, x)",        "color": "#b04a2f", "width": 2.2},
+    {"fn": "pow(3, x)",        "color": "#24603a", "width": 2.2},
     {"fn": "1 + log(3) * x",   "color": "#5a8f3a", "width": 1.6, "dash": "5 4"}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8}
   ],
   "annotations": [
-    {"x": 1.4, "y": 3.6, "text": "y = 3ˣ", "color": "#b04a2f", "anchor": "end"},
+    {"x": 1.4, "y": 3.6, "text": "y = 3ˣ", "color": "#24603a", "anchor": "end"},
     {"x": 1.9, "y": 2.6, "text": "tangent (slope ≈ 1.10)", "color": "#5a8f3a", "anchor": "end"}
   ]
 }
@@ -190,14 +190,14 @@ $$e \approx 2.71828$$
   "xStep": 0.5, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "exp(x)", "color": "#b04a2f", "width": 2.2},
+    {"fn": "exp(x)", "color": "#24603a", "width": 2.2},
     {"fn": "1 + x",  "color": "#5a8f3a", "width": 1.6, "dash": "5 4"}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8}
   ],
   "annotations": [
-    {"x": 1.5, "y": 3.0, "text": "y = eˣ",          "color": "#b04a2f", "anchor": "end"},
+    {"x": 1.5, "y": 3.0, "text": "y = eˣ",          "color": "#24603a", "anchor": "end"},
     {"x": 1.9, "y": 2.4, "text": "tangent y = 1 + x", "color": "#5a8f3a", "anchor": "end"}
   ]
 }
@@ -214,12 +214,12 @@ $$e \approx 2.71828$$
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "pow(2, x)", "color": "#2867b2", "width": 1.8},
-    {"fn": "exp(x)",    "color": "#b04a2f", "width": 2.0},
+    {"fn": "exp(x)",    "color": "#24603a", "width": 2.0},
     {"fn": "pow(3, x)", "color": "#5a8f3a", "width": 1.8}
   ],
   "annotations": [
     {"x": 1.5, "y": 2.6, "text": "2ˣ", "color": "#2867b2"},
-    {"x": 1.5, "y": 4.2, "text": "eˣ", "color": "#b04a2f"},
+    {"x": 1.5, "y": 4.2, "text": "eˣ", "color": "#24603a"},
     {"x": 1.5, "y": 5.4, "text": "3ˣ", "color": "#5a8f3a"}
   ],
   "points": [
@@ -279,7 +279,7 @@ $$\text{range} = (-1, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "exp(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "exp(x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": -8, "labelDy": -8}
@@ -295,7 +295,7 @@ $$\text{range} = (-1, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "exp(-x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "exp(-x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8}
@@ -311,7 +311,7 @@ $$\text{range} = (-1, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.5 * exp(-x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "0.5 * exp(-x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0.5, "style": "filled", "color": "#1f2430", "label": "(0, 0.5)", "labelDx": 8, "labelDy": -8}
@@ -327,7 +327,7 @@ $$\text{range} = (-1, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.5 * exp(-x) - 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "0.5 * exp(-x) - 1", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y": -1, "color": "#888", "dash": "5 4"}
@@ -361,7 +361,7 @@ $$e^x > 10^6 \quad \text{when} \quad x > 13.8$$
   "xStep": 1, "yStep": 250000,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "exp(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "exp(x)", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y": 1000000, "color": "#2867b2", "dash": "5 4"},

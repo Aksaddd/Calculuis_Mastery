@@ -51,7 +51,7 @@ Check of reasonableness: the helix has length $2\pi\sqrt2$, and $\sin^2 t$ avera
 ```plot
 { "type": "3d", "title": "Figure 9 — Helix x = cos t, y = sin t, z = t, 0 ≤ t ≤ 2π", "width": 420, "height": 420,
   "box": {"x": [-1, 1], "y": [-1, 1], "z": [0, 6.3]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 0], "label": "t = 0"}, {"at": [1, 0, 6.2832], "label": "t = 2π"}] }
 ```
 
@@ -81,7 +81,7 @@ A shortcut worth noticing: on a segment where a coordinate is constant, its diff
   "box": {"x": [0, 3.5], "y": [0, 4.5], "z": [0, 5.5]}, "axesLabels": ["x", "y", "z"],
   "curves3d": [
     {"x": "2 + t", "y": "4*t", "z": "5*t", "t": [0, 1], "color": "#1f6fb2"},
-    {"x": "3", "y": "4", "z": "5 - 5*t", "t": [0, 1], "color": "#b04a2f"}
+    {"x": "3", "y": "4", "z": "5 - 5*t", "t": [0, 1], "color": "#24603a"}
   ],
   "points3d": [{"at": [2, 0, 0], "label": "(2, 0, 0)"}, {"at": [3, 4, 5], "label": "(3, 4, 5)"}, {"at": [3, 4, 0], "label": "(3, 4, 0)"},
                {"at": [2.5, 2, 2.5], "label": "C₁"}, {"at": [3, 4, 2.5], "label": "C₂"}] }

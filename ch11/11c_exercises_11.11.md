@@ -116,7 +116,7 @@ Expand $E$ as a series in powers of $d/D$ and show that, when $P$ is far from th
 { "title": "Exercise 33 — P, q and −q on a line", "width": 460, "height": 140, "xRange": [-0.5, 6.5], "yRange": [-1, 1], "xStep": 10, "yStep": 10,
   "lines": [{"type": "horizontal", "y": 0, "color": "#555"}],
   "points": [{"x": 0, "y": 0, "label": "P"}, {"x": 4.5, "y": 0, "label": "q"}, {"x": 6, "y": 0, "label": "−q"}],
-  "arrows": [{"from": [0, -0.5], "to": [4.5, -0.5], "color": "#1f6fb2", "label": "D"}, {"from": [4.5, -0.5], "to": [6, -0.5], "color": "#b04a2f", "label": "d"}] }
+  "arrows": [{"from": [0, -0.5], "to": [4.5, -0.5], "color": "#1f6fb2", "label": "D"}, {"from": [4.5, -0.5], "to": [6, -0.5], "color": "#24603a", "label": "d"}] }
 ```
 
 **34.** (a) Starting from Equation 1, derive Equation 3 of Gaussian optics by replacing $\cos\varphi$ in Equation 2 with its first-degree Taylor polynomial.
@@ -135,7 +135,7 @@ $$v^2 = \frac{gL}{2\pi}\tanh\frac{2\pi d}{L}.$$
   "fills": [{"fn": "1 + 0.08*cos(2*PI*(x - 0.5)/1.6)", "domain": [0, 4], "color": "#5b8fd1", "opacity": 0.3}],
   "curves": [{"fn": "1 + 0.08*cos(2*PI*(x - 0.5)/1.6)", "color": "#1f6fb2", "width": 2}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#333"}],
-  "arrows": [{"from": [0.3, 0], "to": [0.3, 1.0], "color": "#b04a2f", "label": "d"}, {"from": [2.1, 1.22], "to": [3.7, 1.22], "color": "#2e7d32", "label": "L"}] }
+  "arrows": [{"from": [0.3, 0], "to": [0.3, 1.0], "color": "#24603a", "label": "d"}, {"from": [2.1, 1.22], "to": [3.7, 1.22], "color": "#2e7d32", "label": "L"}] }
 ```
 
 **36.** A pendulum of length $L$ swinging out to a maximum angle $\theta_0$ from the vertical has period
@@ -162,7 +162,7 @@ $$C \approx \frac{L^2}{2R} + \frac{5L^4}{24R^3}.$$
 { "title": "Exercise 37 — the correction C (R = 1, L/R = 0.6)", "width": 400, "height": 360, "xRange": [-0.4, 1.0], "yRange": [-0.2, 1.25], "xStep": 10, "yStep": 10,
   "curves": [
     {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0.8, 2.0], "color": "#c9a46b", "width": 1.5},
-    {"param": {"x": "sin(t)", "y": "cos(t)"}, "t": [0, 0.6], "color": "#b04a2f", "width": 3, "label": "L"},
+    {"param": {"x": "sin(t)", "y": "cos(t)"}, "t": [0, 0.6], "color": "#24603a", "width": 3, "label": "L"},
     {"data": [[0, 0], [0, 1]], "mode": "line", "color": "#555"},
     {"data": [[0, 0], [0.6841, 1]], "mode": "line", "color": "#555"},
     {"data": [[0, 1], [0.75, 1]], "mode": "line", "color": "#1f6fb2", "width": 2},
@@ -171,7 +171,7 @@ $$C \approx \frac{L^2}{2R} + \frac{5L^4}{24R^3}.$$
   "annotations": [
     {"x": -0.08, "y": 0.5, "text": "R", "color": "#555"},
     {"x": 0.36, "y": 0.42, "text": "R", "color": "#555"},
-    {"x": 0.28, "y": 1.08, "text": "L", "color": "#b04a2f"},
+    {"x": 0.28, "y": 1.08, "text": "L", "color": "#24603a"},
     {"x": 0.72, "y": 0.88, "text": "C", "color": "#2e7d32"}
   ] }
 ```

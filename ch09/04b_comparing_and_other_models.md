@@ -57,11 +57,11 @@ For the first three or four days the two models agree with each other and roughl
   "xRange": [0, 16.5], "yRange": [0, 80], "xStep": 4, "yStep": 20, "xLabel": "t", "yLabel": "P",
   "curves": [
     {"data": [[0,2],[1,3],[2,22],[3,16],[4,39],[5,52],[6,54],[7,47],[8,50],[9,76],[10,69],[11,51],[12,57],[13,70],[14,53],[15,59],[16,57]], "mode": "scatter", "color": "#333"},
-    {"fn": "2*exp(0.7944*x)", "domain": [0, 4.6], "color": "#b04a2f", "width": 2, "label": "P = 2e^(0.7944t)"},
+    {"fn": "2*exp(0.7944*x)", "domain": [0, 4.6], "color": "#24603a", "width": 2, "label": "P = 2e^(0.7944t)"},
     {"fn": "64/(1 + 31*exp(-0.7944*x))", "color": "#1f6fb2", "width": 2, "label": "P = 64/(1 + 31e^(−0.7944t))"}
   ],
   "lines": [{"type": "horizontal", "y": 64, "color": "#888", "dash": "4 4"}],
-  "annotations": [{"x": 5.6, "y": 76, "text": "P = 2e^(0.7944t)", "color": "#b04a2f"}, {"x": 9, "y": 30, "text": "P = 64/(1 + 31e^(−0.7944t))", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 5.6, "y": 76, "text": "P = 2e^(0.7944t)", "color": "#24603a"}, {"x": 9, "y": 30, "text": "P = 64/(1 + 31e^(−0.7944t))", "color": "#1f6fb2"}] }
 ```
 
 ### Logistic growth in a whole country: Belgium

@@ -79,7 +79,7 @@ $$\left.\frac{dz}{dt}\right|_{t=0} = (0 + 3)(2\cos 0) + (0 + 0)(-\sin 0) = 6.$$
   "xRange": [-1.5, 1.5], "yRange": [-1.4, 1.4], "xStep": 0.5, "yStep": 0.5,
   "curves": [{"param": {"x": "sin(2*t)", "y": "cos(t)"}, "t": [0, 6.2832], "color": "#1f6fb2", "width": 2}],
   "points": [{"x": 0, "y": 1, "style": "filled", "label": "(0, 1)"}],
-  "arrows": [{"from": [0, 1], "to": [0.6, 0.95], "color": "#b04a2f", "label": "direction at t = 0"}],
+  "arrows": [{"from": [0, 1], "to": [0.6, 0.95], "color": "#24603a", "label": "direction at t = 0"}],
   "annotations": [{"x": 1.1, "y": 0.6, "text": "C", "color": "#1f6fb2"}] }
 ```
 

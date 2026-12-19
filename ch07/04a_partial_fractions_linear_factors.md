@@ -143,10 +143,10 @@ Stewart's margin suggests checking your work by taking the three terms to a comm
     {"fn": "(x*x + 2*x - 1)/(2*x*x*x + 3*x*x - 2*x)", "domain": [-1.98, -0.01], "color": "#1f6fb2"},
     {"fn": "(x*x + 2*x - 1)/(2*x*x*x + 3*x*x - 2*x)", "domain": [0.01, 0.49], "color": "#1f6fb2"},
     {"fn": "(x*x + 2*x - 1)/(2*x*x*x + 3*x*x - 2*x)", "domain": [0.51, 3], "color": "#1f6fb2"},
-    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [-3, -2.001], "color": "#b04a2f", "label": "F"},
-    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [-1.999, -0.001], "color": "#b04a2f"},
-    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [0.001, 0.499], "color": "#b04a2f"},
-    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [0.501, 3], "color": "#b04a2f"}
+    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [-3, -2.001], "color": "#24603a", "label": "F"},
+    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [-1.999, -0.001], "color": "#24603a"},
+    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [0.001, 0.499], "color": "#24603a"},
+    {"fn": "0.5*log(abs(x)) + 0.1*log(abs(2*x - 1)) - 0.1*log(abs(x + 2))", "domain": [0.501, 3], "color": "#24603a"}
   ],
   "lines": [
     {"type": "vertical", "x": -2, "color": "#888", "dash": "4 4"},

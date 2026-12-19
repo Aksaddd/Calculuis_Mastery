@@ -84,3 +84,9 @@ Notes are markdown rendered by assets/app.js (marked + KaTeX). One file = one un
 About 200–550 lines each: usually 1–2 exposition units then 1 exercise unit per section. Review units follow the
 Concept Check / True-False Quiz / Review Exercises order; Problems Plus units give each problem in full with a short
 strategy note and no full solution.
+
+## Color
+
+All math is forest green, everywhere: the Reader sets every formula in `#24603a`, and figures use `#24603a`
+for their highlight color (curves, shaded regions, angle marks, draggable points). Never use orange.
+Other colors (blue `#1f5fa6`, gray) are for a second or third curve or region only.

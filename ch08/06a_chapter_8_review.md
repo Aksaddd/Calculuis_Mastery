@@ -148,11 +148,11 @@ where $\mu$ is the mean (the center of symmetry and the location of the peak), $
 ```plot
 { "title": "Normal densities, μ = 0", "width": 460, "height": 300, "xRange": [-5, 5], "yRange": [0, 0.85],
   "curves": [
-    {"fn": "exp(-x*x/(2*0.25))/(0.5*sqrt(2*PI))", "color": "#b04a2f", "label": "σ = 0.5"},
+    {"fn": "exp(-x*x/(2*0.25))/(0.5*sqrt(2*PI))", "color": "#24603a", "label": "σ = 0.5"},
     {"fn": "exp(-x*x/2)/sqrt(2*PI)", "color": "#1f6fb2", "label": "σ = 1"},
     {"fn": "exp(-x*x/8)/(2*sqrt(2*PI))", "color": "#2f8a4a", "label": "σ = 2"}
   ],
-  "annotations": [{"x": 0.6, "y": 0.75, "text": "σ = 0.5", "color": "#b04a2f"}, {"x": 1.2, "y": 0.33, "text": "σ = 1", "color": "#1f6fb2"}, {"x": 2.8, "y": 0.15, "text": "σ = 2", "color": "#2f8a4a"}] }
+  "annotations": [{"x": 0.6, "y": 0.75, "text": "σ = 0.5", "color": "#24603a"}, {"x": 1.2, "y": 0.33, "text": "σ = 1", "color": "#1f6fb2"}, {"x": 2.8, "y": 0.15, "text": "σ = 2", "color": "#2f8a4a"}] }
 ```
 
 ---

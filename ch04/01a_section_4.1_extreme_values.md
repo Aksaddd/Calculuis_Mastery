@@ -23,7 +23,7 @@ Stewart previews two applications you will meet later in the chapter: the shape 
     {"fn": "-0.5*x + sin(x)", "color": "#1f6fb2", "label": "c = −0.5"},
     {"fn": "sin(x)", "color": "#2a8a4a", "label": "c = 0"},
     {"fn": "0.5*x + sin(x)", "color": "#d08a1f", "label": "c = 0.5"},
-    {"fn": "1*x + sin(x)", "color": "#b04a2f", "label": "c = 1"}
+    {"fn": "1*x + sin(x)", "color": "#24603a", "label": "c = 1"}
   ] }
 ```
 

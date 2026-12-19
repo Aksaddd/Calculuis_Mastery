@@ -39,7 +39,7 @@ The three theorems you will reach for, in the forms used here:
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "cos(u)*sin(v)", "y": "sin(u)*sin(v)", "z": "cos(v)", "u": [0, 6.2832], "v": [0.35, 3.1416], "grid": 18, "color": "#9db8dd"},
-    {"x": "cos(u)*sin(v)", "y": "sin(u)*sin(v)", "z": "cos(v)", "u": [0, 6.2832], "v": [0, 0.35], "grid": 8, "color": "#b04a2f"},
+    {"x": "cos(u)*sin(v)", "y": "sin(u)*sin(v)", "z": "cos(v)", "u": [0, 6.2832], "v": [0, 0.35], "grid": 8, "color": "#24603a"},
     {"x": "(1.9 + 0.15*sin(3*u)*v)*cos(u)*sin(v)", "y": "(1.9 + 0.15*sin(3*u)*v)*sin(u)*sin(v)", "z": "(1.9 + 0.15*sin(3*u)*v)*cos(v)", "u": [0, 6.2832], "v": [0, 0.35], "grid": 10, "color": "#d9a441"}
   ],
   "curves3d": [
@@ -134,17 +134,17 @@ Here $\mathbf F = \langle P_1, Q_1, R_1\rangle$ and $\mathbf G = \langle P_2, Q_
   "curves": [
     {"data": [[0.2, 0.08], [1.0, 0.08]], "mode": "line", "color": "#1f6fb2"},
     {"data": [[1.0, 0.11], [0.2, 0.11]], "mode": "line", "color": "#7a8597", "arrow": true},
-    {"fn": "0.08*pow(1.0/x, 1.3)", "domain": [0.2, 1.0], "color": "#b04a2f"},
-    {"data": [[0.2, 0.65], [0.2, 0.98]], "mode": "line", "color": "#b04a2f", "arrow": true},
-    {"fn": "0.98*pow(0.2/x, 1.3)", "domain": [0.2, 1.0], "color": "#b04a2f"},
-    {"data": [[1.0, 0.12], [1.0, 0.08]], "mode": "line", "color": "#b04a2f"}
+    {"fn": "0.08*pow(1.0/x, 1.3)", "domain": [0.2, 1.0], "color": "#24603a"},
+    {"data": [[0.2, 0.65], [0.2, 0.98]], "mode": "line", "color": "#24603a", "arrow": true},
+    {"fn": "0.98*pow(0.2/x, 1.3)", "domain": [0.2, 1.0], "color": "#24603a"},
+    {"data": [[1.0, 0.12], [1.0, 0.08]], "mode": "line", "color": "#24603a"}
   ],
   "points": [
     {"x": 0.2, "y": 0.08, "label": "1"}, {"x": 1.0, "y": 0.08, "label": "2"},
     {"x": 0.2, "y": 0.65, "label": "3"}, {"x": 0.2, "y": 0.98, "label": "4"},
     {"x": 1.0, "y": 0.12, "label": "5"}
   ],
-  "annotations": [{"x": 0.45, "y": 0.5, "text": "C", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.45, "y": 0.5, "text": "C", "color": "#24603a"}] }
 ```
 
 **6.** The figure shows the sequence of events in each cylinder of a four-cylinder internal combustion engine. Each piston moves up and down and is linked by a pivoted arm to a rotating crankshaft. Let $P(t)$ and $V(t)$ be the pressure and volume inside one cylinder at time $t$, where $a \le t \le b$ is the time for one complete cycle; the graph shows how $P$ and $V$ change over a cycle. In summary:

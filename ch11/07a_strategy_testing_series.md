@@ -63,8 +63,8 @@ Why not a comparison test? You could compare with $\sum 1$, but that is longer a
 { "title": "Terms a_n = (n − 1)/(2n + 1) of Example 1", "width": 460, "height": 280,
   "xRange": [0, 21], "yRange": [0, 0.6], "xStep": 2, "yStep": 0.1, "xLabel": "n", "yLabel": "a_n",
   "curves": [{"data": [[1,0],[2,0.2],[3,0.2857],[4,0.3333],[5,0.3636],[6,0.3846],[7,0.4],[8,0.4118],[9,0.4211],[10,0.4286],[11,0.4348],[12,0.44],[13,0.4444],[14,0.4483],[15,0.4516],[16,0.4545],[17,0.4571],[18,0.4595],[19,0.4615],[20,0.4634]], "mode": "scatter", "color": "#1f6fb2"}],
-  "lines": [{"type": "horizontal", "y": 0.5, "color": "#b04a2f", "dash": "4 4"}],
-  "annotations": [{"x": 15, "y": 0.54, "text": "y = 1/2", "color": "#b04a2f"}] }
+  "lines": [{"type": "horizontal", "y": 0.5, "color": "#24603a", "dash": "4 4"}],
+  "annotations": [{"x": 15, "y": 0.54, "text": "y = 1/2", "color": "#24603a"}] }
 ```
 
 ### Example 2 — An algebraic term: compare with a $p$-series

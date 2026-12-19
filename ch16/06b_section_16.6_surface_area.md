@@ -50,7 +50,7 @@ $$|(\Delta u\,\mathbf r_u^*) \times (\Delta v\,\mathbf r_v^*)| = |\mathbf r_u^* 
 { "title": "Figure 14(b) — the parallelogram spanned by Δu r_u* and Δv r_v*", "width": 400, "height": 280,
   "xRange": [-0.3, 3.6], "yRange": [-0.3, 2.4],
   "fills": [{"polygon": [[0,0],[2.4,0.4],[3.2,2.0],[0.8,1.6]], "color": "#e08a2c", "opacity": 0.35}],
-  "arrows": [{"from": [0,0], "to": [2.4,0.4], "color": "#b04a2f", "label": "Δu r_u*"},
+  "arrows": [{"from": [0,0], "to": [2.4,0.4], "color": "#24603a", "label": "Δu r_u*"},
              {"from": [0,0], "to": [0.8,1.6], "color": "#1f6fb2", "label": "Δv r_v*"}],
   "points": [{"x": 0, "y": 0, "label": "Pᵢⱼ"}] }
 ```

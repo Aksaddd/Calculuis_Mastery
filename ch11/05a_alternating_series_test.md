@@ -47,11 +47,11 @@ Track the partial sums on a number line, writing $s_n = b_1 - b_2 + \cdots \pm b
   "xRange": [-0.05, 1.1], "yRange": [-0.6, 7], "xStep": 0.1, "yStep": 1, "xLabel": "", "yLabel": "",
   "arrows": [
     {"from": [0, 6], "to": [1, 6], "color": "#1f6fb2", "label": "b₁"},
-    {"from": [1, 5], "to": [0.5, 5], "color": "#b04a2f", "label": "−b₂"},
+    {"from": [1, 5], "to": [0.5, 5], "color": "#24603a", "label": "−b₂"},
     {"from": [0.5, 4], "to": [0.8333, 4], "color": "#1f6fb2", "label": "+b₃"},
-    {"from": [0.8333, 3], "to": [0.5833, 3], "color": "#b04a2f", "label": "−b₄"},
+    {"from": [0.8333, 3], "to": [0.5833, 3], "color": "#24603a", "label": "−b₄"},
     {"from": [0.5833, 2], "to": [0.7833, 2], "color": "#1f6fb2", "label": "+b₅"},
-    {"from": [0.7833, 1], "to": [0.6167, 1], "color": "#b04a2f", "label": "−b₆"}
+    {"from": [0.7833, 1], "to": [0.6167, 1], "color": "#24603a", "label": "−b₆"}
   ],
   "lines": [{"type": "vertical", "x": 0.6931, "color": "#888", "dash": "4 4"}],
   "points": [

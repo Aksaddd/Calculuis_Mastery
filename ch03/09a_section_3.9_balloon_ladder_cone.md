@@ -227,13 +227,13 @@ The 3D view first, then the vertical cross-section through the axis, which is th
     {"from": [0, 0], "to": [2, 4], "color": "#1f2430", "width": 2},
     {"from": [-2, 4], "to": [2, 4], "color": "#1f2430", "width": 2},
     {"from": [0, 0], "to": [0, 4], "color": "#888", "dash": "4 4"},
-    {"from": [0, 4], "to": [2, 4], "color": "#b04a2f", "width": 2.2},
+    {"from": [0, 4], "to": [2, 4], "color": "#24603a", "width": 2.2},
     {"from": [0, 3], "to": [1.5, 3], "color": "#0b5d8a", "width": 2.2},
     {"from": [2.8, 0], "to": [2.8, 4], "color": "#555"},
     {"from": [-2.4, 0], "to": [-2.4, 3], "color": "#0b5d8a"}
   ],
   "annotations": [
-    {"x": 1, "y": 4.3, "text": "2", "color": "#b04a2f"},
+    {"x": 1, "y": 4.3, "text": "2", "color": "#24603a"},
     {"x": 0.7, "y": 3.25, "text": "r", "color": "#0b5d8a"},
     {"x": 2.95, "y": 2, "text": "4"},
     {"x": -2.75, "y": 1.5, "text": "h", "color": "#0b5d8a"}

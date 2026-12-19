@@ -32,7 +32,7 @@ Why the condition $\mathbf r'(t) \ne \mathbf 0$: a zero vector has no direction,
 { "type": "3d", "title": "Figure 1(a) — the secant vector PQ = r(t+h) − r(t)", "width": 460, "height": 360,
   "box": {"x": [0, 2.5], "y": [0, 3.5], "z": [0, 3]},
   "axesLabels": ["x", "y", "z"],
-  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "0.5 + 0.5*t*t", "t": [0, 2.2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "0.5 + 0.5*t*t", "t": [0, 2.2], "color": "#24603a"}],
   "vectors3d": [
     {"from": [0, 0, 0], "to": [1, 2, 1], "label": "r(t)"},
     {"from": [0, 0, 0], "to": [0.2, 2.8, 2.12], "label": "r(t+h)"},
@@ -45,7 +45,7 @@ Why the condition $\mathbf r'(t) \ne \mathbf 0$: a zero vector has no direction,
 { "type": "3d", "title": "Figure 1(b) — the scaled secant (r(t+h) − r(t))/h and the tangent vector r′(t)", "width": 460, "height": 360,
   "box": {"x": [0, 2.5], "y": [0, 3.5], "z": [0, 3]},
   "axesLabels": ["x", "y", "z"],
-  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "0.5 + 0.5*t*t", "t": [0, 2.2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "0.5 + 0.5*t*t", "t": [0, 2.2], "color": "#24603a"}],
   "vectors3d": [
     {"from": [0, 0, 0], "to": [1, 2, 1], "label": "r(t)"},
     {"from": [1, 2, 1], "to": [0, 3, 2.4], "label": "(r(t+h) − r(t))/h"},
@@ -98,7 +98,7 @@ This is a plane curve. To see its shape, eliminate the parameter: $x = \sqrt t$ 
 ```plot
 { "title": "Figure 2 — r(t) = √t i + (2 − t) j, with r(1) and r′(1)", "width": 420, "height": 340,
   "xRange": [-0.5, 2], "yRange": [-0.5, 2.5], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"param": {"x": "sqrt(t)", "y": "2 - t"}, "t": [0, 3.5], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "sqrt(t)", "y": "2 - t"}, "t": [0, 3.5], "color": "#24603a", "arrow": true}],
   "arrows": [
     {"from": [0, 0], "to": [1, 1], "color": "#1f6fb2", "label": "r(1)"},
     {"from": [1, 1], "to": [1.5, 0], "color": "#2e8b57", "label": "r′(1)"}
@@ -128,7 +128,7 @@ Two remarks. The parameter $t$ in the line's equations is a *new* parameter, unr
   "box": {"x": [-2.5, 2.5], "y": [-1.2, 1.2], "z": [0, 12]},
   "axesLabels": ["x", "y", "z"],
   "curves3d": [
-    {"x": "2*cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.2], "color": "#b04a2f"},
+    {"x": "2*cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.2], "color": "#24603a"},
     {"x": "-2*t", "y": "1", "z": "PI/2 + t", "t": [-1.2, 1.2], "color": "#1f6fb2"}
   ],
   "points3d": [{"at": [0, 1, 1.5708], "label": "(0, 1, π/2)"}] }

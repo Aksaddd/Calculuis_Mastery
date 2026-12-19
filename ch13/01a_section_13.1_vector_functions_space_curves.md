@@ -13,7 +13,7 @@ So far every function in the course has returned a number. Chapter 13 changes th
 ```plot
 { "type": "3d", "title": "Chapter 13 opener — tangent vectors along a helix", "width": 480, "height": 380,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 2.4]},
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t/3", "t": [0, 7], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t/3", "t": [0, 7], "color": "#24603a"}],
   "vectors3d": [
     {"from": [0.540, 0.841, 0.333], "to": [-0.301, 1.381, 0.667], "label": "r′(1)"},
     {"from": [-0.990, 0.141, 1.0], "to": [-1.131, -0.849, 1.333], "label": "r′(3)"},
@@ -113,7 +113,7 @@ Picture a particle whose position at time $t$ is $(f(t), g(t), h(t))$; $C$ is th
 ```plot
 { "type": "3d", "title": "Figure 1 — the tip of r(t) traces C", "width": 480, "height": 380,
   "box": {"x": [0, 2.5], "y": [0, 3.5], "z": [0, 2.5]},
-  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "1 + sin(2*t)", "t": [0, 2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2 - t", "y": "1 + t", "z": "1 + sin(2*t)", "t": [0, 2], "color": "#24603a"}],
   "vectors3d": [{"from": [0, 0, 0], "to": [1, 2, 1.909], "label": "r(t)"}],
   "points3d": [{"at": [1, 2, 1.909], "label": "P(f(t), g(t), h(t))"}, {"at": [0, 3, 0.243], "label": "C"}] }
 ```
@@ -169,7 +169,7 @@ so every point of the curve lies on the circular cylinder $x^2 + y^2 = 1$ (the c
 ```plot
 { "type": "3d", "title": "Figure 2 — the helix r(t) = ⟨cos t, sin t, t⟩", "width": 480, "height": 400,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 13]},
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.57], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.57], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 0], "label": "(1, 0, 0)"}, {"at": [0, 1, 1.5708], "label": "(0, 1, π/2)"}] }
 ```
 
@@ -185,7 +185,7 @@ The corkscrew shape of the helix is the shape of a coiled spring. It is also the
 { "type": "3d", "title": "Figure 3 — two intertwined helices (DNA model)", "width": 440, "height": 400,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 13]},
   "curves3d": [
-    {"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.57], "color": "#b04a2f"},
+    {"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [0, 12.57], "color": "#24603a"},
     {"x": "cos(t + PI)", "y": "sin(t + PI)", "z": "t", "t": [0, 12.57], "color": "#1f6fb2"}
   ] }
 ```
@@ -225,7 +225,7 @@ $$x = 1 + t \qquad y = 3 - 4t \qquad z = -2 + 5t \qquad 0 \le t \le 1$$
 ```plot
 { "type": "3d", "title": "Figure 4 — segment from P(1, 3, −2) to Q(2, −1, 3)", "width": 460, "height": 380,
   "box": {"x": [0, 3], "y": [-2, 4], "z": [-3, 4]},
-  "curves3d": [{"x": "1 + t", "y": "3 - 4*t", "z": "-2 + 5*t", "t": [0, 1], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1 + t", "y": "3 - 4*t", "z": "-2 + 5*t", "t": [0, 1], "color": "#24603a"}],
   "points3d": [{"at": [1, 3, -2], "label": "P(1, 3, −2)"}, {"at": [2, -1, 3], "label": "Q(2, −1, 3)"}] }
 ```
 
@@ -242,7 +242,7 @@ Find a vector function representing the curve of intersection of the cylinder $x
   "box": {"x": [-1.6, 1.6], "y": [-1.6, 1.6], "z": [0, 4]},
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [0, 4], "grid": 24, "color": "#5b8fd1"}],
   "surfaces": [{"fn": "2 - y", "x": [-1.6, 1.6], "y": [-1.6, 1.6], "grid": 10, "color": "#d9a441"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 **Step 1: the shadow.** Projecting $C$ straight down onto the $xy$-plane flattens it onto the cylinder's base circle $x^2 + y^2 = 1$, $z = 0$. That circle has the standard parametrization (Example 2 of Section 10.1)
@@ -268,7 +268,7 @@ Such an equation is called a **parametrization** of $C$. As $t$ increases, $C$ i
 ```plot
 { "type": "3d", "title": "Figure 6 — r(t) = ⟨cos t, sin t, 2 − sin t⟩", "width": 460, "height": 380,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 3.5]},
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2 - sin(t)", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 2], "label": "(1, 0, 2)"}, {"at": [0, 1, 1], "label": "(0, 1, 1)"},
                {"at": [-1, 0, 2], "label": "(−1, 0, 2)"}, {"at": [0, -1, 3], "label": "(0, −1, 3)"}],
   "vectors3d": [{"from": [0.707, 0.707, 1.293], "to": [0.35, 0.94, 1.06]}] }
@@ -291,7 +291,7 @@ called a **toroidal spiral** because it lies on a torus (a doughnut). The readin
 ```plot
 { "type": "3d", "title": "Figure 7 — a toroidal spiral", "width": 480, "height": 380,
   "box": {"x": [-5, 5], "y": [-5, 5], "z": [-3, 3]}, "aspect": "equal",
-  "curves3d": [{"x": "(4 + sin(20*t))*cos(t)", "y": "(4 + sin(20*t))*sin(t)", "z": "cos(20*t)", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "(4 + sin(20*t))*cos(t)", "y": "(4 + sin(20*t))*sin(t)", "z": "cos(20*t)", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 Another striking example is the **trefoil knot**,
@@ -305,7 +305,7 @@ graphed in Figure 8 (the full knot needs $0 \le t \le 4\pi$). Neither curve is r
 ```plot
 { "type": "3d", "title": "Figure 8 — a trefoil knot", "width": 460, "height": 380,
   "box": {"x": [-3, 3], "y": [-3, 3], "z": [-1.5, 1.5]}, "aspect": "equal",
-  "curves3d": [{"x": "(2 + cos(1.5*t))*cos(t)", "y": "(2 + cos(1.5*t))*sin(t)", "z": "sin(1.5*t)", "t": [0, 12.567], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "(2 + cos(1.5*t))*cos(t)", "y": "(2 + cos(1.5*t))*sin(t)", "z": "sin(1.5*t)", "t": [0, 12.567], "color": "#24603a"}] }
 ```
 
 Even a computer picture can mislead: a flat image of a 3D curve suffers from optical illusions (you cannot tell which strand passes in front). Figure 8 is especially guilty, and Exercise 44 has you untangle it. The next example shows the standard remedies.
@@ -332,7 +332,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 ```plot
 { "type": "3d", "title": "Figure 9(a) — twisted cubic ⟨t, t², t³⟩, −2 ≤ t ≤ 2", "width": 440, "height": 380,
   "box": {"x": [-2, 2], "y": [0, 4], "z": [-8, 8]},
-  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 > **Figure 9(b) and (c) — The same curve in a box, from two viewpoints.** In (b) the curve rises from a bottom corner to the top corner nearest the viewer; (c) rotates the box to show the twist from another side.
@@ -340,13 +340,13 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 ```plot
 { "type": "3d", "title": "Figure 9(b) — boxed view", "width": 420, "height": 360,
   "box": {"x": [-2, 2], "y": [0, 4], "z": [-8, 8]}, "view": {"azimuth": 35, "elevation": 20},
-  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Figure 9(c) — rotated view", "width": 420, "height": 360,
   "box": {"x": [-2, 2], "y": [0, 4], "z": [-8, 8]}, "view": {"azimuth": 120, "elevation": 15},
-  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 > **Figure 9(d) — View from directly above.** The projection on the $xy$-plane: the parabola $y = x^2$. In the book the horizontal axis is $y$ (0 to 4) and the vertical axis is $x$ ($-2$ to $2$), so the parabola opens to the right.
@@ -354,7 +354,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 ```plot
 { "title": "Figure 9(d) — projection on the xy-plane (y = x²)", "width": 420, "height": 300,
   "xRange": [0, 4.2], "yRange": [-2.2, 2.2], "xLabel": "y", "yLabel": "x",
-  "curves": [{"param": {"x": "t*t", "y": "t"}, "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves": [{"param": {"x": "t*t", "y": "t"}, "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 > **Figure 9(e) — Projection on the $xz$-plane.** The cubic $z = x^3$, $-2 \le x \le 2$, $z$ from $-8$ to $8$. (The book draws $x$ decreasing from left to right, as seen looking along the positive $y$-axis; here $x$ increases to the right.)
@@ -362,7 +362,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 ```plot
 { "title": "Figure 9(e) — projection on the xz-plane (z = x³)", "width": 420, "height": 300,
   "xRange": [-2.2, 2.2], "yRange": [-8.5, 8.5], "yStep": 4, "xLabel": "x", "yLabel": "z",
-  "curves": [{"fn": "x*x*x", "domain": [-2, 2], "color": "#b04a2f"}] }
+  "curves": [{"fn": "x*x*x", "domain": [-2, 2], "color": "#24603a"}] }
 ```
 
 > **Figure 9(f) — Projection on the $yz$-plane.** The curve $y = t^2$, $z = t^3$: two branches leaving a cusp at the origin, $y$ from 0 to 4, $z$ from $-8$ to $8$.
@@ -370,7 +370,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 ```plot
 { "title": "Figure 9(f) — projection on the yz-plane (z² = y³)", "width": 420, "height": 300,
   "xRange": [0, 4.2], "yRange": [-8.5, 8.5], "yStep": 4, "xLabel": "y", "yLabel": "z",
-  "curves": [{"param": {"x": "t*t", "y": "t*t*t"}, "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves": [{"param": {"x": "t*t", "y": "t*t*t"}, "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 **Remedy 4: draw a surface the curve lies on.** Eliminating $t$ from $x = t$, $y = t^2$ gives $y = x^2$, so the twisted cubic lies on the parabolic cylinder $y = x^2$. Figure 10 shows the cylinder and the curve together: the curve rises from the origin along the cylinder's surface. (This is the same idea we used for the helix on its cylinder in Figure 2.)
@@ -381,7 +381,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
 { "type": "3d", "title": "Figure 10 — twisted cubic on the cylinder y = x²", "width": 460, "height": 380,
   "box": {"x": [-2, 2], "y": [0, 4], "z": [-8, 8]},
   "paramSurfaces": [{"x": "u", "y": "u*u", "z": "v", "u": [-2, 2], "v": [-8, 8], "grid": 20, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 **Remedy 5: intersection of two cylinders.** The curve also lies on the cylinder $z = x^3$ (eliminate $t$ from $x = t$, $z = t^3$). So the twisted cubic is the curve of intersection of the cylinders $y = x^2$ and $z = x^3$ (Figure 11).
@@ -395,7 +395,7 @@ Seeing a parabola from one side and a cubic from another explains the name *twis
     {"x": "u", "y": "u*u", "z": "v", "u": [-2, 2], "v": [-8, 8], "grid": 18, "color": "#5b8fd1"},
     {"x": "u", "y": "v", "z": "u*u*u", "u": [-2, 2], "v": [0, 4], "grid": 18, "color": "#d9a441"}
   ],
-  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "t*t", "z": "t*t*t", "t": [-2, 2], "color": "#24603a"}] }
 ```
 
 The general lesson: **any curve $\langle f(t), g(t), h(t)\rangle$ with $f(t) = t$ is the intersection of the two cylinders $y = g(x)$ and $z = h(x)$**, and its projections onto the coordinate planes are ordinary graphs you already know how to draw.
@@ -411,7 +411,7 @@ Besides the helix in DNA, space curves arise in physics. A positively charged pa
 ```plot
 { "type": "3d", "title": "Figure 12(a) — r(t) = ⟨t − sin t, 1 − cos t, t⟩", "width": 480, "height": 360,
   "box": {"x": [0, 20], "y": [0, 2.5], "z": [0, 20]},
-  "curves3d": [{"x": "t - sin(t)", "y": "1 - cos(t)", "z": "t", "t": [0, 18.85], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t - sin(t)", "y": "1 - cos(t)", "z": "t", "t": [0, 18.85], "color": "#24603a"}] }
 ```
 
 > **Figure 12(b) — Motion of a charged particle, trochoid case.** $\mathbf r(t) = \langle t - \tfrac32\sin t,\ 1 - \tfrac32\cos t,\ t\rangle$. Same box; now the path makes small loops between the arches instead of cusps.
@@ -419,7 +419,7 @@ Besides the helix in DNA, space curves arise in physics. A positively charged pa
 ```plot
 { "type": "3d", "title": "Figure 12(b) — r(t) = ⟨t − (3/2) sin t, 1 − (3/2) cos t, t⟩", "width": 480, "height": 360,
   "box": {"x": [-2, 20], "y": [-1, 3], "z": [0, 20]},
-  "curves3d": [{"x": "t - 1.5*sin(t)", "y": "1 - 1.5*cos(t)", "z": "t", "t": [0, 18.85], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t - 1.5*sin(t)", "y": "1 - 1.5*cos(t)", "z": "t", "t": [0, 18.85], "color": "#24603a"}] }
 ```
 
 > **Note (margin) and Figure 13 — Tube plots.** Some computer algebra systems give a clearer picture of a space curve by drawing a thin tube around it, so you can see which part of the curve passes in front of which. Figure 13 shows the curve of Figure 12(b) drawn this way with Maple's `tubeplot` command: a shaded tube that loops along inside the box. (A shaded tube cannot be drawn with the plotting engine here; the curve itself is the one plotted for Figure 12(b).)

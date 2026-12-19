@@ -235,7 +235,7 @@ and write an expression for the volume of the filled taco.
   "fills": [{"fn": "x^3", "fn2": "3*x - 2", "domain": [-2, 1]}],
   "curves": [
     {"fn": "x^3", "label": "y = x³"},
-    {"fn": "3*x - 2", "color": "#b04a2f", "label": "tangent at P"}
+    {"fn": "3*x - 2", "color": "#24603a", "label": "tangent at P"}
   ],
   "points": [{"x": 1, "y": 1, "label": "P"}, {"x": -2, "y": -8, "label": "Q"}] }
 ```

@@ -24,7 +24,7 @@ where $r$ is the radius of the cylinder, $h$ its height, and $2\pi r$ the distan
 { "type": "3d", "title": "Figure 1 — cylinder of radius 1, height 2", "width": 420, "height": 340,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 2.5]}, "aspect": "equal",
   "paramSurfaces": [{"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [0, 2], "grid": 24, "color": "#7fb6dd"}],
-  "curves3d": [{"x": "1", "y": "0", "z": "t", "t": [0, 2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1", "y": "0", "z": "t", "t": [0, 2], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 1], "label": "cut"}] }
 ```
 
@@ -51,7 +51,7 @@ Here $r$ is the base radius, $l$ the slant height and $\theta$ the angle of the 
 { "type": "3d", "title": "Figure 2 — cone, base radius 1, height 2", "width": 400, "height": 340,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [0, 2.2]}, "aspect": "equal",
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "2 - 2*v", "u": [0, 6.2832], "v": [0, 1], "grid": 24, "color": "#7fb6dd"}],
-  "curves3d": [{"x": "t", "y": "0", "z": "2 - 2*t", "t": [0, 1], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "0", "z": "2 - 2*t", "t": [0, 1], "color": "#24603a"}] }
 ```
 
 ```plot
@@ -95,7 +95,7 @@ Read it this way: the band's area is (circumference at its middle radius) × (sl
   "paramSurfaces": [
     {"x": "v*cos(u)", "y": "v*sin(u)", "z": "4 - 2*v", "u": [0, 6.2832], "v": [1, 2], "grid": 24, "color": "#7fb6dd"},
     {"x": "v*cos(u)", "y": "v*sin(u)", "z": "4 - 2*v", "u": [0, 6.2832], "v": [0, 1], "grid": 12, "color": "#d9e7f2"} ],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "2", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 0, 2], "label": "r₁"}, {"at": [2, 0, 0], "label": "r₂"}] }
 ```
 
@@ -111,7 +111,7 @@ $$2\pi \, \frac{y_{i-1} + y_i}{2}\, |P_{i-1}P_i|$$
 { "title": "Figure 4(b) — inscribed polygon in y = f(x); the segment P₍ᵢ₋₁₎Pᵢ generates one band", "width": 480, "height": 280,
   "xRange": [0, 6.5], "yRange": [0, 3], "xStep": 1, "yStep": 1,
   "curves": [{"fn": "1.6 + 0.6*sin(1.1*x) + 0.03*x*x", "domain": [1, 6], "label": "y = f(x)"},
-             {"data": [[1,2.165],[2,2.098],[3,1.528],[4,1.399],[5,2.307],[6,2.897]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[1,2.165],[2,2.098],[3,1.528],[4,1.399],[5,2.307],[6,2.897]], "mode": "line", "color": "#24603a"}],
   "points": [{"x": 1, "y": 2.165, "label": "P₀"}, {"x": 3, "y": 1.528, "label": "Pᵢ₋₁"}, {"x": 4, "y": 1.399, "label": "Pᵢ"}, {"x": 6, "y": 2.897, "label": "Pₙ"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 6, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 1, "y": 0.2, "text": "a"}, {"x": 6, "y": 0.2, "text": "b"}] }
@@ -121,7 +121,7 @@ $$2\pi \, \frac{y_{i-1} + y_i}{2}\, |P_{i-1}P_i|$$
 { "type": "3d", "title": "Figure 4(a) — the surface of revolution of y = f(x) about the x-axis", "width": 480, "height": 360,
   "box": {"x": [0, 7], "y": [-3, 3], "z": [-3, 3]}, "aspect": "equal", "view": {"azimuth": 20, "elevation": 20},
   "paramSurfaces": [{"x": "u", "y": "(1.6 + 0.6*sin(1.1*u) + 0.03*u*u)*cos(v)", "z": "(1.6 + 0.6*sin(1.1*u) + 0.03*u*u)*sin(v)", "u": [1, 6], "v": [0, 6.2832], "grid": 28, "color": "#e3a3c8"}],
-  "curves3d": [{"x": "t", "y": "0", "z": "1.6 + 0.6*sin(1.1*t) + 0.03*t*t", "t": [1, 6], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "0", "z": "1.6 + 0.6*sin(1.1*t) + 0.03*t*t", "t": [1, 6], "color": "#24603a"}] }
 ```
 
 From the proof of Theorem 8.1.2 (the Mean Value Theorem applied on each subinterval),
@@ -187,7 +187,7 @@ That one sentence handles any axis: rotate about $y = c$ and the radius is $|y -
 { "type": "3d", "title": "Figure 5(a) — about the x-axis: the point (x, y) traces a circle of circumference 2πy", "width": 460, "height": 340,
   "box": {"x": [0, 4], "y": [-2.5, 2.5], "z": [-2.5, 2.5]}, "aspect": "equal", "view": {"azimuth": 20, "elevation": 20},
   "paramSurfaces": [{"x": "u", "y": "(0.6 + 0.1*u*u)*cos(v)", "z": "(0.6 + 0.1*u*u)*sin(v)", "u": [0.5, 4], "v": [0, 6.2832], "grid": 24, "color": "#7fb6dd"}],
-  "curves3d": [{"x": "2", "y": "1.0*cos(t)", "z": "1.0*sin(t)", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2", "y": "1.0*cos(t)", "z": "1.0*sin(t)", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [2, 0, 1], "label": "(x, y)"}] }
 ```
 
@@ -196,7 +196,7 @@ That one sentence handles any axis: rotate about $y = c$ and the radius is $|y -
   "box": {"x": [-2, 2], "y": [-2, 2], "z": [0, 4]}, "aspect": "equal",
   "axesLabels": ["x", "", "y"],
   "paramSurfaces": [{"x": "u*cos(v)", "y": "u*sin(v)", "z": "u*u", "u": [0, 2], "v": [0, 6.2832], "grid": 24, "color": "#7fb6dd"}],
-  "curves3d": [{"x": "1.4*cos(t)", "y": "1.4*sin(t)", "z": "1.96", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1.4*cos(t)", "y": "1.4*sin(t)", "z": "1.96", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1.4, 0, 1.96], "label": "(x, y)"}] }
 ```
 
@@ -271,7 +271,7 @@ The step $\sqrt y\sqrt{1 + 1/(4y)} = \sqrt{y + 1/4} = \tfrac12\sqrt{4y + 1}$ is 
   "box": {"x": [-2.2, 2.2], "y": [-2.2, 2.2], "z": [0, 4.5]}, "aspect": "equal",
   "axesLabels": ["x", "", "y"],
   "paramSurfaces": [{"x": "u*cos(v)", "y": "u*sin(v)", "z": "u*u", "u": [1, 2], "v": [0, 6.2832], "grid": 24, "color": "#7fb6dd"}],
-  "curves3d": [{"x": "t", "y": "0", "z": "t*t", "t": [1, 2], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t", "y": "0", "z": "t*t", "t": [1, 2], "color": "#24603a"}] }
 ```
 
 ### Example 3 — An exponential curve

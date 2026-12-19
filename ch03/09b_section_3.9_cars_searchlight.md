@@ -101,7 +101,7 @@ A man walks along a straight path at a speed of $4$ ft/s. A searchlight is locat
     {"from": [1, 19], "to": [1, 20], "color": "#1f2430"}
   ],
   "curves": [
-    {"param": {"x": "4*sin(t)", "y": "4*cos(t)"}, "t": [0, 0.6435], "color": "#b04a2f", "width": 1.6}
+    {"param": {"x": "4*sin(t)", "y": "4*cos(t)"}, "t": [0, 0.6435], "color": "#24603a", "width": 1.6}
   ],
   "arrows": [
     {"from": [16, 22.5], "to": [21, 22.5], "color": "#c2185b", "label": "4 ft/s", "labelDx": 4, "labelDy": 4}
@@ -113,7 +113,7 @@ A man walks along a straight path at a speed of $4$ ft/s. A searchlight is locat
   "annotations": [
     {"x": -2.5, "y": 10, "text": "20"},
     {"x": 7.5, "y": 21, "text": "x"},
-    {"x": 1.4, "y": 5.6, "text": "θ", "color": "#b04a2f"},
+    {"x": 1.4, "y": 5.6, "text": "θ", "color": "#24603a"},
     {"x": 25, "y": 18.5, "text": "path", "color": "#2e7d32"}
   ]
 }

@@ -54,7 +54,7 @@ as a definite integral over $[0, \pi]$, then evaluate it.
   "curves": [
     {"fn": "(1 - cos(1.2*x))/1.2", "domain": [0, 6.3], "color": "#2e7d32", "label": "a"},
     {"fn": "1.2*cos(1.2*x)", "domain": [0, 6.3], "color": "#1f6fb2", "label": "b"},
-    {"fn": "sin(1.2*x)", "domain": [0, 6.3], "color": "#b04a2f", "label": "c"}] }
+    {"fn": "sin(1.2*x)", "domain": [0, 6.3], "color": "#24603a", "label": "c"}] }
 ```
 
 **8.** Evaluate each:

@@ -95,8 +95,8 @@ A habit worth building: draw the triangle **as soon as** you write the substitut
   "fills": [{"polygon": [[0,0],[2.236,0],[2.236,2]], "color": "#5b8fd1", "opacity": 0.15}],
   "curves": [{"data": [[0,0],[2.236,0],[2.236,2],[0,0]], "mode": "line", "color": "#1f3b63", "width": 2},
              {"data": [[2.086,0],[2.086,0.15],[2.236,0.15]], "mode": "line", "color": "#1f3b63", "width": 1},
-             {"param": {"x": "0.45*cos(t)", "y": "0.45*sin(t)"}, "t": [0, 0.73], "color": "#b04a2f", "width": 1.5}],
-  "annotations": [{"x": 0.62, "y": 0.2, "text": "θ", "color": "#b04a2f"},
+             {"param": {"x": "0.45*cos(t)", "y": "0.45*sin(t)"}, "t": [0, 0.73], "color": "#24603a", "width": 1.5}],
+  "annotations": [{"x": 0.62, "y": 0.2, "text": "θ", "color": "#24603a"},
                   {"x": 0.95, "y": 1.15, "text": "3"},
                   {"x": 2.45, "y": 1.0, "text": "x"},
                   {"x": 1.12, "y": -0.28, "text": "√(9 − x²)"}] }
@@ -172,8 +172,8 @@ Check by differentiating if you have a minute: the quotient rule on $-\sqrt{x^2+
   "fills": [{"polygon": [[0,0],[2,0],[2,1.5]], "color": "#5b8fd1", "opacity": 0.15}],
   "curves": [{"data": [[0,0],[2,0],[2,1.5],[0,0]], "mode": "line", "color": "#1f3b63", "width": 2},
              {"data": [[1.85,0],[1.85,0.15],[2,0.15]], "mode": "line", "color": "#1f3b63", "width": 1},
-             {"param": {"x": "0.45*cos(t)", "y": "0.45*sin(t)"}, "t": [0, 0.6435], "color": "#b04a2f", "width": 1.5}],
-  "annotations": [{"x": 0.62, "y": 0.15, "text": "θ", "color": "#b04a2f"},
+             {"param": {"x": "0.45*cos(t)", "y": "0.45*sin(t)"}, "t": [0, 0.6435], "color": "#24603a", "width": 1.5}],
+  "annotations": [{"x": 0.62, "y": 0.15, "text": "θ", "color": "#24603a"},
                   {"x": 0.75, "y": 1.0, "text": "√(x² + 4)"},
                   {"x": 2.18, "y": 0.75, "text": "x"},
                   {"x": 1.0, "y": -0.25, "text": "2"}] }

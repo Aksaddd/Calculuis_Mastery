@@ -170,7 +170,7 @@ where $C$ is the speed of sound (in meters per second), $T$ is the temperature (
 ```plot
 { "title": "Exercise 37 — Water temperature T (°C) versus time t (min)", "width": 440, "height": 280,
   "xRange": [0, 46], "yRange": [8, 17], "xStep": 5, "yStep": 2, "xLabel": "t (min)", "yLabel": "T",
-  "curves": [{"data": [[0,16.2],[3,15.3],[5,14.8],[8,14.3],[10,14],[13,13.6],[15,13.4],[18,13.2],[20,13],[23,12.8],[25,12.6],[28,12.2],[30,11.9],[33,11.2],[35,10.6],[38,9.8],[40,9.6],[42,9.7],[44,10]], "mode": "line", "color": "#b04a2f", "width": 2}],
+  "curves": [{"data": [[0,16.2],[3,15.3],[5,14.8],[8,14.3],[10,14],[13,13.6],[15,13.4],[18,13.2],[20,13],[23,12.8],[25,12.6],[28,12.2],[30,11.9],[33,11.2],[35,10.6],[38,9.8],[40,9.6],[42,9.7],[44,10]], "mode": "line", "color": "#24603a", "width": 2}],
   "points": [{"x": 20, "y": 13, "style": "filled", "label": "t = 20"}] }
 ```
 

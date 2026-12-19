@@ -72,7 +72,7 @@ In Section 5.1 this was only guessed, and only for an object that always moves f
     {"fn": "0.6*(x-2)*(x-4)", "domain": [2, 4], "color": "#5bb0d9"},
     {"fn": "0.6*(x-2)*(x-4)", "domain": [4, 5], "color": "#e0a030"}
   ],
-  "curves": [{"fn": "0.6*(x-2)*(x-4)", "domain": [0.8, 5.2], "color": "#b04a2f", "width": 2, "label": "v(t)"}],
+  "curves": [{"fn": "0.6*(x-2)*(x-4)", "domain": [0.8, 5.2], "color": "#24603a", "width": 2, "label": "v(t)"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 5, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 1.45, "y": 0.35, "text": "A₁"}, {"x": 3, "y": -0.3, "text": "A₂"}, {"x": 4.6, "y": 0.35, "text": "A₃"},
                   {"x": 1, "y": -0.2, "text": "t₁"}, {"x": 5, "y": -0.2, "text": "t₂"}] }
@@ -121,7 +121,7 @@ $$\int_1^4 |v(t)|\,dt = \frac{44}{6} + \frac{17}{6} = \frac{61}{6} \approx 10.17
 { "title": "Example 6 — v(t) = t² − t − 6 on [1, 4]", "width": 440, "height": 280,
   "xRange": [0.5, 4.5], "yRange": [-7, 7], "xStep": 0.5, "yStep": 2, "xLabel": "t", "yLabel": "v",
   "fills": [{"fn": "x*x - x - 6", "domain": [1, 3], "color": "#5bb0d9"}, {"fn": "x*x - x - 6", "domain": [3, 4], "color": "#e0a030"}],
-  "curves": [{"fn": "x*x - x - 6", "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "x*x - x - 6", "color": "#24603a", "width": 2}],
   "points": [{"x": 3, "y": 0, "label": "t = 3"}],
   "annotations": [{"x": 2, "y": -2.5, "text": "area 44/6 (moving left)"}, {"x": 3.6, "y": 1.6, "text": "17/6"}] }
 ```
@@ -135,8 +135,8 @@ Figure 4 shows the power consumption $P$ (in megawatts) of San Francisco over on
 ```plot
 { "title": "Figure 4 — P(t) at the midpoints t = 1, 3, …, 23 (MW)", "width": 480, "height": 300,
   "xRange": [0, 24], "yRange": [0, 900], "xStep": 3, "yStep": 200, "xLabel": "t (h)", "yLabel": "P (MW)",
-  "curves": [{"data": [[1,440],[3,400],[5,420],[7,620],[9,790],[11,840],[13,850],[15,840],[17,810],[19,690],[21,670],[23,550]], "mode": "line", "color": "#b04a2f", "width": 2},
-             {"data": [[1,440],[3,400],[5,420],[7,620],[9,790],[11,840],[13,850],[15,840],[17,810],[19,690],[21,670],[23,550]], "mode": "scatter", "color": "#b04a2f"}] }
+  "curves": [{"data": [[1,440],[3,400],[5,420],[7,620],[9,790],[11,840],[13,850],[15,840],[17,810],[19,690],[21,670],[23,550]], "mode": "line", "color": "#24603a", "width": 2},
+             {"data": [[1,440],[3,400],[5,420],[7,620],[9,790],[11,840],[13,850],[15,840],[17,810],[19,690],[21,670],[23,550]], "mode": "scatter", "color": "#24603a"}] }
 ```
 
 *Solution.* Power is the rate at which energy is used: $P(t) = E'(t)$, where $E(t)$ is the energy consumed from midnight up to time $t$. By the Net Change Theorem,

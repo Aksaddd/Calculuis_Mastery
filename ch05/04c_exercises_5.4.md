@@ -127,7 +127,7 @@
 
 ```plot
 { "title": "Exercise 45 — y = x + x² − x⁴", "width": 420, "height": 280, "xRange": [-1.5, 1.8], "yRange": [-1.5, 1.5], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x + x*x - x^4", "color": "#b04a2f", "width": 2}] }
+  "curves": [{"fn": "x + x*x - x^4", "color": "#24603a", "width": 2}] }
 ```
 
 **46.** `[GRAPH]` Do the same as in Exercise 45 for the curve $y = 2x + 3x^4 - 2x^6$.
@@ -139,7 +139,7 @@
 ```plot
 { "title": "Exercise 47 — region left of x = 2y − y²", "width": 360, "height": 320, "xRange": [-0.3, 1.5], "yRange": [-0.2, 2.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[0,0],[0.36,0.2],[0.64,0.4],[0.84,0.6],[0.96,0.8],[1,1],[0.96,1.2],[0.84,1.4],[0.64,1.6],[0.36,1.8],[0,2]], "color": "#e0a030"}],
-  "curves": [{"param": {"x": "2*t - t*t", "y": "t"}, "t": [0, 2], "color": "#b04a2f", "width": 2}],
+  "curves": [{"param": {"x": "2*t - t*t", "y": "t"}, "t": [0, 2], "color": "#24603a", "width": 2}],
   "annotations": [{"x": 1.1, "y": 1.6, "text": "x = 2y − y²"}] }
 ```
 
@@ -150,7 +150,7 @@
 ```plot
 { "title": "Exercise 48 — between y = ⁴√x, y = 1 and the y-axis", "width": 360, "height": 300, "xRange": [-0.1, 1.3], "yRange": [-0.1, 1.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "1", "fn2": "x^0.25", "domain": [0, 1], "color": "#e0a030"}],
-  "curves": [{"fn": "x^0.25", "domain": [0, 1.3], "color": "#b04a2f", "width": 2, "label": "y = ⁴√x"}, {"fn": "1", "color": "#1f6fb2"}],
+  "curves": [{"fn": "x^0.25", "domain": [0, 1.3], "color": "#24603a", "width": 2, "label": "y = ⁴√x"}, {"fn": "1", "color": "#1f6fb2"}],
   "annotations": [{"x": 0.6, "y": 1.1, "text": "y = 1"}] }
 ```
 
@@ -231,7 +231,7 @@
 ```plot
 { "title": "Exercise 66 — rate of change of volume r(t) (sketch of the shape)", "width": 440, "height": 280,
   "xRange": [0, 4.3], "yRange": [-1200, 2300], "xStep": 1, "yStep": 1000, "xLabel": "t (days)", "yLabel": "r (L/day)",
-  "curves": [{"data": [[0,1500],[0.5,1760],[1,1950],[1.5,1850],[2,1300],[2.5,500],[3,-250],[3.5,-750],[4,-1000]], "mode": "line", "color": "#b04a2f", "width": 2}] }
+  "curves": [{"data": [[0,1500],[0.5,1760],[1,1950],[1.5,1850],[2,1300],[2.5,500],[3,-250],[3.5,-750],[4,-1000]], "mode": "line", "color": "#24603a", "width": 2}] }
 ```
 
 **67.** A **Lorenz curve** $y = L(x)$ summarizes how a country's income is shared among households. It lives on $[0, 1]$, runs from $(0, 0)$ to $(1, 1)$, and is continuous, increasing and concave upward. It is built by ranking households by income: the point $(a/100,\ b/100)$ lies on the curve when the poorest $a\%$ of households receive at most $b\%$ of total income. Perfect equality (the poorest $a\%$ always get exactly $a\%$) corresponds to the line $y = x$. The area between the Lorenz curve and $y = x$ therefore measures how far the distribution is from equality, and the **coefficient of inequality** is defined as that area divided by the area under $y = x$.
@@ -241,7 +241,7 @@
 ```plot
 { "title": "Exercise 67 — a Lorenz curve below y = x", "width": 340, "height": 320, "xRange": [-0.05, 1.15], "yRange": [-0.05, 1.15], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "x", "fn2": "5*x*x/12 + 7*x/12", "domain": [0, 1], "color": "#5bb0d9"}],
-  "curves": [{"fn": "x", "domain": [0, 1], "color": "#1f6fb2", "label": "y = x"}, {"fn": "5*x*x/12 + 7*x/12", "domain": [0, 1], "color": "#b04a2f", "width": 2, "label": "y = L(x)"}],
+  "curves": [{"fn": "x", "domain": [0, 1], "color": "#1f6fb2", "label": "y = x"}, {"fn": "5*x*x/12 + 7*x/12", "domain": [0, 1], "color": "#24603a", "width": 2, "label": "y = L(x)"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
 
@@ -272,7 +272,7 @@ What percentage of total income goes to the poorest 50% of households? Find the 
 
 ```plot
 { "title": "Exercise 68 — Endeavour velocity data", "width": 440, "height": 280, "xRange": [0, 130], "yRange": [0, 4500], "xStep": 25, "yStep": 1000, "xLabel": "t (s)", "yLabel": "v (ft/s)",
-  "curves": [{"data": [[0,0],[10,185],[15,319],[20,447],[32,742],[59,1325],[62,1445],[125,4151]], "mode": "scatter", "color": "#b04a2f"}] }
+  "curves": [{"data": [[0,0],[10,185],[15,319],[20,447],[32,742],[59,1325],[62,1445],[125,4151]], "mode": "scatter", "color": "#24603a"}] }
 ```
 
 ---

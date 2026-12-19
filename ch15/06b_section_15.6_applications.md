@@ -151,7 +151,7 @@ $$E = \{(x, y, z) \mid -1 \le y \le 1,\; y^2 \le x \le 1,\; 0 \le z \le x\}.$$
 ```plot
 { "title": "Figure 14 (projection) — D: y² ≤ x ≤ 1", "width": 400, "height": 320, "xRange": [-0.3, 1.5], "yRange": [-1.4, 1.4],
   "curves": [{"param": {"x": "t*t", "y": "t"}, "t": [-1.2, 1.2], "label": "x = y²"}],
-  "lines": [{"type": "vertical", "x": 1, "color": "#b04a2f"}],
+  "lines": [{"type": "vertical", "x": 1, "color": "#24603a"}],
   "fills": [{"fn": "sqrt(x)", "fn2": "-sqrt(x)", "domain": [0, 1]}],
   "annotations": [{"x": 1.05, "y": 1.2, "text": "x = 1"}, {"x": 0.6, "y": 0.1, "text": "D"}] }
 ```

@@ -87,7 +87,7 @@ For checking your graphs: the general solutions are $y = \dfrac{(x-1)e^x + C}{x^
 { "title": "Exercise 21 — y = ((x − 1)eˣ + C)/x²", "width": 460, "height": 320, "xRange": [-3, 3], "yRange": [-6, 6],
   "xStep": 1, "yStep": 2,
   "curves": [
-    {"piecewise": [{"fn": "((x-1)*exp(x) + 2)/(x*x)", "domain": [-3, -0.05]}, {"fn": "((x-1)*exp(x) + 2)/(x*x)", "domain": [0.05, 3]}], "color": "#b04a2f", "label": "C = 2"},
+    {"piecewise": [{"fn": "((x-1)*exp(x) + 2)/(x*x)", "domain": [-3, -0.05]}, {"fn": "((x-1)*exp(x) + 2)/(x*x)", "domain": [0.05, 3]}], "color": "#24603a", "label": "C = 2"},
     {"piecewise": [{"fn": "((x-1)*exp(x) + 1)/(x*x)", "domain": [-3, -0.002]}, {"fn": "((x-1)*exp(x) + 1)/(x*x)", "domain": [0.002, 3]}], "color": "#3c9a4a", "label": "C = 1"},
     {"piecewise": [{"fn": "((x-1)*exp(x))/(x*x)", "domain": [-3, -0.05]}, {"fn": "((x-1)*exp(x))/(x*x)", "domain": [0.05, 3]}], "color": "#2f7ab0", "label": "C = 0"},
     {"piecewise": [{"fn": "((x-1)*exp(x) - 2)/(x*x)", "domain": [-3, -0.05]}, {"fn": "((x-1)*exp(x) - 2)/(x*x)", "domain": [0.05, 3]}], "color": "#5a3fb0", "label": "C = −2"}
@@ -100,7 +100,7 @@ For checking your graphs: the general solutions are $y = \dfrac{(x-1)e^x + C}{x^
 { "title": "Exercise 22 — y = 1 + Ce^(−sin x)", "width": 460, "height": 300, "xRange": [-6.2832, 6.2832], "yRange": [-2, 4],
   "xStep": 1.5708, "yStep": 1,
   "curves": [
-    {"fn": "1 + exp(-sin(x))", "color": "#b04a2f", "label": "C = 1"},
+    {"fn": "1 + exp(-sin(x))", "color": "#24603a", "label": "C = 1"},
     {"fn": "1 + 0.5*exp(-sin(x))", "color": "#d07a2f"},
     {"fn": "1", "color": "#333333", "label": "C = 0"},
     {"fn": "1 - 0.5*exp(-sin(x))", "color": "#2f7ab0"},

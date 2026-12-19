@@ -51,7 +51,7 @@ The ratio $a_n/b_n = 2^n/(2^n - 1)$ starts at $2$ and drops quickly to $1$:
 { "title": "Illustration — the ratio aₙ/bₙ = 2ⁿ/(2ⁿ − 1) in Example 3", "width": 460, "height": 280,
   "xRange": [0, 11], "yRange": [0, 2.2], "xStep": 1, "yStep": 0.5, "xLabel": "n", "yLabel": "aₙ / bₙ",
   "curves": [
-    {"data": [[1,2],[2,1.3333],[3,1.1429],[4,1.0667],[5,1.0323],[6,1.0159],[7,1.0079],[8,1.0039],[9,1.002],[10,1.001]], "mode": "scatter", "color": "#b04a2f"}
+    {"data": [[1,2],[2,1.3333],[3,1.1429],[4,1.0667],[5,1.0323],[6,1.0159],[7,1.0079],[8,1.0039],[9,1.002],[10,1.001]], "mode": "scatter", "color": "#24603a"}
   ],
   "lines": [{"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 8, "y": 1.2, "text": "c = 1", "color": "#555"}] }
@@ -81,7 +81,7 @@ Since $\sum b_n = 2\sum 1/n^{1/2}$ is divergent ($p$-series with $p = \tfrac12 <
 { "title": "Illustration — the ratio aₙ/bₙ in Example 4 tends to 1", "width": 460, "height": 280,
   "xRange": [0, 16], "yRange": [0, 2], "xStep": 1, "yStep": 0.5, "xLabel": "n", "yLabel": "aₙ / bₙ",
   "curves": [
-    {"data": [[1,1.0206],[2,1.6275],[3,1.4848],[4,1.3717],[5,1.299],[6,1.2496],[7,1.2141],[8,1.1874],[9,1.1666],[10,1.15],[11,1.1363],[12,1.125],[13,1.1154],[14,1.1071],[15,1.1]], "mode": "scatter", "color": "#b04a2f"}
+    {"data": [[1,1.0206],[2,1.6275],[3,1.4848],[4,1.3717],[5,1.299],[6,1.2496],[7,1.2141],[8,1.1874],[9,1.1666],[10,1.15],[11,1.1363],[12,1.125],[13,1.1154],[14,1.1071],[15,1.1]], "mode": "scatter", "color": "#24603a"}
   ],
   "lines": [{"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}] }
 ```
@@ -145,7 +145,7 @@ with error less than $0.00005$. $\blacksquare$
 { "title": "Illustration — partial sums of Σ 1/(n³ + 1), n = 1…10", "width": 460, "height": 280,
   "xRange": [0, 11], "yRange": [0.4, 0.72], "xStep": 1, "yStep": 0.05, "xLabel": "n", "yLabel": "sₙ",
   "curves": [
-    {"data": [[1,0.5],[2,0.6111],[3,0.6468],[4,0.6622],[5,0.6701],[6,0.6748],[7,0.6777],[8,0.6796],[9,0.681],[10,0.682]], "mode": "scatter", "color": "#b04a2f"}
+    {"data": [[1,0.5],[2,0.6111],[3,0.6468],[4,0.6622],[5,0.6701],[6,0.6748],[7,0.6777],[8,0.6796],[9,0.681],[10,0.682]], "mode": "scatter", "color": "#24603a"}
   ],
   "lines": [{"type": "horizontal", "y": 0.6864538, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 3, "y": 0.70, "text": "s ≈ 0.68645", "color": "#555"}] }

@@ -84,13 +84,13 @@ Two things to notice. First, the system for $A, B, C$ is **triangular** — the 
   "xRange": [-3, 3], "yRange": [-5, 8], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "-x*x/2 - x/2 - 0.75", "color": "#1f6fb2", "width": 2.4, "label": "yp"},
-    {"fn": "-x*x/2 - x/2 - 0.75 + 2*exp(x)", "color": "#b04a2f", "label": "yp + 2f"},
+    {"fn": "-x*x/2 - x/2 - 0.75 + 2*exp(x)", "color": "#24603a", "label": "yp + 2f"},
     {"fn": "-x*x/2 - x/2 - 0.75 + 3*exp(-2*x)", "color": "#2e8b57", "label": "yp + 3g"},
     {"fn": "-x*x/2 - x/2 - 0.75 + 2*exp(x) + 3*exp(-2*x)", "color": "#8a5cb8", "label": "yp + 2f + 3g"}
   ],
   "annotations": [
     {"x": -2.2, "y": -3.6, "text": "yp", "color": "#1f6fb2"},
-    {"x": 1.9, "y": 6.3, "text": "yp + 2f", "color": "#b04a2f"},
+    {"x": 1.9, "y": 6.3, "text": "yp + 2f", "color": "#24603a"},
     {"x": -1.45, "y": 6.3, "text": "yp + 3g", "color": "#2e8b57"},
     {"x": 0.35, "y": 7.3, "text": "yp + 2f + 3g", "color": "#8a5cb8"}
   ] }
@@ -122,13 +122,13 @@ Shortcut worth seeing: substituting $Ae^{kx}$ into $ay'' + by' + cy$ always give
   "xRange": [-4, 2], "yRange": [-2, 4], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "exp(3*x)/13", "color": "#1f6fb2", "width": 2.4, "label": "yp"},
-    {"fn": "exp(3*x)/13 + cos(2*x)", "color": "#b04a2f", "label": "yp + f"},
+    {"fn": "exp(3*x)/13 + cos(2*x)", "color": "#24603a", "label": "yp + f"},
     {"fn": "exp(3*x)/13 + sin(2*x)", "color": "#2e8b57", "label": "yp + g"},
     {"fn": "exp(3*x)/13 + cos(2*x) + sin(2*x)", "color": "#8a5cb8", "label": "yp + f + g"}
   ],
   "annotations": [
     {"x": 1.25, "y": 0.6, "text": "yp", "color": "#1f6fb2"},
-    {"x": -3.3, "y": -1.3, "text": "yp + f", "color": "#b04a2f"},
+    {"x": -3.3, "y": -1.3, "text": "yp + f", "color": "#24603a"},
     {"x": -2.0, "y": 1.3, "text": "yp + g", "color": "#2e8b57"},
     {"x": -3.6, "y": 1.7, "text": "yp + f + g", "color": "#8a5cb8"}
   ] }
@@ -217,13 +217,13 @@ Note that the letters for the second trial ($C$, $D$) differ from the first ($A$
   "xRange": [-4, 1], "yRange": [-2, 5], "xStep": 1, "yStep": 1,
   "curves": [
     {"fn": "-(x/3 + 2/9)*exp(x) - cos(2*x)/8", "color": "#1f6fb2", "width": 2.4, "label": "yp"},
-    {"fn": "-(x/3 + 2/9)*exp(x) - cos(2*x)/8 + exp(2*x)", "color": "#b04a2f", "label": "yp + f"},
+    {"fn": "-(x/3 + 2/9)*exp(x) - cos(2*x)/8 + exp(2*x)", "color": "#24603a", "label": "yp + f"},
     {"fn": "-(x/3 + 2/9)*exp(x) - cos(2*x)/8 + exp(-2*x)", "color": "#2e8b57", "domain": [-0.85, 1], "label": "yp + g"},
     {"fn": "-(x/3 + 2/9)*exp(x) - cos(2*x)/8 + 2*exp(2*x) + exp(-2*x)", "color": "#8a5cb8", "domain": [-0.85, 1], "label": "yp + 2f + g"}
   ],
   "annotations": [
     {"x": -3.3, "y": -0.5, "text": "yp", "color": "#1f6fb2"},
-    {"x": -3.3, "y": 0.6, "text": "yp + f", "color": "#b04a2f"},
+    {"x": -3.3, "y": 0.6, "text": "yp + f", "color": "#24603a"},
     {"x": -0.3, "y": 1.6, "text": "yp + g", "color": "#2e8b57"},
     {"x": -1.3, "y": 4.6, "text": "yp + 2f + g", "color": "#8a5cb8"}
   ] }

@@ -19,12 +19,12 @@ Here $x, y$ are the horizontal and vertical Cartesian coordinates of $P$, $r \ge
 ```plot
 { "title": "Figure 1 — P(r, θ) = P(x, y)", "width": 420, "height": 320, "xRange": [-0.4, 3.2], "yRange": [-0.4, 2.4],
   "xLabel": "x", "yLabel": "y",
-  "curves": [{"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.588], "color": "#b04a2f"}],
+  "curves": [{"param": {"x": "0.6*cos(t)", "y": "0.6*sin(t)"}, "t": [0, 0.588], "color": "#24603a"}],
   "arrows": [{"from": [0, 0], "to": [2.5, 1.66], "color": "#1f6fb2"}],
   "lines": [],
   "fills": [{"polygon": [[0,0],[2.5,0],[2.5,1.66]], "opacity": 0.08}],
   "points": [{"x": 2.5, "y": 1.66, "label": "P(r, θ) = P(x, y)"}, {"x": 0, "y": 0, "label": "O"}],
-  "annotations": [{"x": 1.05, "y": 1.0, "text": "r", "color": "#1f6fb2"}, {"x": 0.75, "y": 0.2, "text": "θ", "color": "#b04a2f"},
+  "annotations": [{"x": 1.05, "y": 1.0, "text": "r", "color": "#1f6fb2"}, {"x": 0.75, "y": 0.2, "text": "θ", "color": "#24603a"},
                   {"x": 1.25, "y": -0.2, "text": "x"}, {"x": 2.65, "y": 0.83, "text": "y"}] }
 ```
 
@@ -44,7 +44,7 @@ A point $P$ in space is given the triple $(r, \theta, z)$: $(r, \theta)$ are the
   "curves3d": [
     {"x": "1.8*t", "y": "1.8*t", "z": "0", "t": [0, 1], "color": "#1f6fb2"},
     {"x": "1.8", "y": "1.8", "z": "2.2*t", "t": [0, 1], "color": "#7a8597"},
-    {"x": "0.8*cos(t)", "y": "0.8*sin(t)", "z": "0", "t": [0, 0.785], "color": "#b04a2f"}],
+    {"x": "0.8*cos(t)", "y": "0.8*sin(t)", "z": "0", "t": [0, 0.785], "color": "#24603a"}],
   "points3d": [{"at": [1.8, 1.8, 2.2], "label": "P(r, θ, z)"}, {"at": [1.8, 1.8, 0], "label": "(r, θ, 0)"}] }
 ```
 
@@ -83,7 +83,7 @@ The quadrant check matters here: $(3, -3)$ is in the fourth quadrant, so $\theta
   "curves3d": [
     {"x": "-1*t", "y": "1.732*t", "z": "0", "t": [0, 1], "color": "#1f6fb2"},
     {"x": "-1", "y": "1.732", "z": "t", "t": [0, 1], "color": "#7a8597"},
-    {"x": "0.6*cos(t)", "y": "0.6*sin(t)", "z": "0", "t": [0, 2.094], "color": "#b04a2f"}],
+    {"x": "0.6*cos(t)", "y": "0.6*sin(t)", "z": "0", "t": [0, 2.094], "color": "#24603a"}],
   "points3d": [{"at": [-1, 1.732, 1], "label": "(2, 2π/3, 1)"}] }
 ```
 

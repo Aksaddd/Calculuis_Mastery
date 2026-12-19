@@ -48,8 +48,8 @@ One way to picture such a function is an **arrow diagram**: the domain is drawn 
   "curves": [{"data": [[6,0.5],[10.8,0.5]], "mode": "line", "color": "#000", "width": 1.5}],
   "points": [{"x": 1.5, "y": 3, "label": "(x, y)"}, {"x": 2.6, "y": 1.2, "label": "(a, b)"},
              {"x": 9.6, "y": 0.5, "label": "f(x, y)"}, {"x": 7.6, "y": 0.5, "label": "f(a, b)"}, {"x": 6.4, "y": 0.5, "style": "open", "label": "0"}],
-  "arrows": [{"from": [1.7, 3.05], "to": [9.5, 0.65], "color": "#b04a2f", "label": "f"},
-             {"from": [2.8, 1.15], "to": [7.5, 0.6], "color": "#b04a2f", "label": "f"}],
+  "arrows": [{"from": [1.7, 3.05], "to": [9.5, 0.65], "color": "#24603a", "label": "f"},
+             {"from": [2.8, 1.15], "to": [7.5, 0.6], "color": "#24603a", "label": "f"}],
   "annotations": [{"x": 0.6, "y": 0.4, "text": "D"}, {"x": 10.6, "y": 0.1, "text": "z"}] }
 ```
 
@@ -76,9 +76,9 @@ The inequality $x + y + 1 \ge 0$ rewrites as $y \ge -x - 1$: the points on or ab
   "xRange": [-4, 4], "yRange": [-4, 4],
   "fills": [{"fn": "-x-1", "fn2": "4", "domain": [-4, 4]}],
   "curves": [{"fn": "-x-1", "color": "#1f6fb2", "label": "x + y + 1 = 0"}],
-  "lines": [{"type": "vertical", "x": 1, "color": "#b04a2f", "dash": "6 4"}],
+  "lines": [{"type": "vertical", "x": 1, "color": "#24603a", "dash": "6 4"}],
   "points": [{"x": -1, "y": 0, "label": "−1"}, {"x": 0, "y": -1, "label": "−1"}],
-  "annotations": [{"x": 1.2, "y": 3.5, "text": "x = 1 (excluded)", "color": "#b04a2f"}] }
+  "annotations": [{"x": 1.2, "y": 3.5, "text": "x = 1 (excluded)", "color": "#24603a"}] }
 ```
 
 (b) $f(3, 2) = 3 \ln(2^2 - 3) = 3 \ln 1 = 0$. The logarithm requires a positive argument: $y^2 - x > 0$, that is, $x < y^2$. So
@@ -226,7 +226,7 @@ The graph of a one-variable function is a curve $y = f(x)$ in the plane; the gra
                {"x": "3.4", "y": "0.8 + 2.6*t", "z": "0", "t": [0, 1], "color": "#7a8597"},
                {"x": "3.4 - 2.6*t", "y": "3.4", "z": "0", "t": [0, 1], "color": "#7a8597"},
                {"x": "0.8", "y": "3.4 - 2.6*t", "z": "0", "t": [0, 1], "color": "#7a8597"},
-               {"x": "2.2", "y": "2.4", "z": "t*(2.4 + 0.5*sin(2.64) + 0.4*cos(2.64))", "t": [0, 1], "color": "#b04a2f"}],
+               {"x": "2.2", "y": "2.4", "z": "t*(2.4 + 0.5*sin(2.64) + 0.4*cos(2.64))", "t": [0, 1], "color": "#24603a"}],
   "points3d": [{"at": [2.2, 2.4, 0], "label": "(x, y, 0)"}, {"at": [2.2, 2.4, 2.448], "label": "(x, y, f(x, y))"}, {"at": [1, 1, 0], "label": "D"}] }
 ```
 

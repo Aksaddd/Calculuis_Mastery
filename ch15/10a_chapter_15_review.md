@@ -370,7 +370,7 @@ $$\int_{-2}^{2} \int_0^{\sqrt{4 - y^2}} \int_{-\sqrt{4 - x^2 - y^2}}^{\sqrt{4 - 
 { "title": "Exercise 41 — y = 1 − x² and y = eˣ", "width": 420, "height": 280,
   "xRange": [-1.5, 1], "yRange": [-0.5, 2], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "1 - x*x", "fn2": "exp(x)", "domain": [-0.7146, 0]}],
-  "curves": [{"fn": "1 - x*x", "label": "y = 1 − x²"}, {"fn": "exp(x)", "color": "#b04a2f", "label": "y = eˣ"}],
+  "curves": [{"fn": "1 - x*x", "label": "y = 1 − x²"}, {"fn": "exp(x)", "color": "#24603a", "label": "y = eˣ"}],
   "points": [{"x": 0, "y": 1}, {"x": -0.7146, "y": 0.4894}] }
 ```
 

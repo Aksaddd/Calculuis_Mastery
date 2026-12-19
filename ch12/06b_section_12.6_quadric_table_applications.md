@@ -143,7 +143,7 @@ and for $k < 1$ there is no trace, so the bowl opens toward increasing $y$. In t
 { "type": "3d", "title": "Figure 11 — y − 1 = (x − 3)² + 2z²", "width": 480, "height": 380,
   "box": {"x": [0, 6], "y": [0, 6], "z": [-2, 2]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "3 + v*cos(u)", "y": "1 + v*v", "z": "0.7071*v*sin(u)", "u": [0, 6.2832], "v": [0, 2.2], "grid": 22, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "3 + t", "y": "1 + t*t", "z": "0", "t": [-2.2, 2.2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "3 + t", "y": "1 + t*t", "z": "0", "t": [-2.2, 2.2], "color": "#24603a"}],
   "points3d": [{"at": [3, 1, 0], "label": "(3, 1, 0)"}] }
 ```
 
@@ -182,7 +182,7 @@ Quadric surfaces are everywhere once you look for them.
     {"x": "cos(4.7124) - t*sin(4.7124)", "y": "sin(4.7124) + t*cos(4.7124)", "z": "t", "t": [-2, 2], "color": "#1f6fb2"},
     {"x": "cos(5.236) - t*sin(5.236)", "y": "sin(5.236) + t*cos(5.236)", "z": "t", "t": [-2, 2], "color": "#1f6fb2"},
     {"x": "cos(5.7596) - t*sin(5.7596)", "y": "sin(5.7596) + t*cos(5.7596)", "z": "t", "t": [-2, 2], "color": "#1f6fb2"},
-    {"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}] }
+    {"x": "cos(t)", "y": "sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 You can check that each of those lines lies on the surface: with $x = \cos\alpha - t\sin\alpha$ and $y = \sin\alpha + t\cos\alpha$ (here $\alpha$ is the fixed angle that picks the line and $t$ is the parameter along it, which is also the height $z$),

@@ -104,7 +104,7 @@ $$\frac{d^2P}{dt^2} = k^2P\left(1 - \frac{P}{K}\right)\left(1 - \frac{2P}{K}\rig
     {"fn": "10/(1 + 9*exp(-1*x))", "color": "#1f6fb2", "label": "P0 = 1, k = 1"},
     {"fn": "10/(1 + 9*exp(-0.5*x))", "color": "#2f8f5b", "label": "P0 = 1, k = 0.5"},
     {"fn": "10/(1 + 1.5*exp(-1*x))", "color": "#7a4fb2", "label": "P0 = 4, k = 1"},
-    {"fn": "10/(1 - (3/13)*exp(-1*x))", "color": "#b04a2f", "label": "P0 = 13, k = 1"}
+    {"fn": "10/(1 - (3/13)*exp(-1*x))", "color": "#24603a", "label": "P0 = 13, k = 1"}
   ],
   "lines": [{"type": "horizontal", "y": 10, "color": "#888", "dash": "4 4"}] }
 ```

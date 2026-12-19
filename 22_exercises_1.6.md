@@ -46,7 +46,7 @@
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "0.6*x + 0.08*x*x*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "0.6*x + 0.08*x*x*x", "color": "#24603a", "width": 2.2}
   ],
   "caption": "Strictly increasing everywhere — passes the HLT, so one-to-one."
 }
@@ -62,7 +62,7 @@
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "2.2 * exp(-x*x/2.5)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "2.2 * exp(-x*x/2.5)", "color": "#24603a", "width": 2.2}
   ],
   "caption": "Up then down — a horizontal line near the peak hits twice, so NOT one-to-one."
 }
@@ -78,7 +78,7 @@
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(1.8*x) + 0.15*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "sin(1.8*x) + 0.15*x", "color": "#24603a", "width": 2.2}
   ],
   "caption": "Multiple peaks and troughs — many horizontal lines cross repeatedly, so NOT one-to-one."
 }
@@ -94,7 +94,7 @@
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x + sin(x)/4", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x + sin(x)/4", "color": "#24603a", "width": 2.2}
   ],
   "caption": "Still monotonically increasing despite a slight change of concavity — one-to-one."
 }

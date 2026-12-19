@@ -178,7 +178,7 @@
 ```plot
 { "title": "Exercise 56 — y = x² e^(−x) (for checking estimates)", "width": 400, "height": 260,
   "xRange": [-1, 8], "yRange": [-0.2, 1], "xStep": 1, "yStep": 0.2,
-  "curves": [{"fn": "x*x*exp(-x)", "color": "#b04a2f"}] }
+  "curves": [{"fn": "x*x*exp(-x)", "color": "#24603a"}] }
 ```
 
 **57–58.** `[GRAPH]` (a) From a graph of $f$, roughly estimate the intervals of concavity and the inflection points. (b) Improve the estimates using a graph of $f''$.
@@ -204,7 +204,7 @@
 ```plot
 { "title": "Exercise 61 — yeast population (shape reconstruction)", "width": 420, "height": 280,
   "xRange": [0, 18], "yRange": [0, 700], "xStep": 2, "yStep": 100, "xLabel": "t (hours)",
-  "curves": [{"fn": "660/(1 + 25*exp(-0.55*x))", "domain": [0, 18], "color": "#b04a2f"}] }
+  "curves": [{"fn": "660/(1 + 25*exp(-0.55*x))", "domain": [0, 18], "color": "#24603a"}] }
 ```
 
 **62.** Let $f(t)$ be the temperature where you live at time $t$, and suppose that at $t = 3$ you already feel uncomfortably hot. How do you feel about each data set? (a) $f'(3) = 2$, $f''(3) = 4$ (b) $f'(3) = 2$, $f''(3) = -4$ (c) $f'(3) = -2$, $f''(3) = 4$ (d) $f'(3) = -2$, $f''(3) = -4$
@@ -218,7 +218,7 @@
 ```plot
 { "title": "Exercise 65 — S(t) = 0.01 t⁴ e^(−0.07t)", "width": 420, "height": 280,
   "xRange": [0, 200], "yRange": [0, 1300], "xStep": 25, "yStep": 200, "xLabel": "t (min)",
-  "curves": [{"fn": "0.01*x^4*exp(-0.07*x)", "color": "#b04a2f"}] }
+  "curves": [{"fn": "0.01*x^4*exp(-0.07*x)", "color": "#24603a"}] }
 ```
 
 **66.** The bell-shaped curves $y = \dfrac{1}{\sigma\sqrt{2\pi}}\,e^{-(x-\mu)^2/(2\sigma^2)}$ are the *normal density functions* of probability and statistics, with *mean* $\mu$ and *standard deviation* $\sigma > 0$. Drop the constant factor and take $\mu = 0$, so study $f(x) = e^{-x^2/(2\sigma^2)}$. (a) Find the asymptote, the maximum value, and the inflection points of $f$. (b) What role does $\sigma$ play in the shape? (c) `[GRAPH]` Graph four members of the family on the same screen.
@@ -245,7 +245,7 @@
 ```plot
 { "title": "Exercise 70 — y = e^(−x) sin x between ±e^(−x)", "width": 440, "height": 280,
   "xRange": [-0.5, 10], "yRange": [-1, 1.2], "xStep": 1, "yStep": 0.5,
-  "curves": [{"fn": "exp(-x)*sin(x)", "color": "#b04a2f"}, {"fn": "exp(-x)", "color": "#888"}, {"fn": "-exp(-x)", "color": "#888"}] }
+  "curves": [{"fn": "exp(-x)*sin(x)", "color": "#24603a"}, {"fn": "exp(-x)", "color": "#888"}, {"fn": "-exp(-x)", "color": "#888"}] }
 ```
 
 ## Proofs (Exercises 71–83)
@@ -291,7 +291,7 @@ $$f(x) = x^4\sin\frac1x, \qquad g(x) = x^4\left(2 + \sin\frac1x\right), \qquad h
 ```plot
 { "title": "Exercise 83 — x⁴ sin(1/x) between ±x⁴ (zoomed)", "width": 440, "height": 280,
   "xRange": [-0.3, 0.3], "yRange": [-0.009, 0.009], "xStep": 0.1, "yStep": 0.003,
-  "curves": [{"fn": "x^4*sin(1/x)", "domain": [-0.3, -0.002], "color": "#b04a2f"}, {"fn": "x^4*sin(1/x)", "domain": [0.002, 0.3], "color": "#b04a2f"},
+  "curves": [{"fn": "x^4*sin(1/x)", "domain": [-0.3, -0.002], "color": "#24603a"}, {"fn": "x^4*sin(1/x)", "domain": [0.002, 0.3], "color": "#24603a"},
              {"fn": "x^4", "color": "#888"}, {"fn": "-(x^4)", "color": "#888"}] }
 ```
 

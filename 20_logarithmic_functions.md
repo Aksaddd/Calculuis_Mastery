@@ -50,12 +50,12 @@ $$\text{range of } \log_a = \text{domain of } a^x = \mathbb{R}$$
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "x",                   "color": "#888",    "width": 1.4, "dash": "5 4"},
-    {"fn": "pow(2, x)",           "color": "#b04a2f", "width": 2.2},
+    {"fn": "pow(2, x)",           "color": "#24603a", "width": 2.2},
     {"fn": "log(x) / log(2)",     "domain": [0.05, 5], "color": "#2867b2", "width": 2.2}
   ],
   "annotations": [
     {"x": 4.6, "y": 4.6, "text": "y = x",      "color": "#666",    "anchor": "end"},
-    {"x": 2.0, "y": 4.4, "text": "y = 2ˣ",     "color": "#b04a2f"},
+    {"x": 2.0, "y": 4.4, "text": "y = 2ˣ",     "color": "#24603a"},
     {"x": 4.6, "y": 2.4, "text": "y = log₂ x", "color": "#2867b2", "anchor": "end"}
   ],
   "points": [
@@ -77,13 +77,13 @@ $$\text{range of } \log_a = \text{domain of } a^x = \mathbb{R}$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log(x) / log(2)",  "domain": [0.05, 8], "color": "#b04a2f", "width": 1.8},
+    {"fn": "log(x) / log(2)",  "domain": [0.05, 8], "color": "#24603a", "width": 1.8},
     {"fn": "log(x) / log(3)",  "domain": [0.05, 8], "color": "#c87d3b", "width": 1.8},
     {"fn": "log(x) / log(5)",  "domain": [0.05, 8], "color": "#5a8f3a", "width": 1.8},
     {"fn": "log(x) / log(10)", "domain": [0.05, 8], "color": "#2867b2", "width": 1.8}
   ],
   "annotations": [
-    {"x": 7.5, "y": 2.95, "text": "log₂ x",  "color": "#b04a2f", "anchor": "end"},
+    {"x": 7.5, "y": 2.95, "text": "log₂ x",  "color": "#24603a", "anchor": "end"},
     {"x": 7.5, "y": 1.85, "text": "log₃ x",  "color": "#c87d3b", "anchor": "end"},
     {"x": 7.5, "y": 1.30, "text": "log₅ x",  "color": "#5a8f3a", "anchor": "end"},
     {"x": 7.5, "y": 0.95, "text": "log₁₀ x", "color": "#2867b2", "anchor": "end"}
@@ -257,12 +257,12 @@ $$\log_8 5 = \frac{\ln 5}{\ln 8} \approx \frac{1.609438}{2.079442} \approx 0.773
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "x",      "color": "#888",    "width": 1.4, "dash": "5 4"},
-    {"fn": "exp(x)", "color": "#b04a2f", "width": 2.2},
+    {"fn": "exp(x)", "color": "#24603a", "width": 2.2},
     {"fn": "log(x)", "domain": [0.02, 5], "color": "#2867b2", "width": 2.2}
   ],
   "annotations": [
     {"x": 4.6, "y": 4.6, "text": "y = x",    "color": "#666",    "anchor": "end"},
-    {"x": 1.7, "y": 4.4, "text": "y = eˣ",   "color": "#b04a2f"},
+    {"x": 1.7, "y": 4.4, "text": "y = eˣ",   "color": "#24603a"},
     {"x": 4.6, "y": 1.9, "text": "y = ln x", "color": "#2867b2", "anchor": "end"}
   ],
   "points": [
@@ -294,7 +294,7 @@ In common with all other logarithmic functions with base greater than 1, the nat
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log(x)", "domain": [0.04, 6], "color": "#b04a2f", "width": 2.2}
+    {"fn": "log(x)", "domain": [0.04, 6], "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": 0, "color": "#888", "dash": "5 4"}
@@ -313,7 +313,7 @@ In common with all other logarithmic functions with base greater than 1, the nat
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log(x - 2)", "domain": [2.04, 8], "color": "#b04a2f", "width": 2.2}
+    {"fn": "log(x - 2)", "domain": [2.04, 8], "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": 2, "color": "#888", "dash": "5 4"}
@@ -332,7 +332,7 @@ In common with all other logarithmic functions with base greater than 1, the nat
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log(x - 2) - 1", "domain": [2.04, 8], "color": "#b04a2f", "width": 2.2}
+    {"fn": "log(x - 2) - 1", "domain": [2.04, 8], "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": 2, "color": "#888", "dash": "5 4"}
@@ -369,11 +369,11 @@ Although $\ln x$ is an increasing function, it grows **very slowly** when $x > 1
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(x)", "domain": [0, 5],    "color": "#b04a2f", "width": 2.2},
+    {"fn": "sqrt(x)", "domain": [0, 5],    "color": "#24603a", "width": 2.2},
     {"fn": "log(x)",  "domain": [0.04, 5], "color": "#2867b2", "width": 2.2}
   ],
   "annotations": [
-    {"x": 4.7, "y": 2.4, "text": "√x",    "color": "#b04a2f", "anchor": "end"},
+    {"x": 4.7, "y": 2.4, "text": "√x",    "color": "#24603a", "anchor": "end"},
     {"x": 4.7, "y": 1.7, "text": "ln x",  "color": "#2867b2", "anchor": "end"}
   ]
 }
@@ -389,11 +389,11 @@ Although $\ln x$ is an increasing function, it grows **very slowly** when $x > 1
   "xStep": 100, "yStep": 5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(x)", "domain": [0, 1000],    "color": "#b04a2f", "width": 2.2},
+    {"fn": "sqrt(x)", "domain": [0, 1000],    "color": "#24603a", "width": 2.2},
     {"fn": "log(x)",  "domain": [0.04, 1000], "color": "#2867b2", "width": 2.2}
   ],
   "annotations": [
-    {"x": 950, "y": 30, "text": "√x",   "color": "#b04a2f", "anchor": "end"},
+    {"x": 950, "y": 30, "text": "√x",   "color": "#24603a", "anchor": "end"},
     {"x": 950, "y": 8,  "text": "ln x", "color": "#2867b2", "anchor": "end"}
   ]
 }

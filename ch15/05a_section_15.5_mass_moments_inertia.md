@@ -42,11 +42,11 @@ $$m \approx \sum_{i=1}^{k}\sum_{j=1}^{l} \rho(x_{ij}^*, y_{ij}^*)\,\Delta A$$
 ```plot
 { "title": "Figure 2 — subrectangles Rij and a sample point", "width": 440, "height": 300, "xRange": [0, 6], "yRange": [0, 4], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "2 + 1.3*sqrt(max(0, 1 - ((x-3)/2)^2))", "fn2": "2 - 1.3*sqrt(max(0, 1 - ((x-3)/2)^2))", "domain": [1, 5]},
-            {"polygon": [[3.5, 2.5], [4, 2.5], [4, 3], [3.5, 3]], "color": "#b04a2f", "opacity": 0.35}],
+            {"polygon": [[3.5, 2.5], [4, 2.5], [4, 3], [3.5, 3]], "color": "#24603a", "opacity": 0.35}],
   "curves": [{"fn": "2 + 1.3*sqrt(max(0, 1 - ((x-3)/2)^2))", "domain": [1, 5], "color": "#1f6fb2"},
              {"fn": "2 - 1.3*sqrt(max(0, 1 - ((x-3)/2)^2))", "domain": [1, 5], "color": "#1f6fb2"}],
   "points": [{"x": 3.8, "y": 2.7, "label": "(xij*, yij*)"}],
-  "annotations": [{"x": 4.4, "y": 3.3, "text": "Rij", "color": "#b04a2f"}] }
+  "annotations": [{"x": 4.4, "y": 3.3, "text": "Rij", "color": "#24603a"}] }
 ```
 
 Refining the grid turns the approximation into an equality:
@@ -76,7 +76,7 @@ Charge is spread over the triangular region $D$ of Figure 3 with density $\sigma
   "fills": [{"polygon": [[0, 1], [1, 0], [1, 1]]}],
   "curves": [{"fn": "1 - x", "domain": [-0.1, 1.2], "label": "y = 1 − x"}, {"fn": "1", "domain": [-0.1, 1.3], "color": "#555"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}],
-  "annotations": [{"x": 0.75, "y": 0.75, "text": "D"}, {"x": 0.15, "y": 1.1, "text": "y = 1"}, {"x": 0.25, "y": 0.45, "text": "y = 1 − x", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.75, "y": 0.75, "text": "D"}, {"x": 0.15, "y": 1.1, "text": "y = 1"}, {"x": 0.25, "y": 0.45, "text": "y = 1 − x", "color": "#24603a"}] }
 ```
 
 *Solution.* Read the region as type I: for each $x$ between $0$ and $1$, $y$ runs from the slanted line $y = 1 - x$ up to $y = 1$. By Equation 2,
@@ -131,8 +131,8 @@ Find the mass and center of mass of the triangular lamina with vertices $(0, 0)$
 { "title": "Figure 5 — triangle with density 1 + 3x + y", "width": 360, "height": 380, "xRange": [-0.2, 1.4], "yRange": [-0.2, 2.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"polygon": [[0, 0], [1, 0], [0, 2]]}],
   "curves": [{"fn": "2 - 2*x", "domain": [0, 1], "label": "y = 2 − 2x"}],
-  "points": [{"x": 0, "y": 2, "label": "(0, 2)"}, {"x": 1, "y": 0, "label": "(1, 0)"}, {"x": 0.375, "y": 0.6875, "label": "(3/8, 11/16)", "color": "#b04a2f"}],
-  "annotations": [{"x": 0.75, "y": 1.0, "text": "y = 2 − 2x", "color": "#b04a2f"}, {"x": 0.15, "y": 0.25, "text": "D"}] }
+  "points": [{"x": 0, "y": 2, "label": "(0, 2)"}, {"x": 1, "y": 0, "label": "(1, 0)"}, {"x": 0.375, "y": 0.6875, "label": "(3/8, 11/16)", "color": "#24603a"}],
+  "annotations": [{"x": 0.75, "y": 1.0, "text": "y = 2 − 2x", "color": "#24603a"}, {"x": 0.15, "y": 0.25, "text": "D"}] }
 ```
 
 *Solution.* The upper edge joins $(1,0)$ and $(0,2)$, so it is $y = 2 - 2x$; the region is $0 \le x \le 1$, $0 \le y \le 2 - 2x$.
@@ -179,7 +179,7 @@ A semicircular lamina has density at each point proportional to the distance fro
 { "title": "Figure 6 — upper half of x² + y² = a² (a = 1)", "width": 440, "height": 280, "xRange": [-1.3, 1.3], "yRange": [-0.2, 1.3], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "sqrt(max(0, 1 - x*x))", "domain": [-1, 1]}],
   "curves": [{"fn": "sqrt(max(0, 1 - x*x))", "domain": [-1, 1], "label": "x² + y² = a²"}],
-  "points": [{"x": 0, "y": 0.4775, "label": "(0, 3a/(2π))", "color": "#b04a2f"}, {"x": -1, "y": 0, "label": "−a"}, {"x": 1, "y": 0, "label": "a"}],
+  "points": [{"x": 0, "y": 0.4775, "label": "(0, 3a/(2π))", "color": "#24603a"}, {"x": -1, "y": 0, "label": "−a"}, {"x": 1, "y": 0, "label": "a"}],
   "annotations": [{"x": 0.45, "y": 0.2, "text": "D"}] }
 ```
 

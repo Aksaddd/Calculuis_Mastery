@@ -106,7 +106,7 @@ Reminder of the tools (all from Unit 1): $x = r\cos\theta$, $y = r\sin\theta$, $
   "box": {"x": [-1.2, 1.2], "y": [-1.2, 1.2], "z": [-1.2, 1.2]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "cos(u)*sin(v)", "y": "sin(u)*sin(v)", "z": "cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 22, "color": "#5b8fd1", "opacity": 0.3},
-    {"x": "0.5 + 0.5*cos(u)", "y": "0.5*sin(u)", "z": "v", "u": [0, 6.2832], "v": [-1.1, 1.1], "grid": 22, "color": "#b04a2f", "opacity": 0.7}] }
+    {"x": "0.5 + 0.5*cos(u)", "y": "0.5*sin(u)", "z": "v", "u": [0, 6.2832], "v": [-1.1, 1.1], "grid": 22, "color": "#24603a", "opacity": 0.7}] }
 ```
 
 **25.** Find the mass and center of mass of the solid $S$ bounded by the paraboloid $z = 4x^2 + 4y^2$ and the plane $z = a$ $(a > 0)$, if $S$ has constant density $K$.
@@ -159,7 +159,7 @@ Stewart closes the section with a project on the solid common to three circular 
   "box": {"x": [-1.3, 1.3], "y": [-1.3, 1.3], "z": [-1.3, 1.3]}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "cos(u)", "y": "sin(u)", "z": "v", "u": [0, 6.2832], "v": [-1.2, 1.2], "grid": 20, "color": "#5b8fd1", "opacity": 0.3},
-    {"x": "cos(u)", "y": "v", "z": "sin(u)", "u": [0, 6.2832], "v": [-1.2, 1.2], "grid": 20, "color": "#b04a2f", "opacity": 0.3},
+    {"x": "cos(u)", "y": "v", "z": "sin(u)", "u": [0, 6.2832], "v": [-1.2, 1.2], "grid": 20, "color": "#24603a", "opacity": 0.3},
     {"x": "v", "y": "cos(u)", "z": "sin(u)", "u": [0, 6.2832], "v": [-1.2, 1.2], "grid": 20, "color": "#7fb069", "opacity": 0.3}] }
 ```
 

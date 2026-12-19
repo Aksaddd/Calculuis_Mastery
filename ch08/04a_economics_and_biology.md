@@ -133,7 +133,7 @@ $$2\pi r_i\,\Delta r, \qquad \Delta r = r_i - r_{i-1},$$
     {"param": {"x": "0.65*cos(t)", "y": "0.65*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"},
     {"param": {"x": "0.55*cos(t)", "y": "0.55*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"}
   ],
-  "arrows": [{"from": [0, 0], "to": [0.46, 0.46], "color": "#b04a2f", "label": "rᵢ"}],
+  "arrows": [{"from": [0, 0], "to": [0.46, 0.46], "color": "#24603a", "label": "rᵢ"}],
   "annotations": [{"x": 0.6, "y": -0.05, "text": "Δr"}] }
 ```
 

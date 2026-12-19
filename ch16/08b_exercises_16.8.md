@@ -22,7 +22,7 @@ $$\iint_H \operatorname{curl}\mathbf{F}\cdot d\mathbf{S} = \iint_P \operatorname
   "box": {"x": [-2.2, 2.2], "y": [-2.2, 2.2], "z": [0, 4.2]},
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "2*sin(v)*cos(u)", "y": "2*sin(v)*sin(u)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0, 1.5708], "grid": 20, "color": "#f2b880"}],
-  "curves3d": [{"x": "2*cos(t)", "y": "2*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2*cos(t)", "y": "2*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [-1.6, -1.6, 1.2], "label": "H"}, {"at": [0, 0, 4], "label": "4"}] }
 ```
 
@@ -31,7 +31,7 @@ $$\iint_H \operatorname{curl}\mathbf{F}\cdot d\mathbf{S} = \iint_P \operatorname
   "box": {"x": [-2.2, 2.2], "y": [-2.2, 2.2], "z": [0, 4.2]},
   "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "v*cos(u)", "y": "v*sin(u)", "z": "4 - v*v", "u": [0, 6.2832], "v": [0, 2], "grid": 20, "color": "#b5d98a"}],
-  "curves3d": [{"x": "2*cos(t)", "y": "2*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2*cos(t)", "y": "2*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [-1.0, -1.0, 2.6], "label": "P"}] }
 ```
 

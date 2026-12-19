@@ -47,10 +47,10 @@ Here $f(x_i^*) - g(x_i^*)$ is the height of a rectangle (top minus bottom), $\De
   "xRange": [0, 5.5], "yRange": [0, 4.6], "xStep": 1, "yStep": 1,
   "fills": [
     {"fn": "4 - 0.2*(x-3)^2", "fn2": "0.25*x + 0.5", "domain": [1, 5], "opacity": 0.12},
-    {"polygon": [[1,0.875],[2,0.875],[2,3.55],[1,3.55]], "color": "#b04a2f", "opacity": 0.25},
-    {"polygon": [[2,1.125],[3,1.125],[3,3.95],[2,3.95]], "color": "#b04a2f", "opacity": 0.25},
-    {"polygon": [[3,1.375],[4,1.375],[4,3.95],[3,3.95]], "color": "#b04a2f", "opacity": 0.25},
-    {"polygon": [[4,1.625],[5,1.625],[5,3.55],[4,3.55]], "color": "#b04a2f", "opacity": 0.25}
+    {"polygon": [[1,0.875],[2,0.875],[2,3.55],[1,3.55]], "color": "#24603a", "opacity": 0.25},
+    {"polygon": [[2,1.125],[3,1.125],[3,3.95],[2,3.95]], "color": "#24603a", "opacity": 0.25},
+    {"polygon": [[3,1.375],[4,1.375],[4,3.95],[3,3.95]], "color": "#24603a", "opacity": 0.25},
+    {"polygon": [[4,1.625],[5,1.625],[5,3.55],[4,3.55]], "color": "#24603a", "opacity": 0.25}
   ],
   "curves": [
     {"fn": "4 - 0.2*(x-3)^2", "domain": [0.5, 5.3], "label": "y = f(x)"},
@@ -246,7 +246,7 @@ Geometrically (for $f \ge 0$): some rectangle with base $[a, b]$ and height $f(c
 { "title": "Exercise 32 — R₁ (below y = x²) and R₂ (above it), b = 1.5", "width": 440, "height": 320,
   "xRange": [-0.2, 2], "yRange": [-0.2, 2.6], "xStep": 0.5, "yStep": 0.5,
   "fills": [
-    {"fn": "x*x", "domain": [0, 1.5], "color": "#b04a2f", "opacity": 0.25},
+    {"fn": "x*x", "domain": [0, 1.5], "color": "#24603a", "opacity": 0.25},
     {"fn": "2.25", "fn2": "x*x", "domain": [0, 1.5], "color": "#5b8fd1", "opacity": 0.25}
   ],
   "curves": [{"fn": "x*x", "domain": [0, 1.6], "label": "y = x²"}],

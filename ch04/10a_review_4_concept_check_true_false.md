@@ -62,7 +62,7 @@ where $a, b$ are the endpoints, $f(b) - f(a)$ is the total change in $f$, $b - a
 { "title": "MVT — y = x³ − x on [0, 2]", "width": 460, "height": 300, "xRange": [-0.5, 2.5], "yRange": [-1.5, 7],
   "curves": [{"fn": "x^3 - x", "domain": [-0.3, 2.2]},
              {"fn": "3*x", "domain": [0, 2], "color": "#888"},
-             {"fn": "3*x - 3.079", "domain": [0.4, 2.2], "color": "#b04a2f"}],
+             {"fn": "3*x - 3.079", "domain": [0.4, 2.2], "color": "#24603a"}],
   "points": [{"x": 0, "y": 0, "label": "A"}, {"x": 2, "y": 6, "label": "B"},
              {"x": 1.155, "y": 0.385, "label": "P (c ≈ 1.155)"}] }
 ```
@@ -131,7 +131,7 @@ where $f(x_n)$ is the value of the function and $f'(x_n)$ the slope of the tange
 
 ```plot
 { "title": "Newton's method — y = x² − 2, x₁ = 2", "width": 460, "height": 300, "xRange": [0, 2.5], "yRange": [-2.5, 4],
-  "curves": [{"fn": "x^2 - 2"}, {"fn": "4*x - 6", "domain": [1.2, 2.4], "color": "#b04a2f"}],
+  "curves": [{"fn": "x^2 - 2"}, {"fn": "4*x - 6", "domain": [1.2, 2.4], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": 2, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 2, "y": 2, "label": "(x₁, f(x₁))"}, {"x": 1.5, "y": 0, "label": "x₂ = 1.5"},
              {"x": 1.4142, "y": 0, "style": "open", "label": "√2"}] }

@@ -56,7 +56,7 @@ The graph of a function $f$ is shown in Figure 6.
     {
       "fn": "3 * exp(-pow(x - 1, 2)) - 2.3 * exp(-pow((x - 4)/0.9, 2)) + 4 * exp(-pow((x - 7)/0.7, 2))",
       "domain": [0, 7],
-      "color": "#b04a2f", "width": 2.2
+      "color": "#24603a", "width": 2.2
     }
   ],
   "points": [
@@ -106,7 +106,7 @@ Sketch the graph and find the domain and range of each function:
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "2*x - 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "2*x - 1", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": -1, "style": "filled", "label": "(0, −1)", "labelDx": 8, "labelDy": 14},
@@ -130,7 +130,7 @@ $$\{y \mid y \geq 0\} = [0, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 0, "style": "filled", "label": "(0, 0)", "labelDx": 8, "labelDy": 14},
@@ -201,7 +201,7 @@ This is the exponential model fit to the data. The function $f$ is called a **ma
         [1980, 4450], [1990, 5280], [2000, 6080]
       ],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]
@@ -229,7 +229,7 @@ This is the exponential model fit to the data. The function $f$ is called a **ma
         [1980, 4450], [1990, 5280], [2000, 6080]
       ],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ],
@@ -282,7 +282,7 @@ When you turn on a hot-water faucet, the temperature $T$ of the water depends on
   "curves": [
     {
       "fn": "20 + 30 / (1 + exp(-3*(x - 2))) * (1 - 1 / (1 + exp(-2*(x - 10))))",
-      "color": "#b04a2f", "width": 2.2
+      "color": "#24603a", "width": 2.2
     }
   ],
   "caption": "Stylized: room-temp start, sharp rise as hot-tank water arrives, plateau, then decline as tank empties."

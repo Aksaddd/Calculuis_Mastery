@@ -114,7 +114,7 @@ Figure 2 uses the field to sketch solutions starting from $P(0) = 100$, $P(0) = 
   "curves": [
     {"fn": "1000/(1 + 9*exp(-0.08*x))", "color": "#1f6fb2", "width": 2, "label": "P(0) = 100"},
     {"fn": "1000/(1 + 1.5*exp(-0.08*x))", "color": "#2f8f5b", "width": 2, "label": "P(0) = 400"},
-    {"fn": "1000/(1 - 0.230769*exp(-0.08*x))", "color": "#b04a2f", "width": 2, "label": "P(0) = 1300"}
+    {"fn": "1000/(1 - 0.230769*exp(-0.08*x))", "color": "#24603a", "width": 2, "label": "P(0) = 1300"}
   ],
   "lines": [{"type": "horizontal", "y": 1000, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 27.47, "y": 500, "label": "inflection (P = 500)"}] }
@@ -217,9 +217,9 @@ So the population reaches $900$ at $t \approx 55$. As a check, Figure 3 graphs $
 { "title": "Figure 3 — P = 1000/(1 + 9e^(−0.08t)) meets P = 900", "width": 480, "height": 310,
   "xRange": [0, 80], "yRange": [0, 1000], "xStep": 20, "yStep": 200, "xLabel": "t", "yLabel": "P",
   "curves": [{"fn": "1000/(1 + 9*exp(-0.08*x))", "color": "#1f6fb2", "width": 2}],
-  "lines": [{"type": "horizontal", "y": 900, "color": "#b04a2f", "dash": "5 4"}],
+  "lines": [{"type": "horizontal", "y": 900, "color": "#24603a", "dash": "5 4"}],
   "points": [{"x": 54.93, "y": 900, "label": "t ≈ 54.9"}, {"x": 0, "y": 100, "label": "P(0) = 100"}],
-  "annotations": [{"x": 6, "y": 930, "text": "P = 900", "color": "#b04a2f"}, {"x": 30, "y": 420, "text": "P = 1000/(1 + 9e^(−0.08t))", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 6, "y": 930, "text": "P = 900", "color": "#24603a"}, {"x": 30, "y": 420, "text": "P = 1000/(1 + 9e^(−0.08t))", "color": "#1f6fb2"}] }
 ```
 
 ---

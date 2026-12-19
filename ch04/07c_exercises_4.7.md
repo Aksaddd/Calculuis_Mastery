@@ -177,7 +177,7 @@ $$S = 6sh - \tfrac32 s^2\cot\theta + \left(\tfrac{3\sqrt3}{2}s^2\right)\csc\thet
   "fills": [{"polygon": [[2,0],[1.879,0.684],[1.532,1.286],[1,1.732],[0.347,1.97],[-0.347,1.97],[-1,1.732],[-1.532,1.286],[-1.879,0.684],[-2,0],[-1.879,-0.684],[-1.532,-1.286],[-1,-1.732],[-0.347,-1.97],[0.347,-1.97],[1,-1.732],[1.532,-1.286],[1.879,-0.684]], "color": "#5b8fd1", "opacity": 0.25}],
   "curves": [{"param": {"x": "2*cos(t)", "y": "2*sin(t)"}, "t": [0, 6.2832]},
              {"data": [[-2,0],[2,0]], "mode": "line", "color": "#555"},
-             {"data": [[-2,0],[1,1.732]], "mode": "line", "color": "#b04a2f"},
+             {"data": [[-2,0],[1,1.732]], "mode": "line", "color": "#24603a"},
              {"param": {"x": "2*cos(t)", "y": "2*sin(t)"}, "t": [0, 1.047], "color": "#2f9e44", "width": 3}],
   "points": [{"x": -2, "y": 0, "label": "A"}, {"x": 2, "y": 0, "label": "C"}, {"x": 1, "y": 1.732, "label": "B"}],
   "annotations": [{"x": -1.4, "y": 0.18, "text": "θ"}, {"x": -1, "y": -0.25, "text": "2"}, {"x": 1, "y": -0.25, "text": "2"}] }
@@ -267,7 +267,7 @@ where $\theta_1$ (angle of incidence) and $\theta_2$ (angle of refraction) are m
 { "title": "Exercise 63 — Refraction at the surface", "width": 380, "height": 300,
   "xRange": [-0.5, 4.5], "yRange": [-2.5, 2.5], "xStep": 1, "yStep": 1,
   "fills": [{"polygon": [[-0.5,0],[4.5,0],[4.5,-2.5],[-0.5,-2.5]], "color": "#5b8fd1", "opacity": 0.2}],
-  "curves": [{"data": [[0,2],[2.5,0],[3.6,-2]], "mode": "line", "color": "#b04a2f"}],
+  "curves": [{"data": [[0,2],[2.5,0],[3.6,-2]], "mode": "line", "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": 0, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 2.5, "color": "#888", "dash": "4 4"}, {"type": "horizontal", "y": 0, "color": "#333"}],
   "points": [{"x": 0, "y": 2, "label": "A"}, {"x": 2.5, "y": 0, "label": "C"}, {"x": 3.6, "y": -2, "label": "B"}],
   "annotations": [{"x": 0.35, "y": 1.4, "text": "θ₁"}, {"x": 2.8, "y": -0.9, "text": "θ₂"}, {"x": 4, "y": 0.3, "text": "air"}, {"x": 4, "y": -0.4, "text": "water"}] }
@@ -279,7 +279,7 @@ where $\theta_1$ (angle of incidence) and $\theta_2$ (angle of refraction) are m
 { "title": "Exercise 64 — Rope from P down to R and up to S", "width": 400, "height": 260,
   "xRange": [-0.5, 6.5], "yRange": [-0.5, 3.5], "xStep": 1, "yStep": 1,
   "curves": [{"data": [[0,0],[0,2.2]], "mode": "line", "width": 3}, {"data": [[6,0],[6,3]], "mode": "line", "width": 3},
-             {"data": [[0,2.2],[2.54,0],[6,3]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[0,2.2],[2.54,0],[6,3]], "mode": "line", "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#333"}],
   "points": [{"x": 0, "y": 2.2, "label": "P"}, {"x": 0, "y": 0, "label": "Q"}, {"x": 2.54, "y": 0, "label": "R"},
              {"x": 6, "y": 3, "label": "S"}, {"x": 6, "y": 0, "label": "T"}],
@@ -309,7 +309,7 @@ where $\theta_1$ (angle of incidence) and $\theta_2$ (angle of refraction) are m
 { "title": "Exercise 68 — Gutter cross-section", "width": 400, "height": 220,
   "xRange": [-12, 22], "yRange": [-1, 11], "xStep": 10, "yStep": 5,
   "fills": [{"polygon": [[-5,8.66],[0,0],[10,0],[15,8.66]], "opacity": 0.2}],
-  "curves": [{"data": [[-5,8.66],[0,0],[10,0],[15,8.66]], "mode": "line", "width": 3, "color": "#b04a2f"}],
+  "curves": [{"data": [[-5,8.66],[0,0],[10,0],[15,8.66]], "mode": "line", "width": 3, "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#999", "dash": "4 4"}],
   "annotations": [{"x": 5, "y": -0.7, "text": "10 cm"}, {"x": -4, "y": 4, "text": "10 cm"}, {"x": 14, "y": 4, "text": "10 cm"}, {"x": -1.3, "y": 1.2, "text": "θ"}, {"x": 11.3, "y": 1.2, "text": "θ"}] }
 ```
@@ -320,7 +320,7 @@ where $\theta_1$ (angle of incidence) and $\theta_2$ (angle of refraction) are m
 { "title": "Exercise 69 — Choose P on AB to maximize θ", "width": 360, "height": 280,
   "xRange": [-1, 6], "yRange": [-0.7, 3.8], "xStep": 1, "yStep": 1,
   "curves": [{"data": [[0,0],[0,3]], "mode": "line"}, {"data": [[0,3],[2,3]], "mode": "line"}, {"data": [[0,0],[5,0]], "mode": "line"},
-             {"data": [[2,3],[0,2],[5,0]], "mode": "line", "color": "#b04a2f"}],
+             {"data": [[2,3],[0,2],[5,0]], "mode": "line", "color": "#24603a"}],
   "points": [{"x": 0, "y": 0, "label": "A"}, {"x": 0, "y": 3, "label": "B"}, {"x": 0, "y": 2, "label": "P"}],
   "annotations": [{"x": 1, "y": 3.3, "text": "2"}, {"x": 2.5, "y": -0.4, "text": "5"}, {"x": -0.4, "y": 1.2, "text": "3"}, {"x": 0.55, "y": 2.0, "text": "θ"}] }
 ```
@@ -330,7 +330,7 @@ where $\theta_1$ (angle of incidence) and $\theta_2$ (angle of refraction) are m
 ```plot
 { "title": "Exercise 70 — Angle subtended by a painting (h = 2, d = 1)", "width": 400, "height": 220,
   "xRange": [-0.5, 5], "yRange": [-0.5, 3.5], "xStep": 1, "yStep": 1,
-  "curves": [{"data": [[4.5,1],[4.5,3]], "mode": "line", "width": 4, "color": "#b04a2f"},
+  "curves": [{"data": [[4.5,1],[4.5,3]], "mode": "line", "width": 4, "color": "#24603a"},
              {"data": [[4.5,3],[0,0],[4.5,1]], "mode": "line"}, {"data": [[0,0],[4.5,0]], "mode": "line", "color": "#999"}],
   "points": [{"x": 0, "y": 0, "label": "eye"}],
   "annotations": [{"x": 4.75, "y": 2, "text": "h"}, {"x": 4.75, "y": 0.5, "text": "d"}, {"x": 1.1, "y": 0.45, "text": "θ"}] }
@@ -368,7 +368,7 @@ $$\cos\theta = \frac{r_2^4}{r_1^4}.$$
 { "title": "Exercise 73 — Island, shore and nest", "width": 440, "height": 240,
   "xRange": [-1, 14.5], "yRange": [-1.2, 6.5], "xStep": 2, "yStep": 1,
   "fills": [{"polygon": [[-1,0],[14.5,0],[14.5,6.5],[-1,6.5]], "color": "#5b8fd1", "opacity": 0.15}],
-  "curves": [{"data": [[0,5],[4,0],[13,0]], "mode": "line", "color": "#b04a2f"}, {"data": [[0,5],[0,0]], "mode": "line", "color": "#999"}],
+  "curves": [{"data": [[0,5],[4,0],[13,0]], "mode": "line", "color": "#24603a"}, {"data": [[0,5],[0,0]], "mode": "line", "color": "#999"}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#2f9e44"}],
   "points": [{"x": 0, "y": 5, "label": "island"}, {"x": 0, "y": 0, "label": "B"}, {"x": 4, "y": 0, "label": "C"}, {"x": 13, "y": 0, "label": "D (nest)"}],
   "annotations": [{"x": -0.6, "y": 2.5, "text": "5 km"}, {"x": 6.5, "y": -0.8, "text": "13 km (B to D)"}] }
@@ -384,8 +384,8 @@ $$\cos\theta = \frac{r_2^4}{r_1^4}.$$
 { "title": "Exercise 74 (b) and (c) — I(x) ∝ 1/(x² + d²) + 1/((10 − x)² + d²)", "width": 460, "height": 300,
   "xRange": [-5, 15], "yRange": [0, 0.045], "xStep": 5, "yStep": 0.01, "xLabel": "x", "yLabel": "I",
   "curves": [{"fn": "1/(x*x + 25) + 1/((10 - x)^2 + 25)", "color": "#1f6fb2", "label": "d = 5"},
-             {"fn": "1/(x*x + 100) + 1/((10 - x)^2 + 100)", "color": "#b04a2f", "label": "d = 10"}],
-  "annotations": [{"x": 5, "y": 0.043, "text": "d = 5", "color": "#1f6fb2"}, {"x": 5, "y": 0.022, "text": "d = 10", "color": "#b04a2f"}] }
+             {"fn": "1/(x*x + 100) + 1/((10 - x)^2 + 100)", "color": "#24603a", "label": "d = 10"}],
+  "annotations": [{"x": 5, "y": 0.043, "text": "d = 5", "color": "#1f6fb2"}, {"x": 5, "y": 0.022, "text": "d = 10", "color": "#24603a"}] }
 ```
 
 ---

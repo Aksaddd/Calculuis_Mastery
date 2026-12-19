@@ -197,7 +197,7 @@ Decide whether each statement is true or false. If true, say why; if false, say 
 
 ```plot
 { "title": "Exercise 10 — y = x⁴e^(−x) and y = 0.1", "width": 500, "height": 300, "xRange": [0, 20], "yRange": [0, 5], "xStep": 2, "yStep": 1,
-  "curves": [{"fn": "x^4*exp(-x)", "color": "#b04a2f", "label": "y = x⁴e^(−x)"}],
+  "curves": [{"fn": "x^4*exp(-x)", "color": "#24603a", "label": "y = x⁴e^(−x)"}],
   "lines": [{"type": "horizontal", "y": 0.1, "color": "#1f6fb2", "dash": "4 4"}],
   "annotations": [{"x": 15, "y": 0.45, "text": "y = 0.1", "color": "#1f6fb2"}] }
 ```

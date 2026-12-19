@@ -138,7 +138,7 @@ Each $s_n$ is an approximation to $J_0$, and the approximation gets better, and 
   "curves": [
     {"fn": "(()=>{let s=0,t=1;for(let n=0;n<40;n++){s+=t;t*=-x*x/(4*(n+1)*(n+1));}return s})()", "color": "#000000", "width": 2.5, "label": "J₀"},
     {"fn": "1", "color": "#7a8597", "label": "s₀"},
-    {"fn": "1 - x*x/4", "color": "#b04a2f", "label": "s₁"},
+    {"fn": "1 - x*x/4", "color": "#24603a", "label": "s₁"},
     {"fn": "1 - x*x/4 + x^4/64", "color": "#1f6fb2", "label": "s₂"},
     {"fn": "1 - x*x/4 + x^4/64 - x^6/2304", "color": "#2e8b57", "label": "s₃"},
     {"fn": "1 - x*x/4 + x^4/64 - x^6/2304 + x^8/147456", "color": "#8e44ad", "label": "s₄"}
@@ -196,11 +196,11 @@ $$(a - R,\ a + R) \qquad (a - R,\ a + R] \qquad [a - R,\ a + R) \qquad [a - R,\ 
     {"x": 0, "y": 0, "style": "filled", "label": "a"},
     {"x": 1.5, "y": 0, "style": "open", "label": "a + R"}
   ],
-  "arrows": [{"from": [-1.6, 0.45], "to": [-2.9, 0.45], "color": "#b04a2f"}, {"from": [1.6, 0.45], "to": [2.9, 0.45], "color": "#b04a2f"}],
+  "arrows": [{"from": [-1.6, 0.45], "to": [-2.9, 0.45], "color": "#24603a"}, {"from": [1.6, 0.45], "to": [2.9, 0.45], "color": "#24603a"}],
   "annotations": [
     {"x": -0.9, "y": 0.45, "text": "convergence for |x − a| < R", "color": "#1f6fb2"},
-    {"x": -2.9, "y": -0.5, "text": "divergence for |x − a| > R", "color": "#b04a2f"},
-    {"x": 1.6, "y": -0.5, "text": "divergence for |x − a| > R", "color": "#b04a2f"}
+    {"x": -2.9, "y": -0.5, "text": "divergence for |x − a| > R", "color": "#24603a"},
+    {"x": 1.6, "y": -0.5, "text": "divergence for |x − a| > R", "color": "#24603a"}
   ] }
 ```
 

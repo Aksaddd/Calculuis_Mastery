@@ -29,7 +29,7 @@ $$|PF| = r \qquad |Pl| = d - r\cos\theta$$
 ```plot
 { "title": "Figure 1 — |PF| = r and |Pl| = d − r cos θ (drawn with e = 1/2, d = 4)", "width": 500, "height": 320,
   "xRange": [-6, 5.5], "yRange": [-3.5, 3.5], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 + 0.5*cos(t))", "t": [0, 6.2832], "color": "#b04a2f", "label": "conic"}],
+  "curves": [{"polar": "2/(1 + 0.5*cos(t))", "t": [0, 6.2832], "color": "#24603a", "label": "conic"}],
   "lines": [{"type": "vertical", "x": 4, "color": "#1f6fb2", "dash": "6 4"}],
   "arrows": [{"from": [0, 0], "to": [0.8, 1.386], "color": "#333", "label": "r"},
              {"from": [0.8, 1.386], "to": [4, 1.386], "color": "#1f6fb2", "label": "d − r cos θ"}],
@@ -82,7 +82,7 @@ Moving the directrix to the other side ($x = -d$) or turning it horizontal ($y =
 ```plot
 { "title": "Figure 2(a) — r = ed/(1 + e cos θ), directrix x = d", "width": 300, "height": 260,
   "xRange": [-5, 3], "yRange": [-4.5, 4.5], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 + cos(t))", "t": [-2.4, 2.4], "color": "#b04a2f"}],
+  "curves": [{"polar": "2/(1 + cos(t))", "t": [-2.4, 2.4], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": 2, "color": "#1f6fb2", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "F"}],
   "annotations": [{"x": 2.1, "y": 3.8, "text": "x = d", "color": "#1f6fb2"}] }
@@ -91,7 +91,7 @@ Moving the directrix to the other side ($x = -d$) or turning it horizontal ($y =
 ```plot
 { "title": "Figure 2(b) — r = ed/(1 − e cos θ), directrix x = −d", "width": 300, "height": 260,
   "xRange": [-3, 5], "yRange": [-4.5, 4.5], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 - cos(t))", "t": [0.75, 5.53], "color": "#b04a2f"}],
+  "curves": [{"polar": "2/(1 - cos(t))", "t": [0.75, 5.53], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -2, "color": "#1f6fb2", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "F"}],
   "annotations": [{"x": -2.9, "y": 3.8, "text": "x = −d", "color": "#1f6fb2"}] }
@@ -100,7 +100,7 @@ Moving the directrix to the other side ($x = -d$) or turning it horizontal ($y =
 ```plot
 { "title": "Figure 2(c) — r = ed/(1 + e sin θ), directrix y = d", "width": 300, "height": 260,
   "xRange": [-4.5, 4.5], "yRange": [-5, 3], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 + sin(t))", "t": [-0.83, 3.97], "color": "#b04a2f"}],
+  "curves": [{"polar": "2/(1 + sin(t))", "t": [-0.83, 3.97], "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 2, "color": "#1f6fb2", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "F"}],
   "annotations": [{"x": 2.6, "y": 2.3, "text": "y = d", "color": "#1f6fb2"}] }
@@ -109,7 +109,7 @@ Moving the directrix to the other side ($x = -d$) or turning it horizontal ($y =
 ```plot
 { "title": "Figure 2(d) — r = ed/(1 − e sin θ), directrix y = −d", "width": 300, "height": 260,
   "xRange": [-4.5, 4.5], "yRange": [-3, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 - sin(t))", "t": [2.31, 7.11], "color": "#b04a2f"}],
+  "curves": [{"polar": "2/(1 - sin(t))", "t": [2.31, 7.11], "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": -2, "color": "#1f6fb2", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "F"}],
   "annotations": [{"x": 2.4, "y": -2.6, "text": "y = −d", "color": "#1f6fb2"}] }
@@ -152,7 +152,7 @@ For the sketch, find the vertices, which lie on the axis through the focus. At $
 ```plot
 { "title": "Figure 3 — r = 10/(3 − 2 cos θ)", "width": 520, "height": 320,
   "xRange": [-7, 12], "yRange": [-6.5, 6.5], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "10/(3 - 2*cos(t))", "t": [0, 6.2832], "color": "#b04a2f", "label": "ellipse"}],
+  "curves": [{"polar": "10/(3 - 2*cos(t))", "t": [0, 6.2832], "color": "#24603a", "label": "ellipse"}],
   "lines": [{"type": "vertical", "x": -5, "color": "#1f6fb2", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "focus"}, {"x": 10, "y": 0, "label": "(10, 0)"}, {"x": -2, "y": 0, "label": "(2, π)"}],
   "annotations": [{"x": -6.9, "y": 5.5, "text": "x = −5 (directrix)", "color": "#1f6fb2"}] }
@@ -177,8 +177,8 @@ So $e = 2 > 1$: a hyperbola. Since $ed = 6$, $d = 3$, and the form $1 + e\sin\th
 ```plot
 { "title": "Figure 4 — r = 12/(2 + 4 sin θ)", "width": 520, "height": 360,
   "xRange": [-12, 12], "yRange": [-6, 14], "xStep": 2, "yStep": 2,
-  "curves": [{"polar": "12/(2 + 4*sin(t))", "t": [-0.42, 3.56], "color": "#b04a2f"},
-             {"polar": "12/(2 + 4*sin(t))", "t": [3.77, 5.655], "color": "#b04a2f"},
+  "curves": [{"polar": "12/(2 + 4*sin(t))", "t": [-0.42, 3.56], "color": "#24603a"},
+             {"polar": "12/(2 + 4*sin(t))", "t": [3.77, 5.655], "color": "#24603a"},
              {"fn": "4 + x/sqrt(3)", "color": "#888", "width": 1},
              {"fn": "4 - x/sqrt(3)", "color": "#888", "width": 1}],
   "lines": [{"type": "horizontal", "y": 3, "color": "#1f6fb2", "dash": "6 4"}],
@@ -211,10 +211,10 @@ The graph is the original ellipse turned $45^\circ$ counterclockwise. Since the 
 { "title": "Figure 5 — r = 10/(3 − 2 cos θ) and r = 10/(3 − 2 cos(θ − π/4))", "width": 500, "height": 400,
   "xRange": [-5, 15], "yRange": [-6, 11], "xStep": 5, "yStep": 5,
   "curves": [{"polar": "10/(3 - 2*cos(t))", "t": [0, 6.2832], "color": "#1f6fb2", "label": "original"},
-             {"polar": "10/(3 - 2*cos(t - PI/4))", "t": [0, 6.2832], "color": "#b04a2f", "label": "rotated by π/4"}],
+             {"polar": "10/(3 - 2*cos(t - PI/4))", "t": [0, 6.2832], "color": "#24603a", "label": "rotated by π/4"}],
   "points": [{"x": 0, "y": 0, "label": "focus"}],
   "annotations": [{"x": 8.5, "y": -2, "text": "r = 10/(3 − 2 cos θ)", "color": "#1f6fb2"},
-                  {"x": 1.5, "y": 9.5, "text": "r = 10/(3 − 2 cos(θ − π/4))", "color": "#b04a2f"}] }
+                  {"x": 1.5, "y": 9.5, "text": "r = 10/(3 − 2 cos(θ − π/4))", "color": "#24603a"}] }
 ```
 
 **Where this goes next.** The trick "replace $\theta$ by $\theta - \alpha$" is the polar version of the shift $x \to x - h$ for graphs of functions. In applications it is how you describe an orbit whose perihelion does not lie on the positive $x$-axis: the angle $\alpha$ (the *argument of perihelion* in astronomy) just appears inside the cosine.

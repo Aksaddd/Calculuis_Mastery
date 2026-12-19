@@ -88,7 +88,7 @@ When $f(x, y) \ge 0$, $\int_C f(x, y)\,ds$ is an **area**: the area of one side 
   "view": {"azimuth": 35, "elevation": 22}, "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "0.3 + 0.85*u", "y": "1.1 + 0.8*sin(1.3*u)", "z": "v*(1.4 + 0.5*cos(1.5*u))", "u": [0, 4], "v": [0, 1], "grid": 24, "color": "#5b8fd1"}],
   "curves3d": [
-    {"x": "0.3 + 0.85*t", "y": "1.1 + 0.8*sin(1.3*t)", "z": "0", "t": [0, 4], "color": "#b04a2f"},
+    {"x": "0.3 + 0.85*t", "y": "1.1 + 0.8*sin(1.3*t)", "z": "0", "t": [0, 4], "color": "#24603a"},
     {"x": "0.3 + 0.85*t", "y": "1.1 + 0.8*sin(1.3*t)", "z": "1.4 + 0.5*cos(1.5*t)", "t": [0, 4], "color": "#1f2430"}
   ],
   "points3d": [{"at": [3.7, 1.79, 0], "label": "C"}, {"at": [1.15, 2.1, 1.55], "label": "f(x, y)"}] }
@@ -132,9 +132,9 @@ In practice: parametrize each piece separately, with whatever parameter is most 
   "xRange": [0, 4], "yRange": [0, 3.8], "xStep": 1, "yStep": 1,
   "curves": [
     {"param": {"x": "0.5 + t", "y": "0.5 + t + 0.3*sin(PI*t)"}, "t": [0, 1], "color": "#1f6fb2", "width": 2},
-    {"param": {"x": "1.5 + t", "y": "1.5 - 0.5*t + 0.4*sin(PI*t)"}, "t": [0, 1], "color": "#b04a2f", "width": 2},
+    {"param": {"x": "1.5 + t", "y": "1.5 - 0.5*t + 0.4*sin(PI*t)"}, "t": [0, 1], "color": "#24603a", "width": 2},
     {"param": {"x": "2.5 + t", "y": "1 + t - 0.3*sin(PI*t)"}, "t": [0, 1], "color": "#1f6fb2", "width": 2},
-    {"param": {"x": "3.5 - 0.5*t", "y": "2 + t + 0.2*sin(PI*t)"}, "t": [0, 1], "color": "#b04a2f", "width": 2},
+    {"param": {"x": "3.5 - 0.5*t", "y": "2 + t + 0.2*sin(PI*t)"}, "t": [0, 1], "color": "#24603a", "width": 2},
     {"param": {"x": "3 - 1.5*t", "y": "3 + 0.2*t + 0.3*sin(PI*t)"}, "t": [0, 1], "color": "#1f6fb2", "width": 2, "arrow": true}
   ],
   "points": [{"x": 0.5, "y": 0.5}, {"x": 1.5, "y": 1.5}, {"x": 2.5, "y": 1}, {"x": 3.5, "y": 2}, {"x": 3, "y": 3}, {"x": 1.5, "y": 3.2}],
@@ -171,10 +171,10 @@ Lesson: "the parameter" does not have to be called $t$. Any variable that traces
   "xRange": [-0.3, 1.6], "yRange": [-0.2, 2.3], "xStep": 0.5, "yStep": 0.5,
   "curves": [
     {"fn": "x*x", "domain": [0, 1], "color": "#1f6fb2", "width": 2, "arrow": true},
-    {"data": [[1, 1], [1, 2]], "mode": "line", "color": "#b04a2f", "width": 2, "arrow": true}
+    {"data": [[1, 1], [1, 2]], "mode": "line", "color": "#24603a", "width": 2, "arrow": true}
   ],
   "points": [{"x": 0, "y": 0, "label": "(0, 0)"}, {"x": 1, "y": 1, "label": "(1, 1)"}, {"x": 1, "y": 2, "label": "(1, 2)"}],
-  "annotations": [{"x": 0.45, "y": 0.5, "text": "C₁", "color": "#1f6fb2"}, {"x": 1.12, "y": 1.5, "text": "C₂", "color": "#b04a2f"}] }
+  "annotations": [{"x": 0.45, "y": 0.5, "text": "C₁", "color": "#1f6fb2"}, {"x": 1.12, "y": 1.5, "text": "C₂", "color": "#24603a"}] }
 ```
 
 ## Mass and center of mass of a wire
@@ -274,11 +274,11 @@ $$= \left[-\frac{y^4}{2} - \frac{y^3}{3} + 4y\right]_{-3}^{2} = \left(-8 - \frac
 { "title": "Figure 7 — C₁ (segment) and C₂ (x = 4 − y²)", "width": 480, "height": 340,
   "xRange": [-6, 5], "yRange": [-4, 3], "xStep": 1, "yStep": 1,
   "curves": [
-    {"data": [[-5, -3], [0, 2]], "mode": "line", "color": "#b04a2f", "width": 2, "arrow": true},
+    {"data": [[-5, -3], [0, 2]], "mode": "line", "color": "#24603a", "width": 2, "arrow": true},
     {"param": {"x": "4 - t*t", "y": "t"}, "t": [-3, 2], "color": "#1f6fb2", "width": 2, "arrow": true}
   ],
   "points": [{"x": -5, "y": -3, "label": "(−5, −3)"}, {"x": 0, "y": 2, "label": "(0, 2)"}, {"x": 4, "y": 0, "label": "4"}],
-  "annotations": [{"x": -3.4, "y": -0.6, "text": "C₁", "color": "#b04a2f"}, {"x": 2.8, "y": 1.6, "text": "C₂: x = 4 − y²", "color": "#1f6fb2"}] }
+  "annotations": [{"x": -3.4, "y": -0.6, "text": "C₁", "color": "#24603a"}, {"x": 2.8, "y": 1.6, "text": "C₂: x = 4 − y²", "color": "#1f6fb2"}] }
 ```
 
 **Path dependence.** The two answers differ ($-\tfrac56$ versus $\tfrac{245}{6}$) although the endpoints are the same. In general a line integral depends on the whole path, not just where it starts and ends. Section 16.3 identifies exactly when the path does *not* matter (conservative fields), and that special case is one of the most useful facts in the chapter.
@@ -298,10 +298,10 @@ A parametrization $x = x(t)$, $y = y(t)$, $a \le t \le b$ does more than trace t
   "xRange": [0, 10], "yRange": [0, 4], "xStep": 1, "yStep": 1,
   "curves": [
     {"param": {"x": "0.8 + 3*t", "y": "1 + 2*t + 0.6*sin(PI*t)"}, "t": [0, 1], "color": "#1f6fb2", "width": 2, "arrow": true},
-    {"param": {"x": "8.8 - 3*t", "y": "3 - 2*t + 0.6*sin(PI*t)"}, "t": [0, 1], "color": "#b04a2f", "width": 2, "arrow": true}
+    {"param": {"x": "8.8 - 3*t", "y": "3 - 2*t + 0.6*sin(PI*t)"}, "t": [0, 1], "color": "#24603a", "width": 2, "arrow": true}
   ],
   "points": [{"x": 0.8, "y": 1, "label": "A"}, {"x": 3.8, "y": 3, "label": "B"}, {"x": 5.8, "y": 1, "label": "A"}, {"x": 8.8, "y": 3, "label": "B"}],
-  "annotations": [{"x": 2.0, "y": 2.8, "text": "C", "color": "#1f6fb2"}, {"x": 7.0, "y": 2.8, "text": "−C", "color": "#b04a2f"}] }
+  "annotations": [{"x": 2.0, "y": 2.8, "text": "C", "color": "#1f6fb2"}, {"x": 7.0, "y": 2.8, "text": "−C", "color": "#24603a"}] }
 ```
 
 If $-C$ denotes the same curve with the opposite orientation, then

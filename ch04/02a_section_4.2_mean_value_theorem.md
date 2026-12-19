@@ -123,7 +123,7 @@ which is exactly the right side of Equation 1. Since $f'(c)$ is the slope of the
 { "title": "Figure 3 — tangent at P parallel to secant AB", "width": 460, "height": 300, "xRange": [0, 6], "yRange": [0, 3.5],
   "curves": [{"fn": "-0.25*x*x + 1.2*x + 1", "domain": [1, 5], "label": "y = f(x)"},
              {"fn": "1.95 - 0.3*(x-1)", "domain": [0.5, 5.5], "color": "#888"},
-             {"fn": "2.35 - 0.3*(x-3)", "domain": [1, 5], "color": "#b04a2f"}],
+             {"fn": "2.35 - 0.3*(x-3)", "domain": [1, 5], "color": "#24603a"}],
   "points": [{"x": 1, "y": 1.95, "label": "A(a, f(a))"}, {"x": 5, "y": 0.75, "label": "B(b, f(b))"}, {"x": 3, "y": 2.35, "label": "P(c, f(c))"}],
   "lines": [{"type": "vertical", "x": 3, "color": "#bbb", "dash": "4 4"}] }
 ```
@@ -134,8 +134,8 @@ which is exactly the right side of Equation 1. Since $f'(c)$ is the slope of the
 { "title": "Figure 4 — two values of c", "width": 460, "height": 300, "xRange": [0, 6], "yRange": [2, 5],
   "curves": [{"fn": "0.2*(x-3)^3 - 0.8*(x-3) + 3 + 0.3*(x-1)", "domain": [1, 5]},
              {"fn": "3 + 0.3*(x-1)", "domain": [0.5, 5.5], "color": "#888"},
-             {"fn": "3.8695 + 0.3*(x-1.8453)", "domain": [0.6, 3.2], "color": "#b04a2f"},
-             {"fn": "3.3305 + 0.3*(x-4.1547)", "domain": [2.8, 5.5], "color": "#b04a2f"}],
+             {"fn": "3.8695 + 0.3*(x-1.8453)", "domain": [0.6, 3.2], "color": "#24603a"},
+             {"fn": "3.3305 + 0.3*(x-4.1547)", "domain": [2.8, 5.5], "color": "#24603a"}],
   "points": [{"x": 1, "y": 3, "label": "A"}, {"x": 5, "y": 4.2, "label": "B"}, {"x": 1.8453, "y": 3.8695, "label": "P₁"}, {"x": 4.1547, "y": 3.3305, "label": "P₂"}] }
 ```
 
@@ -154,7 +154,7 @@ $$h(x) = f(x) - f(a) - \frac{f(b) - f(a)}{b - a}\,(x - a) \tag{4}$$
   "curves": [{"fn": "-0.25*x*x + 1.2*x + 1", "domain": [1, 5], "label": "y = f(x)"},
              {"fn": "1.95 - 0.3*(x-1)", "domain": [1, 5], "color": "#888"}],
   "points": [{"x": 1, "y": 1.95, "label": "A"}, {"x": 5, "y": 0.75, "label": "B"}, {"x": 2, "y": 2.4, "label": "f(x)"}, {"x": 2, "y": 1.65}],
-  "arrows": [{"from": [2, 1.65], "to": [2, 2.4], "color": "#b04a2f", "label": "h(x)"}] }
+  "arrows": [{"from": [2, 1.65], "to": [2, 2.4], "color": "#24603a", "label": "h(x)"}] }
 ```
 
 Check Rolle's three hypotheses for $h$:
@@ -193,7 +193,7 @@ The step people forget is the last one: **always discard solutions outside the o
 { "title": "Figure 6 — y = x³ − x, secant OB and the parallel tangent", "width": 440, "height": 320, "xRange": [-0.5, 2.5], "yRange": [-1, 7],
   "curves": [{"fn": "x^3 - x", "domain": [-0.5, 2.2], "label": "y = x³ − x"},
              {"fn": "3*x", "domain": [0, 2], "color": "#888"},
-             {"fn": "0.3849 + 3*(x - 1.1547)", "domain": [0.4, 2.2], "color": "#b04a2f"}],
+             {"fn": "0.3849 + 3*(x - 1.1547)", "domain": [0.4, 2.2], "color": "#24603a"}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 2, "y": 6, "label": "B(2, 6)"}, {"x": 1.1547, "y": 0.3849, "label": "c = 2/√3"}] }
 ```
 

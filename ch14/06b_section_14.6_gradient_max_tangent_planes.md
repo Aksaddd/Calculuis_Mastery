@@ -53,7 +53,7 @@ Sanity check: the rate toward $Q$ (which is 1) must be at most $\sqrt5$, and it 
     {"fn": "log(4/x)", "domain": [0.33, 3.5], "color": "#7a8597"},
     {"fn": "log(5/x)", "domain": [0.42, 3.5], "color": "#7a8597"},
     {"fn": "log(6/x)", "domain": [0.5, 3.5], "color": "#7a8597", "label": "k = 6"}],
-  "arrows": [{"from": [2, 0], "to": [3, 2], "color": "#b04a2f", "label": "∇f(2, 0)"}, {"from": [2, 0], "to": [0.5, 2], "color": "#1f6fb2", "label": "PQ"}],
+  "arrows": [{"from": [2, 0], "to": [3, 2], "color": "#24603a", "label": "∇f(2, 0)"}, {"from": [2, 0], "to": [0.5, 2], "color": "#1f6fb2", "label": "PQ"}],
   "points": [{"x": 2, "y": 0, "label": "P"}, {"x": 0.5, "y": 2, "label": "Q"}] }
 ```
 
@@ -115,7 +115,7 @@ So the gradient at $P$ is perpendicular to the tangent vector of *every* curve i
   "box": {"x": [-2.2, 2.2], "y": [-2.2, 2.2], "z": [-2.2, 3]},
   "paramSurfaces": [{"x": "2*cos(u)*sin(v)", "y": "2*sin(u)*sin(v)", "z": "2*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 22, "color": "#5b8fd1"}],
   "surfaces": [{"fn": "(4 - x - y)/1.4142", "x": [0.3, 1.7], "y": [0.3, 1.7], "grid": 6, "color": "#e3b04b"}],
-  "curves3d": [{"x": "1.4142*cos(t)", "y": "1.4142*sin(t)", "z": "1.4142", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves3d": [{"x": "1.4142*cos(t)", "y": "1.4142*sin(t)", "z": "1.4142", "t": [0, 6.2832], "color": "#24603a"}],
   "points3d": [{"at": [1, 1, 1.4142], "label": "P"}],
   "vectors3d": [{"from": [1, 1, 1.4142], "to": [1.7, 1.7, 2.4042], "label": "∇F"}, {"from": [1, 1, 1.4142], "to": [0.4, 1.6, 1.4142], "label": "r′(t₀)"}] }
 ```
@@ -163,7 +163,7 @@ $$\frac{x + 2}{-1} = \frac{y - 1}{2} = \frac{z + 3}{-\frac23}.$$
   "box": {"x": [-4, 4], "y": [-2, 3], "z": [-6, 6]},
   "paramSurfaces": [{"x": "3.4641*cos(u)*sin(v)", "y": "1.7321*sin(u)*sin(v)", "z": "5.1962*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 22, "color": "#5b8fd1"}],
   "surfaces": [{"fn": "-9 - 1.5*x + 3*y", "x": [-3, -1], "y": [0.3, 1.7], "grid": 6, "color": "#e3b04b"}],
-  "curves3d": [{"x": "-2 - t", "y": "1 + 2*t", "z": "-3 - 0.6667*t", "t": [-1, 1], "color": "#b04a2f"}],
+  "curves3d": [{"x": "-2 - t", "y": "1 + 2*t", "z": "-3 - 0.6667*t", "t": [-1, 1], "color": "#24603a"}],
   "points3d": [{"at": [-2, 1, -3], "label": "(−2, 1, −3)"}] }
 ```
 
@@ -185,7 +185,7 @@ For $f$ of two variables the same holds: $\nabla f(x_0, y_0)$ gives the directio
 ```plot
 { "title": "Figure 11 — ∇f(x₀, y₀) ⟂ the level curve f(x, y) = k", "width": 420, "height": 340, "xRange": [0, 4], "yRange": [0, 4],
   "curves": [{"fn": "2/x", "domain": [0.5, 4], "color": "#7a8597", "label": "f(x, y) = k"}],
-  "arrows": [{"from": [1, 2], "to": [2, 2.5], "color": "#b04a2f", "label": "∇f(x₀, y₀)"}],
+  "arrows": [{"from": [1, 2], "to": [2, 2.5], "color": "#24603a", "label": "∇f(x₀, y₀)"}],
   "points": [{"x": 1, "y": 2, "label": "P(x₀, y₀)"}] }
 ```
 
@@ -199,8 +199,8 @@ On a topographic map, with $f(x, y)$ the height above sea level, a **curve of st
     {"param": {"x": "3.4641*cos(t)", "y": "2.4495*sin(t)"}, "t": [0, 6.2832], "color": "#7a8597"},
     {"param": {"x": "2.8284*cos(t)", "y": "2*sin(t)"}, "t": [0, 6.2832], "color": "#7a8597"},
     {"param": {"x": "2*cos(t)", "y": "1.4142*sin(t)"}, "t": [0, 6.2832], "color": "#7a8597"},
-    {"param": {"x": "3.35 - t", "y": "0.1*(3.35 - t)^2"}, "t": [0, 3.3], "color": "#b04a2f", "width": 2, "arrow": true}],
-  "annotations": [{"x": -3.5, "y": 0.2, "text": "100"}, {"x": -2.85, "y": 0.2, "text": "200"}, {"x": -2.0, "y": 0.2, "text": "300"}, {"x": 2.6, "y": 1.3, "text": "curve of steepest ascent", "color": "#b04a2f"}] }
+    {"param": {"x": "3.35 - t", "y": "0.1*(3.35 - t)^2"}, "t": [0, 3.3], "color": "#24603a", "width": 2, "arrow": true}],
+  "annotations": [{"x": -3.5, "y": 0.2, "text": "100"}, {"x": -2.85, "y": 0.2, "text": "200"}, {"x": -2.0, "y": 0.2, "text": "300"}, {"x": 2.6, "y": 1.3, "text": "curve of steepest ascent", "color": "#24603a"}] }
 ```
 
 Computer algebra systems can draw sample gradient vectors, each $\nabla f(a, b)$ attached at its own point $(a, b)$; the result is a **gradient vector field**. Figure 13 does this for $f(x, y) = x^2 - y^2$ on top of its contour map. As predicted, the arrows point uphill and cross the level curves at right angles, and they are longest where the contours are most crowded (where $f$ changes fastest).
@@ -209,7 +209,7 @@ Computer algebra systems can draw sample gradient vectors, each $\nabla f(a, b)$
 
 ```plot
 { "title": "Figure 13 — ∇f for f = x² − y² over its level curves", "width": 460, "height": 460, "xRange": [-4, 4], "yRange": [-4, 4],
-  "field": {"dx": "2*x", "dy": "-2*y", "grid": [11, 11], "mode": "vector", "color": "#b04a2f"},
+  "field": {"dx": "2*x", "dy": "-2*y", "grid": [11, 11], "mode": "vector", "color": "#24603a"},
   "curves": [
     {"fn": "x", "color": "#7a8597"}, {"fn": "-x", "color": "#7a8597"},
     {"param": {"x": "1.7321*cosh(t)", "y": "1.7321*sinh(t)"}, "t": [-1.48, 1.48], "color": "#7a8597"},

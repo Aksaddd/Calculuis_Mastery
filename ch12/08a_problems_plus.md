@@ -18,7 +18,7 @@
 { "type": "3d", "title": "Figure for Problem 1 — nine balls in a 1 m cube", "width": 460, "height": 400,
   "box": {"x": [0, 1], "y": [0, 1], "z": [0, 1]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
-    {"x": "0.5 + 0.23*cos(u)*sin(v)", "y": "0.5 + 0.23*sin(u)*sin(v)", "z": "0.5 + 0.23*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 14, "color": "#b04a2f"},
+    {"x": "0.5 + 0.23*cos(u)*sin(v)", "y": "0.5 + 0.23*sin(u)*sin(v)", "z": "0.5 + 0.23*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 14, "color": "#24603a"},
     {"x": "0.23 + 0.23*cos(u)*sin(v)", "y": "0.23 + 0.23*sin(u)*sin(v)", "z": "0.23 + 0.23*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 10, "color": "#9b7fc9"},
     {"x": "0.77 + 0.23*cos(u)*sin(v)", "y": "0.23 + 0.23*sin(u)*sin(v)", "z": "0.23 + 0.23*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 10, "color": "#9b7fc9"},
     {"x": "0.23 + 0.23*cos(u)*sin(v)", "y": "0.77 + 0.23*sin(u)*sin(v)", "z": "0.23 + 0.23*cos(v)", "u": [0, 6.2832], "v": [0, 3.1416], "grid": 10, "color": "#9b7fc9"},
@@ -132,7 +132,7 @@ Is this reasonable? Explain.
   "arrows": [
     {"from": [2.81, 1.97], "to": [2.11, 3.18], "color": "#1f6fb2", "label": "N"},
     {"from": [2.81, 1.97], "to": [4.02, 2.67], "color": "#2e8b57", "label": "F"},
-    {"from": [2.81, 1.97], "to": [2.81, 0.6], "color": "#b04a2f", "label": "W"}
+    {"from": [2.81, 1.97], "to": [2.81, 0.6], "color": "#24603a", "label": "W"}
   ],
   "annotations": [{"x": 0.9, "y": 0.2, "text": "θ"}] }
 ```

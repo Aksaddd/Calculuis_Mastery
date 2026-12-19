@@ -141,7 +141,7 @@ You can check this: $\mathbf{n}\cdot\mathbf{T} = (y'x' - x'y')/|\mathbf{r}'|^2 =
   "curves": [{"param": {"x": "3 + 2*cos(t)", "y": "2.5 + 1.5*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2", "label": "C"},
              {"param": {"x": "3 + 2*cos(t)", "y": "2.5 + 1.5*sin(t)"}, "t": [3.6, 4.4], "color": "#1f6fb2", "arrow": true}],
   "arrows": [{"from": [0, 0], "to": [4.414, 3.561], "color": "#555", "label": "r(t)"},
-             {"from": [4.414, 3.561], "to": [3.454, 4.281], "color": "#b04a2f", "label": "T(t)"},
+             {"from": [4.414, 3.561], "to": [3.454, 4.281], "color": "#24603a", "label": "T(t)"},
              {"from": [4.414, 3.561], "to": [5.134, 4.521], "color": "#2e8b57", "label": "n(t)"}],
   "annotations": [{"x": 2.8, "y": 2.4, "text": "D"}, {"x": 1.2, "y": 0.75, "text": "C", "color": "#1f6fb2"}] }
 ```

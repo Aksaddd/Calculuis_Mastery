@@ -93,7 +93,7 @@ $$y = |TC| - |QC| = r - r\cos\theta = r(1 - \cos\theta)$$
   "curves": [{"param": {"x": "1.2 + cos(t)", "y": "1 + sin(t)"}, "t": [0, 6.2832], "color": "#888", "width": 1},
              {"param": {"x": "t - sin(t)", "y": "1 - cos(t)"}, "t": [0, 1.2], "arrow": true}],
   "lines": [],
-  "arrows": [{"from": [1.2, 1], "to": [0.268, 0.638], "color": "#b04a2f", "label": "r"}],
+  "arrows": [{"from": [1.2, 1], "to": [0.268, 0.638], "color": "#24603a", "label": "r"}],
   "fills": [{"polygon": [[0.268, 0.638], [1.2, 0.638], [1.2, 1]], "opacity": 0.12}],
   "points": [{"x": 0, "y": 0, "label": "O"}, {"x": 1.2, "y": 0, "label": "T"}, {"x": 1.2, "y": 1, "label": "C(rθ, r)"},
              {"x": 0.268, "y": 0.638, "label": "P"}, {"x": 1.2, "y": 0.638, "label": "Q"}],
@@ -172,8 +172,8 @@ These curves are the **conchoids of Nicomedes**, named after the ancient Greek s
 { "title": "Figure 17 — a = −2 (blue) and a = 2 (red)", "width": 300, "height": 300, "xRange": [-4, 4], "yRange": [-4, 4],
   "curves": [{"param": {"x": "-2 + cos(t)", "y": "-2*tan(t) + sin(t)"}, "t": [-1.45, 1.45]},
              {"param": {"x": "-2 + cos(t)", "y": "-2*tan(t) + sin(t)"}, "t": [1.69, 4.59]},
-             {"param": {"x": "2 + cos(t)", "y": "2*tan(t) + sin(t)"}, "t": [-1.45, 1.45], "color": "#b04a2f"},
-             {"param": {"x": "2 + cos(t)", "y": "2*tan(t) + sin(t)"}, "t": [1.69, 4.59], "color": "#b04a2f"}],
+             {"param": {"x": "2 + cos(t)", "y": "2*tan(t) + sin(t)"}, "t": [-1.45, 1.45], "color": "#24603a"},
+             {"param": {"x": "2 + cos(t)", "y": "2*tan(t) + sin(t)"}, "t": [1.69, 4.59], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -2, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 2, "color": "#888", "dash": "4 4"}] }
 ```
 
@@ -181,8 +181,8 @@ These curves are the **conchoids of Nicomedes**, named after the ancient Greek s
 { "title": "Figure 17 — a = −1 (blue) and a = 1 (red): cusps", "width": 300, "height": 300, "xRange": [-4, 4], "yRange": [-4, 4],
   "curves": [{"param": {"x": "-1 + cos(t)", "y": "-tan(t) + sin(t)"}, "t": [-1.4, 1.4]},
              {"param": {"x": "-1 + cos(t)", "y": "-tan(t) + sin(t)"}, "t": [1.74, 4.54]},
-             {"param": {"x": "1 + cos(t)", "y": "tan(t) + sin(t)"}, "t": [-1.4, 1.4], "color": "#b04a2f"},
-             {"param": {"x": "1 + cos(t)", "y": "tan(t) + sin(t)"}, "t": [1.74, 4.54], "color": "#b04a2f"}],
+             {"param": {"x": "1 + cos(t)", "y": "tan(t) + sin(t)"}, "t": [-1.4, 1.4], "color": "#24603a"},
+             {"param": {"x": "1 + cos(t)", "y": "tan(t) + sin(t)"}, "t": [1.74, 4.54], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}] }
 ```
 
@@ -190,8 +190,8 @@ These curves are the **conchoids of Nicomedes**, named after the ancient Greek s
 { "title": "Figure 17 — a = −0.5 (blue) and a = 0.5 (red): loops", "width": 300, "height": 300, "xRange": [-4, 4], "yRange": [-4, 4],
   "curves": [{"param": {"x": "-0.5 + cos(t)", "y": "-0.5*tan(t) + sin(t)"}, "t": [-1.44, 1.44]},
              {"param": {"x": "-0.5 + cos(t)", "y": "-0.5*tan(t) + sin(t)"}, "t": [1.70, 4.58]},
-             {"param": {"x": "0.5 + cos(t)", "y": "0.5*tan(t) + sin(t)"}, "t": [-1.44, 1.44], "color": "#b04a2f"},
-             {"param": {"x": "0.5 + cos(t)", "y": "0.5*tan(t) + sin(t)"}, "t": [1.70, 4.58], "color": "#b04a2f"}],
+             {"param": {"x": "0.5 + cos(t)", "y": "0.5*tan(t) + sin(t)"}, "t": [-1.44, 1.44], "color": "#24603a"},
+             {"param": {"x": "0.5 + cos(t)", "y": "0.5*tan(t) + sin(t)"}, "t": [1.70, 4.58], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -0.5, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 0.5, "color": "#888", "dash": "4 4"}] }
 ```
 
@@ -199,7 +199,7 @@ These curves are the **conchoids of Nicomedes**, named after the ancient Greek s
 { "title": "Figure 17 — a = −0.2 (blue, large loop) and a = 0 (red, circle)", "width": 300, "height": 300, "xRange": [-4, 4], "yRange": [-4, 4],
   "curves": [{"param": {"x": "-0.2 + cos(t)", "y": "-0.2*tan(t) + sin(t)"}, "t": [-1.52, 1.52]},
              {"param": {"x": "-0.2 + cos(t)", "y": "-0.2*tan(t) + sin(t)"}, "t": [1.62, 4.66]},
-             {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"}],
+             {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": -0.2, "color": "#888", "dash": "4 4"}] }
 ```
 

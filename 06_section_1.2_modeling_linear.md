@@ -47,7 +47,7 @@ where $m$ is the slope and $b$ is the $y$-intercept.
   "xStep": 1, "yStep": 2,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "3*x - 2", "color": "#b04a2f", "width": 2.2}
+    {"fn": "3*x - 2", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": -2, "style": "filled", "color": "#1f2430", "label": "(0, −2)", "labelDx": 8, "labelDy": 14},
@@ -99,7 +99,7 @@ $$\boxed{\; T = -10h + 20 \;}$$
   "xStep": 0.5, "yStep": 5,
   "xLabel": "h (km)", "yLabel": "T (°C)",
   "curves": [
-    {"fn": "-10*x + 20", "color": "#b04a2f", "width": 2.2}
+    {"fn": "-10*x + 20", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y":  20, "style": "filled", "color": "#1f2430", "label": "(0, 20)",  "labelDx": 8, "labelDy": -8},
@@ -155,7 +155,7 @@ Table 1 lists the average carbon dioxide level in the atmosphere, measured in pa
         [1996, 362.6], [1998, 366.6], [2000, 369.4], [2002, 372.9]
       ],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]
@@ -194,7 +194,7 @@ $$\tag{1} C = 1.5545\,t - 2739.21$$
         [1996, 362.6], [1998, 366.6], [2000, 369.4], [2002, 372.9]
       ],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]
@@ -231,7 +231,7 @@ $$\tag{2} C = 1.55192\,t - 2734.55$$
         [1996, 362.6], [1998, 366.6], [2000, 369.4], [2002, 372.9]
       ],
       "mode": "scatter",
-      "color": "#b04a2f",
+      "color": "#24603a",
       "r": 4
     }
   ]

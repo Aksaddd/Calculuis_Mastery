@@ -17,7 +17,7 @@ Note the angle brackets. $\langle a_1, a_2\rangle$ is a *vector* (a displacement
 
 ```plot
 { "title": "Figure 11 (top) — a = ⟨a₁, a₂⟩", "width": 340, "height": 260, "xRange": [-0.5, 4], "yRange": [-0.5, 3],
-  "arrows": [ {"from": [0, 0], "to": [3, 2], "color": "#b04a2f", "label": "a"} ],
+  "arrows": [ {"from": [0, 0], "to": [3, 2], "color": "#24603a", "label": "a"} ],
   "points": [ {"x": 3, "y": 2, "label": "(a₁, a₂)"} ] }
 ```
 
@@ -39,11 +39,11 @@ One vector has infinitely many arrows. All the arrows in Figure 12 are the vecto
 
 ```plot
 { "title": "Figure 12 — Representations of a = ⟨3, 2⟩", "width": 420, "height": 380, "xRange": [-5, 5], "yRange": [-5, 6], "xStep": 1, "yStep": 1,
-  "arrows": [ {"from": [0, 0], "to": [3, 2], "color": "#b04a2f", "label": "OP"},
-              {"from": [1, 3], "to": [4, 5], "color": "#b04a2f"},
-              {"from": [-3, -1], "to": [0, 1], "color": "#b04a2f"},
-              {"from": [-4, -4], "to": [-1, -2], "color": "#b04a2f"},
-              {"from": [-1, -4], "to": [2, -2], "color": "#b04a2f"} ],
+  "arrows": [ {"from": [0, 0], "to": [3, 2], "color": "#24603a", "label": "OP"},
+              {"from": [1, 3], "to": [4, 5], "color": "#24603a"},
+              {"from": [-3, -1], "to": [0, 1], "color": "#24603a"},
+              {"from": [-4, -4], "to": [-1, -2], "color": "#24603a"},
+              {"from": [-1, -4], "to": [2, -2], "color": "#24603a"} ],
   "points": [ {"x": 3, "y": 2, "label": "P(3, 2)"}, {"x": 1, "y": 3, "label": "(1, 3)"}, {"x": 4, "y": 5, "label": "(4, 5)"} ] }
 ```
 
@@ -100,7 +100,7 @@ Figure 14 shows why addition is done componentwise: going $a_1$ across then $b_1
 { "title": "Figure 14 — a + b = ⟨a₁ + b₁, a₂ + b₂⟩", "width": 400, "height": 320, "xRange": [-0.5, 4.5], "yRange": [-0.5, 4],
   "arrows": [ {"from": [0, 0], "to": [2, 1.2], "color": "#1f6fb2", "label": "a"},
               {"from": [2, 1.2], "to": [3.5, 3.2], "color": "#2e8b57", "label": "b"},
-              {"from": [0, 0], "to": [3.5, 3.2], "color": "#b04a2f", "label": "a + b"} ],
+              {"from": [0, 0], "to": [3.5, 3.2], "color": "#24603a", "label": "a + b"} ],
   "curves": [ {"data": [[0, 0], [2, 0], [2, 1.2]], "mode": "line", "color": "#999"},
               {"data": [[2, 1.2], [3.5, 1.2], [3.5, 3.2]], "mode": "line", "color": "#999"} ],
   "annotations": [ {"x": 1, "y": -0.25, "text": "a₁"}, {"x": 2.2, "y": 0.6, "text": "a₂"}, {"x": 2.75, "y": 1.0, "text": "b₁"}, {"x": 3.7, "y": 2.2, "text": "b₂"} ],
@@ -112,7 +112,7 @@ Figure 14 shows why addition is done componentwise: going $a_1$ across then $b_1
 ```plot
 { "title": "Figure 15 — ca = ⟨ca₁, ca₂⟩ (c = 2.5)", "width": 420, "height": 260, "xRange": [-0.5, 7.5], "yRange": [-0.5, 3.5],
   "arrows": [ {"from": [0, 0], "to": [1.6, 1], "color": "#1f6fb2", "label": "a"},
-              {"from": [3, 0], "to": [7, 2.5], "color": "#b04a2f", "label": "ca"} ],
+              {"from": [3, 0], "to": [7, 2.5], "color": "#24603a", "label": "ca"} ],
   "curves": [ {"data": [[0, 0], [1.6, 0], [1.6, 1]], "mode": "line", "color": "#999"},
               {"data": [[3, 0], [7, 0], [7, 2.5]], "mode": "line", "color": "#999"} ],
   "annotations": [ {"x": 0.8, "y": -0.25, "text": "a₁"}, {"x": 1.85, "y": 0.5, "text": "a₂"}, {"x": 5, "y": -0.25, "text": "ca₁"}, {"x": 7.3, "y": 1.25, "text": "ca₂"} ] }
@@ -176,7 +176,7 @@ Property 2 (associativity) comes from applying the Triangle Law repeatedly (Figu
               {"from": [3.4, 2.8], "to": [1.2, 4], "color": "#1f6fb2", "label": "c"},
               {"from": [0, 0], "to": [3.4, 2.8], "color": "#e08a1e", "label": "a + b"},
               {"from": [3, 0.6], "to": [1.2, 4], "color": "#e08a1e", "label": "b + c"},
-              {"from": [0, 0], "to": [1.2, 4], "color": "#b04a2f", "label": "PQ"} ],
+              {"from": [0, 0], "to": [1.2, 4], "color": "#24603a", "label": "PQ"} ],
   "points": [ {"x": 0, "y": 0, "label": "P"}, {"x": 1.2, "y": 4, "label": "Q"} ] }
 ```
 
@@ -192,8 +192,8 @@ These are the **standard basis vectors**: each has length 1 and points along the
 
 ```plot
 { "title": "Figure 17(a) — i and j in V₂", "width": 300, "height": 260, "xRange": [-0.5, 2], "yRange": [-0.5, 2],
-  "arrows": [ {"from": [0, 0], "to": [1, 0], "color": "#b04a2f", "label": "i"},
-              {"from": [0, 0], "to": [0, 1], "color": "#b04a2f", "label": "j"} ],
+  "arrows": [ {"from": [0, 0], "to": [1, 0], "color": "#24603a", "label": "i"},
+              {"from": [0, 0], "to": [0, 1], "color": "#24603a", "label": "j"} ],
   "points": [ {"x": 1, "y": 0, "label": "(1, 0)"}, {"x": 0, "y": 1, "label": "(0, 1)"} ] }
 ```
 
@@ -224,7 +224,7 @@ The $\mathbf{i}, \mathbf{j}, \mathbf{k}$ notation and the bracket notation say e
 { "title": "Figure 18(a) — a = a₁i + a₂j", "width": 340, "height": 260, "xRange": [-0.5, 4], "yRange": [-0.5, 3],
   "arrows": [ {"from": [0, 0], "to": [3, 0], "color": "#1f6fb2", "label": "a₁i"},
               {"from": [3, 0], "to": [3, 2], "color": "#2e8b57", "label": "a₂j"},
-              {"from": [0, 0], "to": [3, 2], "color": "#b04a2f", "label": "a"} ],
+              {"from": [0, 0], "to": [3, 2], "color": "#24603a", "label": "a"} ],
   "points": [ {"x": 3, "y": 2, "label": "(a₁, a₂)"} ] }
 ```
 
@@ -306,7 +306,7 @@ Here $|\mathbf{T}_1|$ and $|\mathbf{T}_2|$ are the unknown magnitudes; the minus
 { "title": "Figure 20 — T₁, T₂ and w at the knot (lb)", "width": 420, "height": 340, "xRange": [-80, 80], "yRange": [-110, 80], "xStep": 20, "yStep": 20,
   "arrows": [ {"from": [0, 0], "to": [-55.05, 65.60], "color": "#1f6fb2", "label": "T₁"},
               {"from": [0, 0], "to": [55.05, 34.40], "color": "#2e8b57", "label": "T₂"},
-              {"from": [0, 0], "to": [0, -100], "color": "#b04a2f", "label": "w"} ],
+              {"from": [0, 0], "to": [0, -100], "color": "#24603a", "label": "w"} ],
   "lines": [ {"type": "horizontal", "y": 0, "color": "#aaa", "dash": "4 4"} ],
   "annotations": [ {"x": -22, "y": 8, "text": "50°"}, {"x": 24, "y": 6, "text": "32°"} ] }
 ```

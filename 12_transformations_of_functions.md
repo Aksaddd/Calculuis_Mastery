@@ -41,13 +41,13 @@ Likewise, if $g(x) = f(x - c)$, where $c > 0$, then the value of $g$ at $x$ is t
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "exp(-x*x/2) * 2",                 "color": "#1f2430", "width": 2.2},
-    {"fn": "exp(-x*x/2) * 2 + 2",             "color": "#b04a2f", "width": 1.8},
+    {"fn": "exp(-x*x/2) * 2 + 2",             "color": "#24603a", "width": 1.8},
     {"fn": "exp(-x*x/2) * 2 - 2",             "color": "#5a8f3a", "width": 1.8},
     {"fn": "exp(-pow(x - 2, 2)/2) * 2",       "color": "#2867b2", "width": 1.8},
     {"fn": "exp(-pow(x + 2, 2)/2) * 2",       "color": "#6b3aa0", "width": 1.8}
   ],
   "annotations": [
-    {"x":  0,   "y": 4.4, "text": "f(x) + c", "color": "#b04a2f", "anchor": "middle"},
+    {"x":  0,   "y": 4.4, "text": "f(x) + c", "color": "#24603a", "anchor": "middle"},
     {"x":  0,   "y": 0.4, "text": "f(x) − c", "color": "#5a8f3a", "anchor": "middle"},
     {"x":  3.7, "y": 2.3, "text": "f(x − c)", "color": "#2867b2", "anchor": "start"},
     {"x": -3.7, "y": 2.3, "text": "f(x + c)", "color": "#6b3aa0", "anchor": "end"},
@@ -87,13 +87,13 @@ If $c > 1$, then the graph of $y = c f(x)$ is the graph of $y = f(x)$ **stretche
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "x * exp(-x*x/4)",          "color": "#1f2430", "width": 2.2},
-    {"fn": "2 * x * exp(-x*x/4)",      "color": "#b04a2f", "width": 1.8},
+    {"fn": "2 * x * exp(-x*x/4)",      "color": "#24603a", "width": 1.8},
     {"fn": "0.5 * x * exp(-x*x/4)",    "color": "#5a8f3a", "width": 1.8},
     {"fn": "(-x) * exp(-x*x/4)",       "color": "#2867b2", "width": 1.8, "dash": "5 4"},
     {"fn": "-(x * exp(-x*x/4))",       "color": "#6b3aa0", "width": 1.8, "dash": "5 4"}
   ],
   "annotations": [
-    {"x":  4.5, "y":  2.0, "text": "c·f(x)",   "color": "#b04a2f", "anchor": "end"},
+    {"x":  4.5, "y":  2.0, "text": "c·f(x)",   "color": "#24603a", "anchor": "end"},
     {"x":  4.5, "y":  0.5, "text": "(1/c)·f(x)","color": "#5a8f3a", "anchor": "end"},
     {"x": -4.5, "y":  1.4, "text": "f(−x)",    "color": "#2867b2", "anchor": "start"},
     {"x":  4.5, "y": -1.0, "text": "−f(x)",    "color": "#6b3aa0", "anchor": "end"},
@@ -117,11 +117,11 @@ If $c > 1$, then the graph of $y = c f(x)$ is the graph of $y = f(x)$ **stretche
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "cos(x)",       "color": "#1f2430", "width": 1.8},
-    {"fn": "2*cos(x)",     "color": "#b04a2f", "width": 1.8},
+    {"fn": "2*cos(x)",     "color": "#24603a", "width": 1.8},
     {"fn": "0.5*cos(x)",   "color": "#5a8f3a", "width": 1.8}
   ],
   "annotations": [
-    {"x": 0.05, "y": 2.05, "text": "2 cos x",  "color": "#b04a2f"},
+    {"x": 0.05, "y": 2.05, "text": "2 cos x",  "color": "#24603a"},
     {"x": 0.05, "y": 1.05, "text": "cos x",    "color": "#1f2430"},
     {"x": 0.05, "y": 0.55, "text": "½ cos x",  "color": "#5a8f3a"}
   ]
@@ -137,12 +137,12 @@ If $c > 1$, then the graph of $y = c f(x)$ is the graph of $y = f(x)$ **stretche
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "cos(x)",       "color": "#1f2430", "width": 1.8},
-    {"fn": "cos(2*x)",     "color": "#b04a2f", "width": 1.8},
+    {"fn": "cos(2*x)",     "color": "#24603a", "width": 1.8},
     {"fn": "cos(x/2)",     "color": "#5a8f3a", "width": 1.8}
   ],
   "annotations": [
     {"x": 0.05, "y": 1.10, "text": "cos x",   "color": "#1f2430"},
-    {"x": 1.4,  "y": -1.1, "text": "cos 2x",  "color": "#b04a2f"},
+    {"x": 1.4,  "y": -1.1, "text": "cos 2x",  "color": "#24603a"},
     {"x": 12.5, "y": 0.4,  "text": "cos(x/2)","color": "#5a8f3a", "anchor": "end"}
   ]
 }
@@ -175,7 +175,7 @@ $$y = \sqrt{x} - 2, \qquad y = \sqrt{x - 2}, \qquad y = -\sqrt{x}, \qquad y = 2\
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "sqrt(x)",       "domain": [0, 7],   "color": "#1f2430", "width": 1.8},
-    {"fn": "sqrt(x) - 2",   "domain": [0, 7],   "color": "#b04a2f", "width": 1.8},
+    {"fn": "sqrt(x) - 2",   "domain": [0, 7],   "color": "#24603a", "width": 1.8},
     {"fn": "sqrt(x - 2)",   "domain": [2, 7],   "color": "#c87d3b", "width": 1.8},
     {"fn": "-sqrt(x)",      "domain": [0, 7],   "color": "#5a8f3a", "width": 1.8},
     {"fn": "2*sqrt(x)",     "domain": [0, 5],   "color": "#2867b2", "width": 1.8},
@@ -183,7 +183,7 @@ $$y = \sqrt{x} - 2, \qquad y = \sqrt{x - 2}, \qquad y = -\sqrt{x}, \qquad y = 2\
   ],
   "annotations": [
     {"x": 6.5, "y": 2.45, "text": "√x",        "color": "#1f2430", "anchor": "end"},
-    {"x": 6.5, "y": 0.45, "text": "√x − 2",    "color": "#b04a2f", "anchor": "end"},
+    {"x": 6.5, "y": 0.45, "text": "√x − 2",    "color": "#24603a", "anchor": "end"},
     {"x": 6.5, "y": 2.10, "text": "√(x − 2)",  "color": "#c87d3b", "anchor": "end"},
     {"x": 6.5, "y": -2.5, "text": "−√x",       "color": "#5a8f3a", "anchor": "end"},
     {"x": 4.5, "y": 4.5,  "text": "2√x",       "color": "#2867b2", "anchor": "end"},
@@ -217,15 +217,15 @@ So $y = (x + 3)^2 + 1$ is the parabola $y = x^2$ shifted **3 units left** and **
   "xLabel": "x", "yLabel": "y",
   "curves": [
     {"fn": "x*x",                "color": "#1f2430", "width": 1.8, "dash": "5 4"},
-    {"fn": "(x + 3)*(x + 3) + 1","color": "#b04a2f", "width": 2.2}
+    {"fn": "(x + 3)*(x + 3) + 1","color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  0, "y": 0, "style": "filled", "color": "#1f2430", "label": "(0, 0)",   "labelDx": 8, "labelDy": -8},
-    {"x": -3, "y": 1, "style": "filled", "color": "#b04a2f", "label": "(−3, 1)",  "labelDx": 8, "labelDy": -8}
+    {"x": -3, "y": 1, "style": "filled", "color": "#24603a", "label": "(−3, 1)",  "labelDx": 8, "labelDy": -8}
   ],
   "annotations": [
     {"x":  3.0, "y": 7.5, "text": "y = x²",            "color": "#1f2430", "anchor": "end"},
-    {"x": -6.5, "y": 7.5, "text": "y = (x + 3)² + 1",  "color": "#b04a2f", "anchor": "start"}
+    {"x": -6.5, "y": 7.5, "text": "y = (x + 3)² + 1",  "color": "#24603a", "anchor": "start"}
   ]
 }
 ```
@@ -254,7 +254,7 @@ Sketch the graphs of:
   "xStep": 1.5707963267948966, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "sin(x)", "color": "#24603a", "width": 2.2}
   ]
 }
 ```
@@ -269,7 +269,7 @@ Sketch the graphs of:
   "xStep": 1.5707963267948966, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sin(2*x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "sin(2*x)", "color": "#24603a", "width": 2.2}
   ]
 }
 ```
@@ -286,7 +286,7 @@ Sketch the graphs of:
   "xStep": 1.5707963267948966, "yStep": 0.5,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "1 - sin(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "1 - sin(x)", "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "horizontal", "y": 1, "color": "#bbb", "dash": "3 3"}
@@ -352,7 +352,7 @@ Sketch the graph of $y = |x^2 - 1|$.
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "x*x - 1", "color": "#b04a2f", "width": 2.2}
+    {"fn": "x*x - 1", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  0, "y": -1, "style": "filled", "color": "#1f2430", "label": "(0, −1)", "labelDx": 8, "labelDy": -8},
@@ -370,7 +370,7 @@ Sketch the graph of $y = |x^2 - 1|$.
   "xStep": 0.5, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "abs(x*x - 1)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "abs(x*x - 1)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x":  0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": 8, "labelDy": -8},

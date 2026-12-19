@@ -154,7 +154,7 @@ If you don't see how to prove this, try the problem-solving strategy of *using a
 
 ```plot
 { "title": "y = e^(−x/10) sin x, x ≥ 0", "width": 520, "height": 260, "xRange": [0, 19], "yRange": [-1, 1], "xStep": 3.1416, "yStep": 0.5,
-  "curves": [{"fn": "exp(-x/10)*sin(x)", "color": "#b04a2f"}, {"fn": "-exp(-x/10)*abs(sin(x))", "color": "#b04a2f", "width": 1}],
+  "curves": [{"fn": "exp(-x/10)*sin(x)", "color": "#24603a"}, {"fn": "-exp(-x/10)*abs(sin(x))", "color": "#24603a", "width": 1}],
   "fills": [{"fn": "exp(-x/10)*sin(x)", "domain": [6.2832, 9.4248]}] }
 ```
 

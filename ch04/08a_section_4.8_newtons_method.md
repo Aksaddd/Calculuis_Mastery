@@ -48,7 +48,7 @@ You want a root $r$ of $f(x) = 0$. Start with a first guess $x_1$ (from a sketch
 { "title": "Figure 2 — the tangent at x₁ meets the axis at x₂", "width": 460, "height": 300,
   "xRange": [0, 3.6], "yRange": [-1.5, 4.5], "xStep": 0.5, "yStep": 1,
   "curves": [{"fn": "0.5*x*x - 1", "label": "y = f(x)"},
-             {"fn": "3.5 + 3*(x - 3)", "domain": [1.5, 3.4], "color": "#b04a2f", "label": "L"}],
+             {"fn": "3.5 + 3*(x - 3)", "domain": [1.5, 3.4], "color": "#24603a", "label": "L"}],
   "points": [{"x": 3, "y": 3.5, "label": "(x₁, f(x₁))"}, {"x": 3, "y": 0, "style": "open", "label": "x₁"},
              {"x": 1.8333, "y": 0, "label": "x₂"}, {"x": 1.4142, "y": 0, "label": "r"}],
   "lines": [{"type": "vertical", "x": 3, "color": "#888", "dash": "4 4"}] }
@@ -84,9 +84,9 @@ and keep going. This generates a sequence $x_1, x_2, x_3, x_4, \dots$ of approxi
 { "title": "Figure 3 — x₁, x₂, x₃, x₄ approach r", "width": 460, "height": 300,
   "xRange": [0, 3.6], "yRange": [-1.5, 4.5], "xStep": 0.5, "yStep": 1,
   "curves": [{"fn": "0.5*x*x - 1", "label": "y = f(x)"},
-             {"fn": "3.5 + 3*(x - 3)", "domain": [1.7, 3.3], "color": "#b04a2f"},
-             {"fn": "0.6806 + 1.8333*(x - 1.8333)", "domain": [1.35, 2.1], "color": "#b04a2f"},
-             {"fn": "0.0689 + 1.4621*(x - 1.4621)", "domain": [1.3, 1.6], "color": "#b04a2f"}],
+             {"fn": "3.5 + 3*(x - 3)", "domain": [1.7, 3.3], "color": "#24603a"},
+             {"fn": "0.6806 + 1.8333*(x - 1.8333)", "domain": [1.35, 2.1], "color": "#24603a"},
+             {"fn": "0.0689 + 1.4621*(x - 1.4621)", "domain": [1.3, 1.6], "color": "#24603a"}],
   "points": [{"x": 3, "y": 3.5, "label": "(x₁, f(x₁))"}, {"x": 1.8333, "y": 0.6806, "label": "(x₂, f(x₂))"},
              {"x": 3, "y": 0, "style": "open", "label": "x₁"}, {"x": 1.8333, "y": 0, "style": "open", "label": "x₂"},
              {"x": 1.4621, "y": 0, "style": "open", "label": "x₃"}, {"x": 1.4142, "y": 0, "label": "r"}] }
@@ -116,7 +116,7 @@ Convergence is not guaranteed. The danger sign is a tangent that is nearly horiz
 { "title": "Figure 4 — x₂ is worse than x₁, and x₃ escapes to the left", "width": 480, "height": 300,
   "xRange": [-1, 4.6], "yRange": [-1.6, 1.6], "xStep": 1, "yStep": 0.5,
   "curves": [{"fn": "atan(x - 2)", "label": "y = f(x)"},
-             {"fn": "-0.9828 + 0.3077*(x - 0.5)", "domain": [0.3, 4.0], "color": "#b04a2f"},
+             {"fn": "-0.9828 + 0.3077*(x - 0.5)", "domain": [0.3, 4.0], "color": "#24603a"},
              {"fn": "1.0375 + 0.2584*(x - 3.6941)", "domain": [-0.5, 4.0], "color": "#7a4fb0"}],
   "points": [{"x": 0.5, "y": -0.9828, "label": "(x₁, f(x₁))"}, {"x": 3.6941, "y": 1.0375, "label": "(x₂, f(x₂))"},
              {"x": 0.5, "y": 0, "style": "open", "label": "x₁"}, {"x": 3.6941, "y": 0, "style": "open", "label": "x₂"},
@@ -166,7 +166,7 @@ Stewart's margin note shows the first step geometrically. Since $f'(2) = 10$ and
 { "title": "Figure 5 — y = x³ − 2x − 5 and its tangent y = 10x − 21", "width": 460, "height": 300,
   "xRange": [1.8, 2.2], "yRange": [-2, 1], "xStep": 0.1, "yStep": 0.5,
   "curves": [{"fn": "x^3 - 2*x - 5", "label": "y = x³ − 2x − 5"},
-             {"fn": "10*x - 21", "color": "#b04a2f", "label": "y = 10x − 21"}],
+             {"fn": "10*x - 21", "color": "#24603a", "label": "y = 10x − 21"}],
   "points": [{"x": 2, "y": -1, "label": "(2, −1)"}, {"x": 2.1, "y": 0, "label": "x₂ = 2.1"},
              {"x": 2.09455, "y": 0, "style": "open"}] }
 ```
@@ -231,7 +231,7 @@ To choose $x_1$, sketch $y = \cos x$ and $y = x$ together; the root is where the
 ```plot
 { "title": "Figure 6 — y = cos x and y = x", "width": 460, "height": 300,
   "xRange": [-0.5, 3.5], "yRange": [-1.2, 2], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "cos(x)", "label": "y = cos x"}, {"fn": "x", "color": "#b04a2f", "label": "y = x"}],
+  "curves": [{"fn": "cos(x)", "label": "y = cos x"}, {"fn": "x", "color": "#24603a", "label": "y = x"}],
   "points": [{"x": 1.5708, "y": 0, "label": "π/2"}, {"x": 3.1416, "y": 0, "label": "π"},
              {"x": 0.739085, "y": 0.739085, "style": "open"}] }
 ```
@@ -261,7 +261,7 @@ Instead of the rough sketch, a calculator or computer graph zoomed in on $[0, 1]
 ```plot
 { "title": "Figure 7 — the crossing is near x = 0.75", "width": 380, "height": 320,
   "xRange": [0, 1], "yRange": [0, 1], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "cos(x)", "label": "y = cos x"}, {"fn": "x", "color": "#b04a2f", "label": "y = x"}],
+  "curves": [{"fn": "cos(x)", "label": "y = cos x"}, {"fn": "x", "color": "#24603a", "label": "y = x"}],
   "points": [{"x": 0.739085, "y": 0.739085, "label": "≈ (0.739, 0.739)"}] }
 ```
 

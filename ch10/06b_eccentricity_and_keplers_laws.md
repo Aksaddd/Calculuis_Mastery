@@ -36,8 +36,8 @@ Theorem 6 says the whole family $r = \dfrac{ed}{1 + e\cos\theta}$ (with $e$ the 
              {"polar": "1.1/(1 + 1.1*cos(t))", "t": [2.86, 3.42], "color": "#2e7d32"},
              {"polar": "1.4/(1 + 1.4*cos(t))", "t": [-2.2, 2.2], "color": "#ef6c00", "label": "e = 1.4"},
              {"polar": "1.4/(1 + 1.4*cos(t))", "t": [2.53, 3.75], "color": "#ef6c00"},
-             {"polar": "4/(1 + 4*cos(t))", "t": [-1.68, 1.68], "color": "#b04a2f", "label": "e = 4"},
-             {"polar": "4/(1 + 4*cos(t))", "t": [1.97, 4.31], "color": "#b04a2f"}],
+             {"polar": "4/(1 + 4*cos(t))", "t": [-1.68, 1.68], "color": "#24603a", "label": "e = 4"},
+             {"polar": "4/(1 + 4*cos(t))", "t": [1.97, 4.31], "color": "#24603a"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "6 4"}],
   "points": [{"x": 0, "y": 0, "label": "focus"}],
   "annotations": [{"x": 1.05, "y": 3.6, "text": "directrix x = 1", "color": "#888"}] }
@@ -79,7 +79,7 @@ The point of an orbit closest to the sun is the **perihelion**; the farthest is 
 ```plot
 { "title": "Figure 7 — sun at a focus; perihelion and aphelion", "width": 500, "height": 320,
   "xRange": [-4.8, 2.2], "yRange": [-2.6, 2.6], "xStep": 1, "yStep": 1,
-  "curves": [{"polar": "2/(1 + 0.5*cos(t))", "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves": [{"polar": "2/(1 + 0.5*cos(t))", "t": [0, 6.2832], "color": "#24603a"}],
   "arrows": [{"from": [0, 0], "to": [0.851, 1.325], "color": "#333", "label": "r"}],
   "points": [{"x": 0, "y": 0, "label": "sun"}, {"x": 0.851, "y": 1.325, "label": "planet"},
              {"x": 1.3333, "y": 0, "label": "perihelion"}, {"x": -4, "y": 0, "label": "aphelion"}],

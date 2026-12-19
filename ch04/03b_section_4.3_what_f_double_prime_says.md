@@ -10,7 +10,7 @@
 
 ```plot
 { "title": "Figure 5(a) — f increasing, bending up", "width": 260, "height": 220, "xRange": [0, 5], "yRange": [0, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + (x-1)^2/3", "domain": [1, 4], "color": "#b04a2f", "label": "f"}],
+  "curves": [{"fn": "1 + (x-1)^2/3", "domain": [1, 4], "color": "#24603a", "label": "f"}],
   "points": [{"x": 1, "y": 1, "label": "A"}, {"x": 4, "y": 4, "label": "B"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 4, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 1, "y": 0.3, "text": "a"}, {"x": 4, "y": 0.3, "text": "b"}] }
@@ -18,7 +18,7 @@
 
 ```plot
 { "title": "Figure 5(b) — g increasing, bending down", "width": 260, "height": 220, "xRange": [0, 5], "yRange": [0, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + sqrt(3*(x-1))", "domain": [1, 4], "color": "#b04a2f", "label": "g"}],
+  "curves": [{"fn": "1 + sqrt(3*(x-1))", "domain": [1, 4], "color": "#24603a", "label": "g"}],
   "points": [{"x": 1, "y": 1, "label": "A"}, {"x": 4, "y": 4, "label": "B"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 4, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 1, "y": 0.3, "text": "a"}, {"x": 4, "y": 0.3, "text": "b"}] }
@@ -30,7 +30,7 @@ Both functions are increasing, so $f'$ alone cannot tell them apart. The differe
 
 ```plot
 { "title": "Figure 6(a) — concave upward: curve above its tangents", "width": 260, "height": 220, "xRange": [0, 5], "yRange": [0, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + (x-1)^2/3", "domain": [1, 4], "color": "#b04a2f"},
+  "curves": [{"fn": "1 + (x-1)^2/3", "domain": [1, 4], "color": "#24603a"},
              {"fn": "1 + 0.25/3 + (1/3)*(x-1.5)", "domain": [1.0, 2.0], "color": "#1f6fb2"},
              {"fn": "1 + 2.25/3 + 1*(x-2.5)", "domain": [2.0, 3.0], "color": "#1f6fb2"},
              {"fn": "1 + 6.25/3 + (5/3)*(x-3.5)", "domain": [3.1, 3.9], "color": "#1f6fb2"}],
@@ -39,7 +39,7 @@ Both functions are increasing, so $f'$ alone cannot tell them apart. The differe
 
 ```plot
 { "title": "Figure 6(b) — concave downward: curve below its tangents", "width": 260, "height": 220, "xRange": [0, 5], "yRange": [0, 5], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + sqrt(3*(x-1))", "domain": [1, 4], "color": "#b04a2f"},
+  "curves": [{"fn": "1 + sqrt(3*(x-1))", "domain": [1, 4], "color": "#24603a"},
              {"fn": "1 + sqrt(1.5) + (1.5/sqrt(1.5))*(x-1.5)", "domain": [1.2, 1.8], "color": "#1f6fb2"},
              {"fn": "1 + sqrt(4.5) + (1.5/sqrt(4.5))*(x-2.5)", "domain": [2.0, 3.0], "color": "#1f6fb2"},
              {"fn": "1 + sqrt(7.5) + (1.5/sqrt(7.5))*(x-3.5)", "domain": [3.0, 4.0], "color": "#1f6fb2"}],
@@ -55,7 +55,7 @@ Mnemonics: concave up "holds water" like a cup ($\cup$); concave down "spills" l
 ```plot
 { "title": "Figure 7 — concave down (CD) and concave up (CU) pieces", "width": 520, "height": 300,
   "xRange": [0, 8.2], "yRange": [0, 5.5], "xStep": 1, "yStep": 1,
-  "curves": [{"data": [[0.3,1],[0.4,1.17],[0.6,1.49],[0.8,1.75],[1,1.97],[1.2,2.13],[1.4,2.25],[1.6,2.33],[1.8,2.35],[2,2.33],[2.2,2.25],[2.4,2.13],[2.6,2.04],[2.8,2.04],[3,2.13],[3.2,2.33],[3.4,2.61],[3.6,3],[3.8,3.38],[4,3.67],[4.2,3.86],[4.4,3.96],[4.6,3.96],[4.8,3.86],[5,3.78],[5.2,3.81],[5.4,3.97],[5.6,4.25],[5.8,4.64],[6,4.26],[6.2,4],[6.4,3.86],[6.6,3.84],[6.8,3.94],[7,4.04],[7.2,4.02],[7.4,3.88],[7.6,3.62],[7.8,3.24]], "mode": "line", "color": "#b04a2f"}],
+  "curves": [{"data": [[0.3,1],[0.4,1.17],[0.6,1.49],[0.8,1.75],[1,1.97],[1.2,2.13],[1.4,2.25],[1.6,2.33],[1.8,2.35],[2,2.33],[2.2,2.25],[2.4,2.13],[2.6,2.04],[2.8,2.04],[3,2.13],[3.2,2.33],[3.4,2.61],[3.6,3],[3.8,3.38],[4,3.67],[4.2,3.86],[4.4,3.96],[4.6,3.96],[4.8,3.86],[5,3.78],[5.2,3.81],[5.4,3.97],[5.6,4.25],[5.8,4.64],[6,4.26],[6.2,4],[6.4,3.86],[6.6,3.84],[6.8,3.94],[7,4.04],[7.2,4.02],[7.4,3.88],[7.6,3.62],[7.8,3.24]], "mode": "line", "color": "#24603a"}],
   "points": [{"x": 2.4, "y": 2.13, "label": "B"}, {"x": 3.6, "y": 3, "label": "C"}, {"x": 4.8, "y": 3.86, "label": "D"}, {"x": 6.8, "y": 3.94, "label": "P"}],
   "lines": [{"type": "vertical", "x": 2.4, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 3.6, "color": "#888", "dash": "4 4"},
             {"type": "vertical", "x": 4.8, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 5.8, "color": "#888", "dash": "4 4"},
@@ -87,7 +87,7 @@ Figure 8 shows the population $P(t)$ (in thousands) of a colony of Cyprian honey
 ```plot
 { "title": "Figure 8 — bee population P(t) (thousands)", "width": 460, "height": 300,
   "xRange": [0, 19], "yRange": [0, 80], "xStep": 3, "yStep": 20, "xLabel": "t (weeks)", "yLabel": "P",
-  "curves": [{"fn": "75/(1 + exp(-0.5*(x - 12)))", "domain": [0, 18], "color": "#b04a2f"}],
+  "curves": [{"fn": "75/(1 + exp(-0.5*(x - 12)))", "domain": [0, 18], "color": "#24603a"}],
   "points": [{"x": 12, "y": 37.5, "label": "inflection ≈ (12, 38)"}],
   "lines": [{"type": "horizontal", "y": 75, "color": "#888", "dash": "4 4"}] }
 ```
@@ -128,7 +128,7 @@ Now draw: put in the dashed asymptote $y = -2$. Start at the far left hugging it
 ```plot
 { "title": "Figure 9 — a possible f for Example 5", "width": 480, "height": 300,
   "xRange": [-6, 6], "yRange": [-2.5, 0.5], "xStep": 1, "yStep": 0.5,
-  "curves": [{"data": [[-6,-1.985],[-5.5,-1.967],[-5,-1.931],[-4.5,-1.867],[-4,-1.763],[-3.5,-1.607],[-3,-1.397],[-2.5,-1.139],[-2,-0.851],[-1.5,-0.564],[-1,-0.309],[-0.5,-0.11],[0,0.021],[0.5,0.088],[1,0.107],[1.5,0.095],[2,0.071],[2.5,0.046],[3,0.027],[3.5,0.014],[4,0.007],[4.5,0.003],[5,0.001],[5.5,0],[6,0]], "mode": "line", "color": "#b04a2f"}],
+  "curves": [{"data": [[-6,-1.985],[-5.5,-1.967],[-5,-1.931],[-4.5,-1.867],[-4,-1.763],[-3.5,-1.607],[-3,-1.397],[-2.5,-1.139],[-2,-0.851],[-1.5,-0.564],[-1,-0.309],[-0.5,-0.11],[0,0.021],[0.5,0.088],[1,0.107],[1.5,0.095],[2,0.071],[2.5,0.046],[3,0.027],[3.5,0.014],[4,0.007],[4.5,0.003],[5,0.001],[5.5,0],[6,0]], "mode": "line", "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": -2, "color": "#888", "dash": "4 4"}],
   "points": [{"x": -2, "y": -0.851, "label": "IP"}, {"x": 1, "y": 0.107, "label": "max"}, {"x": 2, "y": 0.071, "label": "IP"}],
   "annotations": [{"x": -4.8, "y": -2.25, "text": "y = −2"}] }
@@ -149,7 +149,7 @@ Why (a) holds: $f''(c) > 0$ and continuity of $f''$ force $f'' > 0$ on a small i
 ```plot
 { "title": "Figure 10 — f′(c) = 0, f″(c) > 0: local minimum", "width": 400, "height": 280,
   "xRange": [0, 4], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + 0.8*(x-2)^2", "domain": [0.2, 3.8], "color": "#b04a2f", "label": "f"}],
+  "curves": [{"fn": "1 + 0.8*(x-2)^2", "domain": [0.2, 3.8], "color": "#24603a", "label": "f"}],
   "lines": [{"type": "horizontal", "y": 1, "color": "#1f6fb2", "dash": "4 4"}],
   "points": [{"x": 2, "y": 1, "label": "P = (c, f(c))"}, {"x": 3.2, "y": 2.152, "label": "f(x)"}],
   "annotations": [{"x": 0.7, "y": 1.25, "text": "f′(c) = 0"}] }
@@ -190,7 +190,7 @@ The concavity flips at $x = 0$ (up to down) and at $x = 2$ (down to up), so the 
 ```plot
 { "title": "Figure 11 — y = x⁴ − 4x³", "width": 460, "height": 320,
   "xRange": [-1.5, 4.5], "yRange": [-30, 15], "xStep": 1, "yStep": 5,
-  "curves": [{"fn": "x^4 - 4*x^3", "color": "#b04a2f"}],
+  "curves": [{"fn": "x^4 - 4*x^3", "color": "#24603a"}],
   "points": [{"x": 0, "y": 0, "label": "(0, 0) IP"}, {"x": 2, "y": -16, "label": "(2, −16) IP"}, {"x": 3, "y": -27, "label": "(3, −27) min"}] }
 ```
 
@@ -236,7 +236,7 @@ The Second Derivative Test would work at $4$, but not at $0$ or $6$, where $f''$
 ```plot
 { "title": "Figure 12 — y = x^(2/3) (6 − x)^(1/3)", "width": 460, "height": 320,
   "xRange": [-2, 8], "yRange": [-5, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "cbrt(x*x)*cbrt(6 - x)", "color": "#b04a2f"}],
+  "curves": [{"fn": "cbrt(x*x)*cbrt(6 - x)", "color": "#24603a"}],
   "points": [{"x": 0, "y": 0, "label": "cusp (0, 0)"}, {"x": 4, "y": 3.175, "label": "(4, 2^(5/3))"}, {"x": 6, "y": 0, "label": "IP (6, 0)"}] }
 ```
 
@@ -273,8 +273,8 @@ Since $e^{1/x} > 0$ and $x^4 > 0$, the sign of $f''$ is the sign of $2x + 1$: $f
 ```plot
 { "title": "Figure 13(b, c) — y = e^(1/x)", "width": 460, "height": 320,
   "xRange": [-3, 3], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "exp(1/x)", "domain": [-3, -0.005], "color": "#b04a2f"},
-             {"fn": "exp(1/x)", "domain": [0.7, 3], "color": "#b04a2f"}],
+  "curves": [{"fn": "exp(1/x)", "domain": [-3, -0.005], "color": "#24603a"},
+             {"fn": "exp(1/x)", "domain": [0.7, 3], "color": "#24603a"}],
   "lines": [{"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 0, "y": 0, "style": "open"}, {"x": -0.5, "y": 0.1353, "label": "inflection (−1/2, e^−2)"}],
   "annotations": [{"x": 2.4, "y": 1.2, "text": "y = 1"}] }

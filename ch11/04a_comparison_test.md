@@ -27,7 +27,7 @@ The plot below shows both sequences of partial sums: the geometric one climbs to
   "xRange": [0, 11], "yRange": [0, 1.1], "xStep": 1, "yStep": 0.2, "xLabel": "n", "yLabel": "partial sum",
   "curves": [
     {"data": [[1,0.5],[2,0.75],[3,0.875],[4,0.9375],[5,0.9688],[6,0.9844],[7,0.9922],[8,0.9961],[9,0.998],[10,0.999]], "mode": "scatter", "color": "#1f6fb2", "label": "tₙ for Σ 1/2ⁿ"},
-    {"data": [[1,0.3333],[2,0.5333],[3,0.6444],[4,0.7033],[5,0.7336],[6,0.749],[7,0.7567],[8,0.7606],[9,0.7625],[10,0.7635]], "mode": "scatter", "color": "#b04a2f", "label": "sₙ for Σ 1/(2ⁿ+1)"}
+    {"data": [[1,0.3333],[2,0.5333],[3,0.6444],[4,0.7033],[5,0.7336],[6,0.749],[7,0.7567],[8,0.7606],[9,0.7625],[10,0.7635]], "mode": "scatter", "color": "#24603a", "label": "sₙ for Σ 1/(2ⁿ+1)"}
   ],
   "lines": [{"type": "horizontal", "y": 1, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 7.5, "y": 1.05, "text": "bound: 1", "color": "#555"}] }
@@ -110,7 +110,7 @@ The harmonic series $\sum 1/n$ diverges ($p$-series with $p = 1$). The inequalit
 { "title": "Illustration — y = ln x / x versus y = 1/x", "width": 480, "height": 300,
   "xRange": [0.5, 20], "yRange": [0, 1.2], "xStep": 2, "yStep": 0.2,
   "curves": [
-    {"fn": "log(x)/x", "domain": [1, 20], "color": "#b04a2f", "label": "y = ln x / x"},
+    {"fn": "log(x)/x", "domain": [1, 20], "color": "#24603a", "label": "y = ln x / x"},
     {"fn": "1/x", "domain": [0.85, 20], "color": "#1f6fb2", "label": "y = 1/x"}
   ],
   "lines": [{"type": "vertical", "x": 2.71828, "color": "#888", "dash": "4 4"}],
@@ -123,7 +123,7 @@ Both sequences of partial sums grow without bound; from $n = 3$ on the tested se
 { "title": "Illustration — partial sums of Σ ln n / n and of the harmonic series", "width": 480, "height": 300,
   "xRange": [0, 21], "yRange": [0, 5], "xStep": 2, "yStep": 1, "xLabel": "n", "yLabel": "partial sum",
   "curves": [
-    {"data": [[1,0],[2,0.3466],[3,0.7128],[4,1.0594],[5,1.3812],[6,1.6799],[7,1.9579],[8,2.2178],[9,2.4619],[10,2.6922],[11,2.9102],[12,3.1172],[13,3.3145],[14,3.5031],[15,3.6836],[16,3.8569],[17,4.0235],[18,4.1841],[19,4.3391],[20,4.4889]], "mode": "scatter", "color": "#b04a2f", "label": "Σ ln k / k"},
+    {"data": [[1,0],[2,0.3466],[3,0.7128],[4,1.0594],[5,1.3812],[6,1.6799],[7,1.9579],[8,2.2178],[9,2.4619],[10,2.6922],[11,2.9102],[12,3.1172],[13,3.3145],[14,3.5031],[15,3.6836],[16,3.8569],[17,4.0235],[18,4.1841],[19,4.3391],[20,4.4889]], "mode": "scatter", "color": "#24603a", "label": "Σ ln k / k"},
     {"data": [[1,1],[2,1.5],[3,1.8333],[4,2.0833],[5,2.2833],[6,2.45],[7,2.5929],[8,2.7179],[9,2.829],[10,2.929],[11,3.0199],[12,3.1032],[13,3.1801],[14,3.2516],[15,3.3182],[16,3.3807],[17,3.4396],[18,3.4951],[19,3.5477],[20,3.5977]], "mode": "scatter", "color": "#1f6fb2", "label": "Σ 1/k"}
   ] }
 ```

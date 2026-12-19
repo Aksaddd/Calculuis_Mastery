@@ -28,7 +28,7 @@ The function never touches zero, never goes negative, and is defined for *every*
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "pow(2, x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "pow(2, x)", "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": 0, "y": 1, "style": "filled", "color": "#1f2430", "label": "(0, 1)", "labelDx": -8, "labelDy": -8},
@@ -102,13 +102,13 @@ $$\text{domain} = (0, \infty), \qquad \text{range} = (-\infty, \infty)$$
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "log(x) / log(2)",  "domain": [0.05, 8], "color": "#b04a2f", "width": 1.8},
+    {"fn": "log(x) / log(2)",  "domain": [0.05, 8], "color": "#24603a", "width": 1.8},
     {"fn": "log(x) / log(3)",  "domain": [0.05, 8], "color": "#c87d3b", "width": 1.8},
     {"fn": "log(x) / log(5)",  "domain": [0.05, 8], "color": "#5a8f3a", "width": 1.8},
     {"fn": "log(x) / log(10)", "domain": [0.05, 8], "color": "#2867b2", "width": 1.8}
   ],
   "annotations": [
-    {"x": 7.5, "y": 2.95, "text": "log₂ x",  "color": "#b04a2f", "anchor": "end"},
+    {"x": 7.5, "y": 2.95, "text": "log₂ x",  "color": "#24603a", "anchor": "end"},
     {"x": 7.5, "y": 1.85, "text": "log₃ x",  "color": "#c87d3b", "anchor": "end"},
     {"x": 7.5, "y": 1.30, "text": "log₅ x",  "color": "#5a8f3a", "anchor": "end"},
     {"x": 7.5, "y": 0.95, "text": "log₁₀ x", "color": "#2867b2", "anchor": "end"}

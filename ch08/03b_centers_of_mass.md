@@ -267,7 +267,7 @@ If $\mathcal R$ lies between $y = f(x)$ and $y = g(x)$ with $f(x) \ge g(x)$ on $
 { "title": "Figure 13 — between y = f(x) and y = g(x)", "width": 420, "height": 280,
   "xRange": [0, 7], "yRange": [0, 3.5], "xStep": 1, "yStep": 1,
   "fills": [{"fn": "2.5 + 0.4*sin(x)", "fn2": "0.5 + 0.08*(x-3)^2", "domain": [1, 6]},
-            {"polygon": [[3.4,0.513],[3.8,0.551],[3.8,2.256],[3.4,2.394]], "color": "#b04a2f", "opacity": 0.5}],
+            {"polygon": [[3.4,0.513],[3.8,0.551],[3.8,2.256],[3.4,2.394]], "color": "#24603a", "opacity": 0.5}],
   "curves": [{"fn": "2.5 + 0.4*sin(x)", "domain": [0.5, 6.5], "label": "y = f(x)"},
              {"fn": "0.5 + 0.08*(x-3)^2", "domain": [0.5, 6.5], "color": "#2e8b57", "label": "y = g(x)"}],
   "points": [{"x": 3.6, "y": 1.43, "label": "Cᵢ"}],
@@ -341,7 +341,7 @@ where $r$ is the radius of the tube and $R$ the distance from the axis to the tu
   "box": {"x": [-4, 4], "y": [-4, 4], "z": [-2, 2]}, "aspect": "equal",
   "paramSurfaces": [{"x": "(3 + cos(v))*cos(u)", "y": "(3 + cos(v))*sin(u)", "z": "sin(v)",
                      "u": [0, 6.2832], "v": [0, 6.2832], "grid": 28, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "3*cos(t)", "y": "3*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "3*cos(t)", "y": "3*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"}] }
 ```
 
 ---

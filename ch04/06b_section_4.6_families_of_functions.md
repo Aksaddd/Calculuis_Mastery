@@ -44,7 +44,7 @@ The factored form is informative: $f'(x) = 0$ either when $1 + 2\cos 2x = 0$ (th
 { "title": "Figure 16 — f and f′", "width": 460, "height": 300,
   "xRange": [0, 3.1416], "yRange": [-1.2, 1.2], "xStep": 0.5, "yStep": 0.4,
   "curves": [{"fn": "sin(x + sin(2*x))", "label": "y = f(x)"},
-             {"fn": "cos(x + sin(2*x))*(1 + 2*cos(2*x))", "color": "#b04a2f", "label": "y = f′(x)"}] }
+             {"fn": "cos(x + sin(2*x))*(1 + 2*cos(2*x))", "color": "#24603a", "label": "y = f′(x)"}] }
 ```
 
 Zooming in on each zero of $f'$ and applying the First Derivative Test gives, to one decimal place:

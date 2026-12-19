@@ -21,10 +21,10 @@ Nothing changes in three dimensions except that one more coordinate enters the P
   "box": {"x": [-2.5, 2.5], "y": [-2.5, 2.5], "z": [0, 3]},
   "curves3d": [
     {"x": "2*cos(t)", "y": "2*sin(t)", "z": "0.5*t + 0.3*sin(2*t)", "t": [0, 4.8], "color": "#1f6fb2"},
-    {"x": "2 + (-1.275)*t", "y": "0 + (1.864)*t", "z": "0 + (0.803)*t", "t": [0, 1], "color": "#b04a2f"},
-    {"x": "0.725 + (-2.2)*t", "y": "1.864 + (-0.513)*t", "z": "0.803 + (0.098)*t", "t": [0, 1], "color": "#b04a2f"},
-    {"x": "-1.475 + (-0.319)*t", "y": "1.351 + (-2.236)*t", "z": "0.901 + (1.137)*t", "t": [0, 1], "color": "#b04a2f"},
-    {"x": "-1.794 + (1.969)*t", "y": "-0.885 + (-1.107)*t", "z": "2.038 + (0.31)*t", "t": [0, 1], "color": "#b04a2f"}
+    {"x": "2 + (-1.275)*t", "y": "0 + (1.864)*t", "z": "0 + (0.803)*t", "t": [0, 1], "color": "#24603a"},
+    {"x": "0.725 + (-2.2)*t", "y": "1.864 + (-0.513)*t", "z": "0.803 + (0.098)*t", "t": [0, 1], "color": "#24603a"},
+    {"x": "-1.475 + (-0.319)*t", "y": "1.351 + (-2.236)*t", "z": "0.901 + (1.137)*t", "t": [0, 1], "color": "#24603a"},
+    {"x": "-1.794 + (1.969)*t", "y": "-0.885 + (-1.107)*t", "z": "2.038 + (0.31)*t", "t": [0, 1], "color": "#24603a"}
   ],
   "points3d": [{"at": [2, 0, 0]}, {"at": [0.725, 1.864, 0.803]}, {"at": [-1.475, 1.351, 0.901]}, {"at": [-1.794, -0.885, 2.038]}, {"at": [0.175, -1.992, 2.348]}] }
 ```
@@ -94,7 +94,7 @@ Now let $C$ be given by $\mathbf r(t) = f(t)\mathbf i + g(t)\mathbf j + h(t)\mat
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]},
   "curves3d": [
     {"x": "1.5 + cos(t)", "y": "0.6 + 0.5*t", "z": "1 + 0.8*sin(1.5*t)", "t": [0, 4], "color": "#1f6fb2"},
-    {"x": "1.5 + cos(t)", "y": "0.6 + 0.5*t", "z": "1 + 0.8*sin(1.5*t)", "t": [0, 2.2], "color": "#b04a2f"}
+    {"x": "1.5 + cos(t)", "y": "0.6 + 0.5*t", "z": "1 + 0.8*sin(1.5*t)", "t": [0, 2.2], "color": "#24603a"}
   ],
   "vectors3d": [{"from": [0, 0, 0], "to": [2.5, 0.6, 1], "label": "r(a)"}, {"from": [0, 0, 0], "to": [0.912, 1.7, 0.94], "label": "r(t)"}],
   "points3d": [{"at": [2.0, 1.2, 1.9], "label": "s(t)"}] }
@@ -222,8 +222,8 @@ Both the formula and the graph (Figure 5) show $\kappa(x) \to 0$ as $x \to \pm\i
 
 ```plot
 { "title": "Figure 5 — y = x² and its curvature y = κ(x)", "width": 460, "height": 320, "xRange": [-1.6, 1.6], "yRange": [0, 2.5],
-  "curves": [{"fn": "x*x", "color": "#1f6fb2", "label": "y = x²"}, {"fn": "2/pow(1 + 4*x*x, 1.5)", "color": "#b04a2f", "label": "y = κ(x)"}],
-  "annotations": [{"x": 1.25, "y": 2.15, "text": "y = x²", "color": "#1f6fb2"}, {"x": 0.55, "y": 1.2, "text": "y = κ(x)", "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "color": "#1f6fb2", "label": "y = x²"}, {"fn": "2/pow(1 + 4*x*x, 1.5)", "color": "#24603a", "label": "y = κ(x)"}],
+  "annotations": [{"x": 1.25, "y": 2.15, "text": "y = x²", "color": "#1f6fb2"}, {"x": 0.55, "y": 1.2, "text": "y = κ(x)", "color": "#24603a"}],
   "points": [{"x": 0, "y": 2, "label": "κ(0) = 2"}] }
 ```
 
@@ -299,7 +299,7 @@ $$1(x - 0) + 0(y - 1) + 1\left(z - \frac\pi2\right) = 0 \quad\text{or}\quad z = 
 { "type": "3d", "title": "Figure 8 — Osculating plane z = −x + π/2 at P(0, 1, π/2)", "width": 460, "height": 400,
   "box": {"x": [-1.5, 1.5], "y": [-1.5, 1.5], "z": [-1, 4.2]},
   "paramSurfaces": [{"x": "u", "y": "v", "z": "-u + 1.5708", "u": [-1.5, 1.5], "v": [-1.5, 1.5], "grid": 10, "color": "#9bbbe0"}],
-  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [-0.8, 4.2], "color": "#b04a2f"}],
+  "curves3d": [{"x": "cos(t)", "y": "sin(t)", "z": "t", "t": [-0.8, 4.2], "color": "#24603a"}],
   "points3d": [{"at": [0, 1, 1.5708], "label": "P"}] }
 ```
 
@@ -318,9 +318,9 @@ Notice how closely circle and parabola agree near the origin (Figure 9), much be
 
 ```plot
 { "title": "Figure 9 — The osculating circle of y = x² at (0, 0)", "width": 400, "height": 360, "xRange": [-1.5, 1.5], "yRange": [-0.3, 2.2],
-  "curves": [{"fn": "x*x", "color": "#1f6fb2", "label": "y = x²"}, {"param": {"x": "0.5*cos(t)", "y": "0.5 + 0.5*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "color": "#1f6fb2", "label": "y = x²"}, {"param": {"x": "0.5*cos(t)", "y": "0.5 + 0.5*sin(t)"}, "t": [0, 6.2832], "color": "#24603a"}],
   "points": [{"x": 0, "y": 0.5, "label": "(0, ½)"}, {"x": 0, "y": 0}],
-  "annotations": [{"x": -1.05, "y": 1.2, "text": "osculating circle", "color": "#b04a2f"}, {"x": 1.25, "y": 1.95, "text": "y = x²", "color": "#1f6fb2"}] }
+  "annotations": [{"x": -1.05, "y": 1.2, "text": "osculating circle", "color": "#24603a"}, {"x": 1.25, "y": 1.95, "text": "y = x²", "color": "#1f6fb2"}] }
 ```
 
 ## Summary of formulas

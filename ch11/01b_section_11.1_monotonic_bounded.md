@@ -73,11 +73,11 @@ and Theorem 6 gives $\lim_{n\to\infty} r^n = 0$.
 { "title": "Figure 11 (left) — r > 1, r = 1, 0 < r < 1", "width": 420, "height": 280,
   "xRange": [0, 10.5], "yRange": [0, 4.5], "xStep": 1, "yStep": 1, "xLabel": "n", "yLabel": "aₙ",
   "curves": [
-    {"data": [[1,1.2],[2,1.44],[3,1.728],[4,2.0736],[5,2.4883],[6,2.986],[7,3.5832],[8,4.2998]], "mode": "scatter", "color": "#b04a2f"},
+    {"data": [[1,1.2],[2,1.44],[3,1.728],[4,2.0736],[5,2.4883],[6,2.986],[7,3.5832],[8,4.2998]], "mode": "scatter", "color": "#24603a"},
     {"data": [[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[7,1],[8,1],[9,1],[10,1]], "mode": "scatter", "color": "#2e8b57"},
     {"data": [[1,0.7],[2,0.49],[3,0.343],[4,0.2401],[5,0.1681],[6,0.1176],[7,0.0824],[8,0.0576],[9,0.0404],[10,0.0282]], "mode": "scatter", "color": "#1f6fb2"}
   ],
-  "annotations": [{"x": 7.2, "y": 4.2, "text": "r > 1", "color": "#b04a2f"}, {"x": 9.3, "y": 1.25, "text": "r = 1", "color": "#2e8b57"}, {"x": 8.6, "y": 0.35, "text": "0 < r < 1", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 7.2, "y": 4.2, "text": "r > 1", "color": "#24603a"}, {"x": 9.3, "y": 1.25, "text": "r = 1", "color": "#2e8b57"}, {"x": 8.6, "y": 0.35, "text": "0 < r < 1", "color": "#1f6fb2"}] }
 ```
 
 ```plot
@@ -85,9 +85,9 @@ and Theorem 6 gives $\lim_{n\to\infty} r^n = 0$.
   "xRange": [0, 10.5], "yRange": [-4, 4.5], "xStep": 1, "yStep": 1, "xLabel": "n", "yLabel": "aₙ",
   "curves": [
     {"data": [[1,-0.6],[2,0.36],[3,-0.216],[4,0.1296],[5,-0.0778],[6,0.0467],[7,-0.028],[8,0.0168],[9,-0.0101],[10,0.006]], "mode": "scatter", "color": "#1f6fb2"},
-    {"data": [[1,-1.15],[2,1.3225],[3,-1.5209],[4,1.749],[5,-2.0114],[6,2.3131],[7,-2.66],[8,3.059],[9,-3.5179],[10,4.0456]], "mode": "scatter", "color": "#b04a2f"}
+    {"data": [[1,-1.15],[2,1.3225],[3,-1.5209],[4,1.749],[5,-2.0114],[6,2.3131],[7,-2.66],[8,3.059],[9,-3.5179],[10,4.0456]], "mode": "scatter", "color": "#24603a"}
   ],
-  "annotations": [{"x": 2.6, "y": 0.75, "text": "−1 < r < 0", "color": "#1f6fb2"}, {"x": 8, "y": -3.6, "text": "r < −1", "color": "#b04a2f"}] }
+  "annotations": [{"x": 2.6, "y": 0.75, "text": "−1 < r < 0", "color": "#1f6fb2"}, {"x": 8, "y": -3.6, "text": "r < −1", "color": "#24603a"}] }
 ```
 
 Example 10 is used so often that Stewart boxes it.
@@ -167,9 +167,9 @@ Together, though, they do force convergence. Picture an increasing sequence that
 ```plot
 { "title": "Figure 12 — increasing and bounded above by M", "width": 460, "height": 280,
   "xRange": [0, 15], "yRange": [0, 2.6], "xStep": 1, "yStep": 0.5, "xLabel": "n", "yLabel": "aₙ",
-  "lines": [{"type": "horizontal", "y": 2.4, "color": "#b04a2f", "dash": "4 4"}, {"type": "horizontal", "y": 2, "color": "#888", "dash": "2 3"}],
+  "lines": [{"type": "horizontal", "y": 2.4, "color": "#24603a", "dash": "4 4"}, {"type": "horizontal", "y": 2, "color": "#888", "dash": "2 3"}],
   "curves": [{"data": [[1,0.5],[2,1.25],[3,1.5],[4,1.625],[5,1.7],[6,1.75],[7,1.7857],[8,1.8125],[9,1.8333],[10,1.85],[11,1.8636],[12,1.875],[13,1.8846],[14,1.8929]], "mode": "scatter"}],
-  "annotations": [{"x": 0.5, "y": 2.5, "text": "M", "color": "#b04a2f"}, {"x": 0.5, "y": 2.1, "text": "L"}] }
+  "annotations": [{"x": 0.5, "y": 2.5, "text": "M", "color": "#24603a"}, {"x": 0.5, "y": 2.1, "text": "L"}] }
 ```
 
 The proof rests on the **Completeness Axiom** for the real numbers $\mathbb{R}$: if $S$ is a nonempty set of real numbers with an upper bound $M$ (that is, $x \le M$ for all $x$ in $S$), then $S$ has a **least upper bound** $b$. That means $b$ is an upper bound for $S$, and $b \le M$ for every other upper bound $M$. The axiom says the real line has no gaps or holes. It is exactly what fails for the rationals: the increasing rational sequence $1, 1.4, 1.41, 1.414, \ldots$ has no rational limit, because its limit $\sqrt2$ is missing from $\mathbb{Q}$.

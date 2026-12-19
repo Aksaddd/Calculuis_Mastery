@@ -75,7 +75,7 @@ Compare Section 2.4: the only change is that "$|x - a| < \delta$" (an interval) 
   "curves": [
     {"param": {"x": "2 + 1.2*cos(t)", "y": "2 + 1.2*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"},
     {"fn": "0.3", "domain": [5, 8.8], "color": "#333"},
-    {"fn": "0.3", "domain": [6.1, 7.7], "color": "#b04a2f", "width": 4}
+    {"fn": "0.3", "domain": [6.1, 7.7], "color": "#24603a", "width": 4}
   ],
   "fills": [{"polygon": [[2,0.8],[2.84,1.15],[3.2,2],[2.84,2.85],[2,3.2],[1.15,2.85],[0.8,2],[1.15,1.15]], "color": "#1f6fb2", "opacity": 0.15}],
   "points": [
@@ -103,8 +103,8 @@ Compare Section 2.4: the only change is that "$|x - a| < \delta$" (an interval) 
     {"x": "u", "y": "v", "z": "2.1", "u": [-2, 2], "v": [-2, 2], "grid": 4, "color": "#e0a050"}
   ],
   "curves3d": [
-    {"x": "0.5 + 0.6*cos(t)", "y": "0.5 + 0.6*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#b04a2f"},
-    {"x": "0.5 + 0.6*cos(t)", "y": "0.5 + 0.6*sin(t)", "z": "2.5 + 0.35*(0.5 + 0.6*cos(t)) - 0.25*(0.5 + 0.6*sin(t)) + 0.15*(0.5 + 0.6*cos(t))*(0.5 + 0.6*sin(t))", "t": [0, 6.2832], "color": "#b04a2f"}
+    {"x": "0.5 + 0.6*cos(t)", "y": "0.5 + 0.6*sin(t)", "z": "0", "t": [0, 6.2832], "color": "#24603a"},
+    {"x": "0.5 + 0.6*cos(t)", "y": "0.5 + 0.6*sin(t)", "z": "2.5 + 0.35*(0.5 + 0.6*cos(t)) - 0.25*(0.5 + 0.6*sin(t)) + 0.15*(0.5 + 0.6*cos(t))*(0.5 + 0.6*sin(t))", "t": [0, 6.2832], "color": "#24603a"}
   ],
   "points3d": [{"at": [0.5, 0.5, 0], "label": "(a, b)"}, {"at": [0, 0, 2.9], "label": "L + ε"}, {"at": [0, 0, 2.1], "label": "L − ε"}] }
 ```
@@ -122,7 +122,7 @@ In one variable, $x$ can only approach $a$ from the left or from the right, and 
     {"data": [[3.6, 3.6], [2, 2]], "mode": "line", "arrow": true, "color": "#1f6fb2"},
     {"data": [[2, 0.2], [2, 2]], "mode": "line", "arrow": true, "color": "#1f6fb2"},
     {"param": {"x": "2 + 1.6*(1 - t)", "y": "2 - 1.6*(1 - t)*(1 - t)"}, "t": [0, 1], "arrow": true, "color": "#2f8f4e"},
-    {"param": {"x": "2 + (1.4 - 1.4*t/12)*cos(t)", "y": "2 + (1.4 - 1.4*t/12)*sin(t)"}, "t": [0, 11.9], "arrow": true, "color": "#b04a2f"}
+    {"param": {"x": "2 + (1.4 - 1.4*t/12)*cos(t)", "y": "2 + (1.4 - 1.4*t/12)*sin(t)"}, "t": [0, 11.9], "arrow": true, "color": "#24603a"}
   ],
   "points": [{"x": 2, "y": 2, "label": "(a, b)"}],
   "annotations": [{"x": 0.15, "y": 0.2, "text": "0"}] }
@@ -152,9 +152,9 @@ Two lines into the origin give two different limits, $1$ and $-1$, so the limit 
 
 ```plot
 { "title": "Figure 4 — values of (x² − y²)/(x² + y²) on the axes", "width": 380, "height": 320, "xRange": [-3, 3], "yRange": [-3, 3],
-  "curves": [{"fn": "0", "domain": [-3, 3], "color": "#1f6fb2", "width": 3}, {"param": {"x": "0", "y": "t"}, "t": [-3, 3], "color": "#b04a2f", "width": 3}],
+  "curves": [{"fn": "0", "domain": [-3, 3], "color": "#1f6fb2", "width": 3}, {"param": {"x": "0", "y": "t"}, "t": [-3, 3], "color": "#24603a", "width": 3}],
   "points": [{"x": 0, "y": 0, "style": "open"}],
-  "annotations": [{"x": 2, "y": 0.35, "text": "f = 1", "color": "#1f6fb2"}, {"x": 0.6, "y": 2.2, "text": "f = −1", "color": "#b04a2f"}] }
+  "annotations": [{"x": 2, "y": 0.35, "text": "f = 1", "color": "#1f6fb2"}, {"x": 0.6, "y": 2.2, "text": "f = −1", "color": "#24603a"}] }
 ```
 
 ### Example 2 — Both axes agree, yet the limit fails
@@ -175,9 +175,9 @@ The trap here is stopping after the axes. A good habit: after the axes, always t
 
 ```plot
 { "title": "Figure 5 — values of xy/(x² + y²) on three lines", "width": 380, "height": 320, "xRange": [-3, 3], "yRange": [-3, 3],
-  "curves": [{"fn": "0", "color": "#1f6fb2", "width": 3}, {"param": {"x": "0", "y": "t"}, "t": [-3, 3], "color": "#1f6fb2", "width": 3}, {"fn": "x", "color": "#b04a2f", "width": 3}],
+  "curves": [{"fn": "0", "color": "#1f6fb2", "width": 3}, {"param": {"x": "0", "y": "t"}, "t": [-3, 3], "color": "#1f6fb2", "width": 3}, {"fn": "x", "color": "#24603a", "width": 3}],
   "points": [{"x": 0, "y": 0, "style": "open"}],
-  "annotations": [{"x": 2.3, "y": 0.35, "text": "f = 0", "color": "#1f6fb2"}, {"x": 0.55, "y": -2.3, "text": "f = 0", "color": "#1f6fb2"}, {"x": 1.4, "y": 2.3, "text": "y = x, f = 1/2", "color": "#b04a2f"}] }
+  "annotations": [{"x": 2.3, "y": 0.35, "text": "f = 0", "color": "#1f6fb2"}, {"x": 0.55, "y": -2.3, "text": "f = 0", "color": "#1f6fb2"}, {"x": 1.4, "y": 2.3, "text": "y = x, f = 1/2", "color": "#24603a"}] }
 ```
 
 The surface itself makes the failure visible. Above the line $y = x$ the graph sits at constant height $\tfrac12$ (a ridge), above $y = -x$ at height $-\tfrac12$ (a valley), and above the axes at height $0$. All of these lines meet at the origin, so the surface is torn there. In polar coordinates $f = \tfrac12\sin 2\theta$: it depends only on the angle $\theta$, not on the distance $r$.
@@ -210,7 +210,7 @@ How to find the "bad" path: balance the terms in the denominator. Here $x^2$ and
 { "type": "3d", "title": "Figure 7 — f(x, y) = xy²/(x² + y⁴)", "width": 480, "height": 380,
   "box": {"x": [-2, 2], "y": [-2, 2], "z": [-0.5, 0.5]}, "axesLabels": ["x", "y", "z"],
   "surfaces": [{"fn": "x*y*y/(x*x + y*y*y*y + 1e-9)", "x": [-2, 2], "y": [-2, 2], "grid": 41, "color": "#5b8fd1"}],
-  "curves3d": [{"x": "t*t", "y": "t", "z": "0.5", "t": [-1.4, 1.4], "color": "#b04a2f"}] }
+  "curves3d": [{"x": "t*t", "y": "t", "z": "0.5", "t": [-1.4, 1.4], "color": "#24603a"}] }
 ```
 
 ## Limits that do exist

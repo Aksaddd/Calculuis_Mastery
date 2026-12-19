@@ -26,7 +26,7 @@ Now take an arbitrary point $P(x, y, z)$ on $L$. Write $\mathbf r_0$ for the pos
   "vectors3d": [
     {"from": [0, 0, 0], "to": [3, 0.5, 1], "label": "r₀", "color": "#1f6fb2"},
     {"from": [0, 0, 0], "to": [1.6, 2.6, 2.4], "label": "r", "color": "#1f6fb2"},
-    {"from": [3, 0.5, 1], "to": [1.6, 2.6, 2.4], "label": "a", "color": "#b04a2f"},
+    {"from": [3, 0.5, 1], "to": [1.6, 2.6, 2.4], "label": "a", "color": "#24603a"},
     {"from": [3.2, 1.6, 0.3], "to": [2.4, 2.8, 1.1], "label": "v", "color": "#2f8f4a"}
   ],
   "points3d": [{"at": [3, 0.5, 1], "label": "P₀"}, {"at": [1.6, 2.6, 2.4], "label": "P"}] }
@@ -41,7 +41,7 @@ Think of $t$ as time and $\mathbf r$ as the location of a particle: at $t = 0$ i
   "box": {"x": [0, 4], "y": [-1, 4], "z": [0, 4]}, "axesLabels": ["x", "y", "z"],
   "curves3d": [
     {"x": "2 - t", "y": "1 + 1.5*t", "z": "2 + 0.5*t", "t": [0, 1.8], "color": "#2f8f4a", "width": 2},
-    {"x": "2 - t", "y": "1 + 1.5*t", "z": "2 + 0.5*t", "t": [-1.4, 0], "color": "#b04a2f", "width": 2}
+    {"x": "2 - t", "y": "1 + 1.5*t", "z": "2 + 0.5*t", "t": [-1.4, 0], "color": "#24603a", "width": 2}
   ],
   "vectors3d": [{"from": [0, 0, 0], "to": [2, 1, 2], "label": "r₀", "color": "#1f6fb2"}],
   "points3d": [{"at": [2, 1, 2], "label": "t = 0"}, {"at": [0.6, 3.1, 2.7], "label": "t > 0"}, {"at": [3.2, -0.8, 1.4], "label": "t < 0"}] }
@@ -78,7 +78,7 @@ $$x = 5 + t \qquad y = 1 + 4t \qquad z = 3 - 2t .$$
   "curves3d": [{"x": "5 + t", "y": "1 + 4*t", "z": "3 - 2*t", "t": [-1.2, 1.2], "color": "#555", "width": 2}],
   "vectors3d": [
     {"from": [0, 0, 0], "to": [5, 1, 3], "label": "r₀", "color": "#1f6fb2"},
-    {"from": [5, 1, 3], "to": [6, 5, 1], "label": "v = i + 4j − 2k", "color": "#b04a2f"}
+    {"from": [5, 1, 3], "to": [6, 5, 1], "label": "v = i + 4j − 2k", "color": "#24603a"}
   ],
   "points3d": [{"at": [5, 1, 3], "label": "(5, 1, 3)"}, {"at": [6, 5, 1], "label": "(6, 5, 1)"}, {"at": [4, -3, 5], "label": "(4, −3, 5)"}] }
 ```
@@ -120,7 +120,7 @@ The first equality gives $x = 2 + \tfrac34 = \tfrac{11}{4}$; the second gives $y
 { "type": "3d", "title": "Figure 4 — the line through A and B meets the xy-plane at P", "width": 460, "height": 380,
   "box": {"x": [0, 4], "y": [-2, 5], "z": [-4, 2]}, "axesLabels": ["x", "y", "z"],
   "surfaces": [{"fn": "0", "x": [0, 4], "y": [-2, 5], "grid": 8, "color": "#c9d6e8"}],
-  "curves3d": [{"x": "2 + t", "y": "4 - 5*t", "z": "-3 + 4*t", "t": [-0.2, 1.2], "color": "#b04a2f", "width": 2}],
+  "curves3d": [{"x": "2 + t", "y": "4 - 5*t", "z": "-3 + 4*t", "t": [-0.2, 1.2], "color": "#24603a", "width": 2}],
   "points3d": [{"at": [2, 4, -3], "label": "A(2, 4, −3)"}, {"at": [3, -1, 1], "label": "B(3, −1, 1)"}, {"at": [2.75, 0.25, 0], "label": "P"}] }
 ```
 
@@ -169,7 +169,7 @@ Always use the third equation as the check. Any two of the three equations can u
 { "type": "3d", "title": "Figure 5 — the skew lines L₁ and L₂", "width": 460, "height": 380,
   "box": {"x": [-5, 5], "y": [-5, 10], "z": [-5, 5]}, "axesLabels": ["x", "y", "z"],
   "curves3d": [
-    {"x": "1 + t", "y": "-2 + 3*t", "z": "4 - t", "t": [-1, 4], "color": "#b04a2f", "width": 2},
+    {"x": "1 + t", "y": "-2 + 3*t", "z": "4 - t", "t": [-1, 4], "color": "#24603a", "width": 2},
     {"x": "2*t", "y": "3 + t", "z": "-3 + 4*t", "t": [-0.5, 2], "color": "#1f6fb2", "width": 2}
   ],
   "points3d": [{"at": [0, -5, 5], "label": "L₁"}, {"at": [4, 5, 5], "label": "L₂"}] }

@@ -81,17 +81,17 @@ Note 3 is really just linear approximation in disguise. Near $a$, $f(x) \approx 
 
 ```plot
 { "title": "Figure 1 (top) — f and g both vanish at x = a", "width": 460, "height": 280, "xRange": [-0.5, 3], "yRange": [-1.5, 2.5],
-  "curves": [{"fn": "1.3*(x-1) + 0.35*(x-1)^2", "color": "#b04a2f", "label": "f"},
+  "curves": [{"fn": "1.3*(x-1) + 0.35*(x-1)^2", "color": "#24603a", "label": "f"},
              {"fn": "0.6*sin(x-1) - 0.25*(x-1)^2 + 0.1*(x-1)^3", "color": "#1f6fb2", "label": "g"}],
   "points": [{"x": 1, "y": 0, "label": "a"}],
-  "annotations": [{"x": 2.6, "y": 2.3, "text": "f", "color": "#b04a2f"}, {"x": 2.7, "y": 0.1, "text": "g", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 2.6, "y": 2.3, "text": "f", "color": "#24603a"}, {"x": 2.7, "y": 0.1, "text": "g", "color": "#1f6fb2"}] }
 ```
 
 ```plot
 { "title": "Figure 1 (bottom) — the linear case: ratio m₁/m₂", "width": 460, "height": 280, "xRange": [-0.5, 3], "yRange": [-1.5, 2.5],
-  "curves": [{"fn": "1.3*(x-1)", "color": "#b04a2f"}, {"fn": "0.6*(x-1)", "color": "#1f6fb2"}],
+  "curves": [{"fn": "1.3*(x-1)", "color": "#24603a"}, {"fn": "0.6*(x-1)", "color": "#1f6fb2"}],
   "points": [{"x": 1, "y": 0, "label": "a"}],
-  "annotations": [{"x": 2.2, "y": 2.2, "text": "y = m₁(x − a)", "color": "#b04a2f"}, {"x": 2.3, "y": 0.5, "text": "y = m₂(x − a)", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 2.2, "y": 2.2, "text": "y = m₁(x − a)", "color": "#24603a"}, {"x": 2.3, "y": 0.5, "text": "y = m₂(x − a)", "color": "#1f6fb2"}] }
 ```
 
 **Where this goes later.** L'Hospital's Rule is the workhorse behind growth-rate comparisons ("exponentials beat powers, powers beat logs", Exercises 69–70), which you will lean on constantly in Chapter 11 when testing series for convergence, and in probability when you check that tails such as $x^n e^{-x}$ vanish so that moments of an exponential or gamma distribution are finite. In Section 11.10 you will see it from another angle: Taylor series make most $\tfrac{0}{0}$ limits transparent.

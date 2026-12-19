@@ -238,7 +238,7 @@ $$y_0 y = 2p(x + x_0)$$
 ```plot
 { "title": "Exercise 63 — α = β at P", "width": 460, "height": 320, "xRange": [-6, 7], "yRange": [-4, 5], "xStep": 1, "yStep": 1,
   "curves": [{"param": {"x": "5*cos(t)", "y": "3*sin(t)"}, "t": [0, 6.2832]},
-             {"fn": "(1 - 0.12*x)*9/2.4", "domain": [0.5, 6], "color": "#b04a2f", "label": "tangent"}],
+             {"fn": "(1 - 0.12*x)*9/2.4", "domain": [0.5, 6], "color": "#24603a", "label": "tangent"}],
   "arrows": [{"from": [-4, 0], "to": [3, 2.4], "color": "#2e8b57"}, {"from": [3, 2.4], "to": [4, 0], "color": "#2e8b57"}],
   "points": [{"x": -4, "y": 0, "label": "F₁"}, {"x": 4, "y": 0, "label": "F₂"}, {"x": 3, "y": 2.4, "label": "P(x₁, y₁)"}],
   "annotations": [{"x": 2.1, "y": 2.75, "text": "α"}, {"x": 3.5, "y": 1.75, "text": "β"}] }
@@ -252,7 +252,7 @@ $$y_0 y = 2p(x + x_0)$$
 { "title": "Exercise 64 — the tangent at P bisects angle F₁PF₂", "width": 460, "height": 340, "xRange": [-8, 8], "yRange": [-6, 7], "xStep": 2, "yStep": 2,
   "curves": [{"param": {"x": "3*cosh(t)", "y": "4*sinh(t)"}, "t": [-1.4, 1.4]},
              {"param": {"x": "-3*cosh(t)", "y": "4*sinh(t)"}, "t": [-1.4, 1.4]},
-             {"fn": "(0.5*x - 1)*16/4.472", "domain": [2.2, 5.8], "color": "#b04a2f", "label": "tangent"}],
+             {"fn": "(0.5*x - 1)*16/4.472", "domain": [2.2, 5.8], "color": "#24603a", "label": "tangent"}],
   "arrows": [{"from": [-5, 0], "to": [4.5, 4.472], "color": "#2e8b57"}, {"from": [4.5, 4.472], "to": [5, 0], "color": "#2e8b57"}],
   "points": [{"x": -5, "y": 0, "label": "F₁"}, {"x": 5, "y": 0, "label": "F₂"}, {"x": 4.5, "y": 4.472, "label": "P"}],
   "annotations": [{"x": 3.6, "y": 5.0, "text": "α"}, {"x": 4.9, "y": 3.6, "text": "β"}] }

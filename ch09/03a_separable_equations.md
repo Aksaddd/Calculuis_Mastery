@@ -88,7 +88,7 @@ Renaming constants ($3C \to K$) is routine and harmless as long as the new const
     {"fn": "cbrt(x^3 - 1)", "color": "#5b8fd1"},
     {"fn": "cbrt(x^3)", "color": "#5b8fd1"},
     {"fn": "cbrt(x^3 + 1)", "color": "#5b8fd1"},
-    {"fn": "cbrt(x^3 + 8)", "color": "#b04a2f", "width": 2.5, "label": "K = 8"}
+    {"fn": "cbrt(x^3 + 8)", "color": "#24603a", "width": 2.5, "label": "K = 8"}
   ],
   "points": [{"x": 0, "y": 2, "label": "(0, 2)"}] }
 ```
@@ -118,7 +118,7 @@ Equation 3 is the general solution, given implicitly. There is no way to isolate
     {"param": {"x": "cbrt((t*t + sin(t) - 3)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"},
     {"param": {"x": "cbrt((t*t + sin(t) - 2)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"},
     {"param": {"x": "cbrt((t*t + sin(t) - 1)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"},
-    {"param": {"x": "cbrt((t*t + sin(t))/2)", "y": "t"}, "t": [-4, 4], "color": "#b04a2f", "label": "C = 0"},
+    {"param": {"x": "cbrt((t*t + sin(t))/2)", "y": "t"}, "t": [-4, 4], "color": "#24603a", "label": "C = 0"},
     {"param": {"x": "cbrt((t*t + sin(t) + 1)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"},
     {"param": {"x": "cbrt((t*t + sin(t) + 2)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"},
     {"param": {"x": "cbrt((t*t + sin(t) + 3)/2)", "y": "t"}, "t": [-4, 4], "color": "#5b8fd1"}
@@ -209,7 +209,7 @@ The excluded value $15 - 3I = 0$, i.e. $I \equiv 5$, is the equilibrium solution
 ```plot
 { "title": "Figure 6 — I(t) = 5 − 5e^{−3t}", "width": 460, "height": 300, "xRange": [0, 2.5], "yRange": [0, 6],
   "xLabel": "t", "yLabel": "I",
-  "curves": [{"fn": "5 - 5*exp(-3*x)", "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "5 - 5*exp(-3*x)", "color": "#24603a", "width": 2}],
   "lines": [{"type": "horizontal", "y": 5, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 2.1, "y": 5.35, "text": "y = 5"}] }
 ```
@@ -229,7 +229,7 @@ An **orthogonal trajectory** of a family of curves is a curve that crosses every
     {"fn": "0.25*exp(x)", "color": "#5b8fd1"}, {"fn": "0.5*exp(x)", "color": "#5b8fd1"},
     {"fn": "exp(x)", "color": "#5b8fd1"}, {"fn": "2*exp(x)", "color": "#5b8fd1"},
     {"fn": "4*exp(x)", "color": "#5b8fd1"}, {"fn": "8*exp(x)", "color": "#5b8fd1"},
-    {"fn": "sqrt(4 - 2*x)", "domain": [-3, 2], "color": "#b04a2f", "width": 2.5, "label": "orthogonal trajectory"}
+    {"fn": "sqrt(4 - 2*x)", "domain": [-3, 2], "color": "#24603a", "width": 2.5, "label": "orthogonal trajectory"}
   ] }
 ```
 
@@ -242,11 +242,11 @@ An **orthogonal trajectory** of a family of curves is a curve that crosses every
     {"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#5b8fd1"},
     {"param": {"x": "2*cos(t)", "y": "2*sin(t)"}, "t": [0, 6.2832], "color": "#5b8fd1"},
     {"param": {"x": "3*cos(t)", "y": "3*sin(t)"}, "t": [0, 6.2832], "color": "#5b8fd1"},
-    {"fn": "0", "color": "#b04a2f"}, {"fn": "0.5*x", "color": "#b04a2f"}, {"fn": "x", "color": "#b04a2f"},
-    {"fn": "3*x", "color": "#b04a2f"}, {"fn": "-0.5*x", "color": "#b04a2f"}, {"fn": "-x", "color": "#b04a2f"},
-    {"fn": "-3*x", "color": "#b04a2f"}
+    {"fn": "0", "color": "#24603a"}, {"fn": "0.5*x", "color": "#24603a"}, {"fn": "x", "color": "#24603a"},
+    {"fn": "3*x", "color": "#24603a"}, {"fn": "-0.5*x", "color": "#24603a"}, {"fn": "-x", "color": "#24603a"},
+    {"fn": "-3*x", "color": "#24603a"}
   ],
-  "lines": [{"type": "vertical", "x": 0, "color": "#b04a2f"}] }
+  "lines": [{"type": "vertical", "x": 0, "color": "#24603a"}] }
 ```
 
 The recipe for finding orthogonal trajectories has three steps:
@@ -293,9 +293,9 @@ The orthogonal trajectories are this family of ellipses, centred at the origin, 
     {"param": {"x": "-2*t*t", "y": "t"}, "t": [-2, 2], "color": "#5b8fd1"},
     {"param": {"x": "-0.5*t*t", "y": "t"}, "t": [-2, 2], "color": "#5b8fd1"},
     {"param": {"x": "-0.2*t*t", "y": "t"}, "t": [-2, 2], "color": "#5b8fd1"},
-    {"param": {"x": "0.5*cos(t)", "y": "0.7071*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"},
-    {"param": {"x": "cos(t)", "y": "1.4142*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"},
-    {"param": {"x": "1.3*cos(t)", "y": "1.8385*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f"}
+    {"param": {"x": "0.5*cos(t)", "y": "0.7071*sin(t)"}, "t": [0, 6.2832], "color": "#24603a"},
+    {"param": {"x": "cos(t)", "y": "1.4142*sin(t)"}, "t": [0, 6.2832], "color": "#24603a"},
+    {"param": {"x": "1.3*cos(t)", "y": "1.8385*sin(t)"}, "t": [0, 6.2832], "color": "#24603a"}
   ] }
 ```
 
@@ -354,7 +354,7 @@ Sanity checks worth making a habit: the equilibrium is $y = 150$ kg, which is ex
 ```plot
 { "title": "Figure 10 — y(t) = 150 − 130e^{−t/200}", "width": 460, "height": 300,
   "xRange": [0, 400], "yRange": [0, 160], "xStep": 100, "yStep": 50, "xLabel": "t", "yLabel": "y",
-  "curves": [{"fn": "150 - 130*exp(-x/200)", "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "150 - 130*exp(-x/200)", "color": "#24603a", "width": 2}],
   "lines": [{"type": "horizontal", "y": 150, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 0, "y": 20, "label": "(0, 20)"}, {"x": 30, "y": 38.1, "label": "(30, 38.1)"}] }
 ```

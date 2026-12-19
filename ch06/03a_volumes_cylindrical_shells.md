@@ -17,7 +17,7 @@ Stewart's motivating problem: rotate about the $y$-axis the region bounded by $y
   "xRange": [-0.1, 2.3], "yRange": [-0.1, 1.4], "xStep": 0.5, "yStep": 0.5,
   "fills": [{"fn": "2*x*x - x*x*x", "domain": [0, 2]}],
   "curves": [{"fn": "2*x*x - x*x*x", "domain": [0, 2.05], "label": "y = 2x² − x³"}],
-  "lines": [{"type": "segment", "from": [0.7835, 0.747], "to": [1.6085, 0.747], "color": "#b04a2f", "dash": "4 3"}],
+  "lines": [{"type": "segment", "from": [0.7835, 0.747], "to": [1.6085, 0.747], "color": "#24603a", "dash": "4 3"}],
   "points": [{"x": 0.7835, "y": 0.747, "label": "x_L = ?"}, {"x": 1.6085, "y": 0.747, "label": "x_R = ?"}] }
 ```
 
@@ -97,7 +97,7 @@ where $V_i$ is the volume of the $i$th shell, $2\pi\bar{x}_i$ its circumference,
 { "title": "Figure 4 — Midpoint rectangles (n = 5); each spins into a shell", "width": 460, "height": 300,
   "xRange": [-0.2, 3], "yRange": [-0.2, 2], "xStep": 0.5, "yStep": 0.5,
   "riemann": [{"fn": "1 + 0.6*sin(1.6*x)", "domain": [0.5, 2.5], "n": 5, "rule": "mid"}],
-  "fills": [{"polygon": [[1.3, 0], [1.7, 0], [1.7, 1.596], [1.3, 1.596]], "color": "#b04a2f", "opacity": 0.45}],
+  "fills": [{"polygon": [[1.3, 0], [1.7, 0], [1.7, 1.596], [1.3, 1.596]], "color": "#24603a", "opacity": 0.45}],
   "curves": [{"fn": "1 + 0.6*sin(1.6*x)", "domain": [0.2, 2.8], "label": "y = f(x)"}],
   "points": [{"x": 1.5, "y": 1.596, "label": "(x̄ᵢ, f(x̄ᵢ))"}],
   "annotations": [{"x": 1.3, "y": -0.13, "text": "xᵢ₋₁"}, {"x": 1.7, "y": -0.13, "text": "xᵢ"}] }
@@ -159,7 +159,7 @@ Find the volume of the solid obtained by rotating about the $y$-axis the region 
 ```plot
 { "title": "Figure 6 — Typical shell: radius x, height 2x² − x³", "width": 460, "height": 300,
   "xRange": [-0.2, 2.3], "yRange": [-0.1, 1.4], "xStep": 0.5, "yStep": 0.5,
-  "fills": [{"fn": "2*x*x - x*x*x", "domain": [0, 2]}, {"polygon": [[1.1, 0], [1.2, 0], [1.2, 1.152], [1.1, 1.152]], "color": "#b04a2f", "opacity": 0.55}],
+  "fills": [{"fn": "2*x*x - x*x*x", "domain": [0, 2]}, {"polygon": [[1.1, 0], [1.2, 0], [1.2, 1.152], [1.1, 1.152]], "color": "#24603a", "opacity": 0.55}],
   "curves": [{"fn": "2*x*x - x*x*x", "domain": [0, 2.05], "label": "y = 2x² − x³"}],
   "arrows": [{"from": [0, 0.15], "to": [1.15, 0.15], "label": "radius x"}] }
 ```
@@ -199,7 +199,7 @@ Find the volume of the solid obtained by rotating about the $y$-axis the region 
 ```plot
 { "title": "Figure 8 — Shell height = x − x²", "width": 420, "height": 340,
   "xRange": [-0.1, 1.3], "yRange": [-0.1, 1.3], "xStep": 0.25, "yStep": 0.25,
-  "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}, {"polygon": [[0.55, 0.3025], [0.6, 0.36], [0.6, 0.6], [0.55, 0.55]], "color": "#b04a2f", "opacity": 0.6}],
+  "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}, {"polygon": [[0.55, 0.3025], [0.6, 0.36], [0.6, 0.6], [0.55, 0.55]], "color": "#24603a", "opacity": 0.6}],
   "curves": [{"fn": "x", "domain": [0, 1.2], "label": "y = x"}, {"fn": "x*x", "domain": [0, 1.1], "label": "y = x²", "color": "#2f8a4f"}],
   "annotations": [{"x": 0.85, "y": 0.45, "text": "height = x − x²"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
@@ -226,7 +226,7 @@ Use cylindrical shells to find the volume of the solid obtained by rotating abou
 ```plot
 { "title": "Figure 9 — Shell radius y, shell height 1 − y²", "width": 420, "height": 340,
   "xRange": [-0.1, 1.4], "yRange": [-0.1, 1.3], "xStep": 0.25, "yStep": 0.25,
-  "fills": [{"fn": "sqrt(x)", "domain": [0, 1]}, {"polygon": [[0.36, 0.6], [1, 0.6], [1, 0.65], [0.4225, 0.65]], "color": "#b04a2f", "opacity": 0.6}],
+  "fills": [{"fn": "sqrt(x)", "domain": [0, 1]}, {"polygon": [[0.36, 0.6], [1, 0.6], [1, 0.65], [0.4225, 0.65]], "color": "#24603a", "opacity": 0.6}],
   "curves": [{"fn": "sqrt(x)", "domain": [0, 1.3], "label": "x = y²"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#1f6fb2"}],
   "arrows": [{"from": [0.15, 0], "to": [0.15, 0.62], "label": "radius y"}],
@@ -254,9 +254,9 @@ Find the volume of the solid obtained by rotating the region bounded by $y = x -
 ```plot
 { "title": "Figure 10 — Shell radius 2 − x, shell height x − x²", "width": 500, "height": 280,
   "xRange": [-0.3, 4.2], "yRange": [-0.4, 0.7], "xStep": 0.5, "yStep": 0.25,
-  "fills": [{"fn": "x - x*x", "domain": [0, 1]}, {"polygon": [[0.6, 0], [0.67, 0], [0.67, 0.2211], [0.6, 0.24]], "color": "#b04a2f", "opacity": 0.6}],
+  "fills": [{"fn": "x - x*x", "domain": [0, 1]}, {"polygon": [[0.6, 0], [0.67, 0], [0.67, 0.2211], [0.6, 0.24]], "color": "#24603a", "opacity": 0.6}],
   "curves": [{"fn": "x - x*x", "domain": [0, 1], "label": "y = x − x²"}, {"fn": "(x - 3)*(4 - x)", "domain": [3, 4], "color": "#e09a4f", "width": 1}],
-  "lines": [{"type": "vertical", "x": 2, "color": "#b04a2f", "dash": "6 4"}],
+  "lines": [{"type": "vertical", "x": 2, "color": "#24603a", "dash": "6 4"}],
   "arrows": [{"from": [0.63, -0.15], "to": [2, -0.15], "label": "2 − x"}, {"from": [0, -0.3], "to": [0.63, -0.3], "label": "x"}],
   "annotations": [{"x": 2.15, "y": 0.6, "text": "x = 2"}, {"x": 3.7, "y": 0.18, "text": "mirror image"}] }
 ```

@@ -52,7 +52,7 @@ $$\int_1^\infty \frac{1}{x^2}\,dx = \lim_{t \to \infty} \int_1^t \frac{1}{x^2}\,
   "curves": [{"fn": "1/(x*x)", "domain": [0.85, 10]}],
   "fills": [{"fn": "1/(x*x)", "domain": [1, 2], "opacity": 0.45},
             {"fn": "1/(x*x)", "domain": [2, 3], "opacity": 0.32, "color": "#2f8f5b"},
-            {"fn": "1/(x*x)", "domain": [3, 5], "opacity": 0.32, "color": "#b04a2f"},
+            {"fn": "1/(x*x)", "domain": [3, 5], "opacity": 0.32, "color": "#24603a"},
             {"fn": "1/(x*x)", "domain": [5, 10], "opacity": 0.25, "color": "#7a5bb0"}],
   "annotations": [{"x": 2.2, "y": 0.75, "text": "t = 2: area 1/2"}, {"x": 3.4, "y": 0.5, "text": "t = 3: area 2/3"},
                   {"x": 5.2, "y": 0.3, "text": "t = 5: area 4/5"}, {"x": 7.5, "y": 0.12, "text": "t → ∞: area 1"}] }
@@ -140,7 +140,7 @@ This is the single most important intuition of the section: **tending to zero is
 { "title": "Figure 5 — y = 1/x: infinite area", "width": 420, "height": 260,
   "xRange": [0, 8], "yRange": [0, 2], "xStep": 1, "yStep": 0.5,
   "curves": [{"fn": "1/x", "domain": [0.5, 8], "label": "y = 1/x"}],
-  "fills": [{"fn": "1/x", "domain": [1, 8], "color": "#b04a2f"}],
+  "fills": [{"fn": "1/x", "domain": [1, 8], "color": "#24603a"}],
   "annotations": [{"x": 3.5, "y": 0.6, "text": "infinite area"}] }
 ```
 

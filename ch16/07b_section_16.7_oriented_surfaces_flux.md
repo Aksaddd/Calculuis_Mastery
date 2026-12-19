@@ -151,7 +151,7 @@ Summing over patches and taking the limit is exactly Definition 1 applied to the
 { "type": "3d", "title": "Figure 10 — F = ρv and the unit normal n at a patch S_ij", "width": 460, "height": 360,
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]},
   "surfaces": [ {"fn": "1.2 + 0.25*sin(1.2*x) + 0.15*y", "x": [0.3, 2.7], "y": [0.3, 2.7], "grid": 12, "color": "#5b8fd1"},
-                {"fn": "1.22 + 0.25*sin(1.2*x) + 0.15*y", "x": [1.3, 1.7], "y": [1.3, 1.7], "grid": 4, "color": "#b04a2f"} ],
+                {"fn": "1.22 + 0.25*sin(1.2*x) + 0.15*y", "x": [1.3, 1.7], "y": [1.3, 1.7], "grid": 4, "color": "#24603a"} ],
   "vectors3d": [ {"from": [1.5, 1.5, 1.72], "to": [1.55, 1.35, 2.7], "label": "n"},
                  {"from": [1.5, 1.5, 1.72], "to": [2.3, 2.0, 2.6], "label": "F = ρv"} ],
   "points3d": [ {"at": [1.7, 1.2, 1.6], "label": "S_ij"} ] }

@@ -97,16 +97,16 @@ These are the **grid curves** of $S$. In Example 1, the curves with $u$ constant
 { "title": "Figure 4 (left) — the lines u = u₀ and v = v₀ in D", "width": 360, "height": 280,
   "xRange": [0, 3.5], "yRange": [0, 3.2], "xLabel": "u", "yLabel": "v",
   "fills": [{"polygon": [[0,0],[3,0],[3,3],[0,3]], "opacity": 0.18}],
-  "lines": [{"type": "vertical", "x": 1.5, "color": "#b04a2f"}, {"type": "horizontal", "y": 1.2, "color": "#1f6fb2"}],
+  "lines": [{"type": "vertical", "x": 1.5, "color": "#24603a"}, {"type": "horizontal", "y": 1.2, "color": "#1f6fb2"}],
   "points": [{"x": 1.5, "y": 1.2, "label": "(u₀, v₀)"}],
-  "annotations": [{"x": 1.6, "y": 2.8, "text": "u = u₀", "color": "#b04a2f"}, {"x": 2.6, "y": 1.35, "text": "v = v₀", "color": "#1f6fb2"}] }
+  "annotations": [{"x": 1.6, "y": 2.8, "text": "u = u₀", "color": "#24603a"}, {"x": 2.6, "y": 1.35, "text": "v = v₀", "color": "#1f6fb2"}] }
 ```
 
 ```plot
 { "type": "3d", "title": "Figure 4 (right) — grid curves C₁ (u = u₀) and C₂ (v = v₀)", "width": 460, "height": 360,
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]},
   "paramSurfaces": [{"x": "u", "y": "v", "z": "2 + 0.5*sin(u)*cos(v)", "u": [0, 3], "v": [0, 3], "grid": 14}],
-  "curves3d": [{"x": "1.5", "y": "t", "z": "2 + 0.5*sin(1.5)*cos(t)", "t": [0, 3], "color": "#b04a2f"},
+  "curves3d": [{"x": "1.5", "y": "t", "z": "2 + 0.5*sin(1.5)*cos(t)", "t": [0, 3], "color": "#24603a"},
                {"x": "t", "y": "1.2", "z": "2 + 0.5*sin(t)*cos(1.2)", "t": [0, 3], "color": "#1f6fb2"}],
   "points3d": [{"at": [1.5, 2.9, 1.51], "label": "C₁"}, {"at": [2.9, 1.2, 2.04], "label": "C₂"}] }
 ```
@@ -160,8 +160,8 @@ This is the two-parameter version of the line $\mathbf r(t) = \mathbf r_0 + t\ma
   "fills": [{"polygon": [[0,0],[3,0.75],[3.78,2.7],[0.78,1.95]], "opacity": 0.12}],
   "arrows": [{"from": [0,0], "to": [2,0.5], "color": "#1f6fb2", "label": "a"},
              {"from": [0,0], "to": [0.6,1.5], "color": "#1f6fb2", "label": "b"},
-             {"from": [0,0], "to": [3,0.75], "color": "#b04a2f", "label": "ua"},
-             {"from": [3,0.75], "to": [3.78,2.7], "color": "#b04a2f", "label": "vb"},
+             {"from": [0,0], "to": [3,0.75], "color": "#24603a", "label": "ua"},
+             {"from": [3,0.75], "to": [3.78,2.7], "color": "#24603a", "label": "vb"},
              {"from": [0,0], "to": [0.78,1.95], "color": "#888", "label": "vb"}],
   "points": [{"x": 0, "y": 0, "label": "P₀"}, {"x": 3.78, "y": 2.7, "label": "P"}] }
 ```
@@ -270,7 +270,7 @@ The grid curves are the circles traced by individual points ($x$ constant) and t
 { "type": "3d", "title": "Figure 9 — x = x, y = f(x) cos θ, z = f(x) sin θ", "width": 460, "height": 360,
   "box": {"x": [0, 4], "y": [-2, 2], "z": [-2, 2]},
   "paramSurfaces": [{"x": "u", "y": "(1 + 0.4*sin(1.5*u))*cos(v)", "z": "(1 + 0.4*sin(1.5*u))*sin(v)", "u": [0, 4], "v": [0, 6.2832], "grid": 20, "color": "#a9c4e6"}],
-  "curves3d": [{"x": "t", "y": "1 + 0.4*sin(1.5*t)", "z": "0", "t": [0, 4], "color": "#b04a2f"},
+  "curves3d": [{"x": "t", "y": "1 + 0.4*sin(1.5*t)", "z": "0", "t": [0, 4], "color": "#24603a"},
                {"x": "2.5", "y": "(1 + 0.4*sin(3.75))*cos(t)", "z": "(1 + 0.4*sin(3.75))*sin(t)", "t": [0, 6.2832], "color": "#1f6fb2"}],
   "points3d": [{"at": [2.5, 0.4, 0.58], "label": "(x, y, z)"}],
   "vectors3d": [{"from": [2.5, 0, 0], "to": [2.5, 0.4, 0.58], "label": "f(x)"}] }
@@ -316,7 +316,7 @@ Holding $u = u_0$ gives the grid curve $C_1$: $\mathbf r(u_0, v)$, a function of
 { "type": "3d", "title": "Figure 11 — r_u is tangent to C₂, r_v is tangent to C₁", "width": 460, "height": 360,
   "box": {"x": [0, 3], "y": [0, 3], "z": [0, 3]},
   "paramSurfaces": [{"x": "u", "y": "v", "z": "2 + 0.5*sin(u)*cos(v)", "u": [0, 3], "v": [0, 3], "grid": 14, "color": "#a9c4e6"}],
-  "curves3d": [{"x": "1.5", "y": "t", "z": "2 + 0.5*sin(1.5)*cos(t)", "t": [0, 3], "color": "#b04a2f"},
+  "curves3d": [{"x": "1.5", "y": "t", "z": "2 + 0.5*sin(1.5)*cos(t)", "t": [0, 3], "color": "#24603a"},
                {"x": "t", "y": "1.2", "z": "2 + 0.5*sin(t)*cos(1.2)", "t": [0, 3], "color": "#1f6fb2"}],
   "vectors3d": [{"from": [1.5, 1.2, 2.181], "to": [2.5, 1.2, 2.194], "label": "r_u"},
                 {"from": [1.5, 1.2, 2.181], "to": [1.5, 2.2, 1.716], "label": "r_v"}],

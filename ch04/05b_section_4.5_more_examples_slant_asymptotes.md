@@ -111,7 +111,7 @@ where $m$ is the slope of the line and $b$ its $y$-intercept, then the line $y =
 ```plot
 { "title": "Figure 12 — the gap f(x) − (mx + b) tends to 0", "width": 460, "height": 300, "xRange": [0, 8], "yRange": [0, 6], "xStep": 1, "yStep": 1,
   "curves": [{"fn": "0.5*x + 1 + 1/x", "domain": [0.25, 8], "label": "y = f(x)"}, {"fn": "0.5*x + 1", "color": "#888", "label": "y = mx + b"}],
-  "arrows": [{"from": [1.5, 1.75], "to": [1.5, 2.42], "color": "#b04a2f", "label": "f(x) − (mx + b)"}] }
+  "arrows": [{"from": [1.5, 1.75], "to": [1.5, 2.42], "color": "#24603a", "label": "f(x) − (mx + b)"}] }
 ```
 
 **When do they occur?** For a rational function $P(x)/Q(x)$ (with $P$, $Q$ polynomials), a slant asymptote appears exactly when $\deg P = \deg Q + 1$. Long division then writes

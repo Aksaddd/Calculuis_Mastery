@@ -149,7 +149,7 @@ The name comes from rotation. Exercise 37 gives one concrete link (a rigid body 
   "fills": [{"polygon": [[1.35,0.45],[1.27,0.76],[1.09,1.01],[0.85,1.2],[0.55,1.31],[0.2,1.32],[-0.15,1.25],[-0.49,1.09],[-0.8,0.86],[-1.06,0.57],[-1.24,0.24],[-1.34,-0.11],[-1.35,-0.45],[-1.27,-0.76],[-1.09,-1.01],[-0.85,-1.2],[-0.55,-1.31],[-0.2,-1.32],[0.15,-1.25],[0.49,-1.09],[0.8,-0.86],[1.06,-0.57],[1.24,-0.24],[1.34,0.11]], "color": "#5b8fd1", "opacity": 0.3}],
   "curves": [{"param": {"x": "1.35*cos(t) - 0.15*sin(t)", "y": "0.45*cos(t) + 1.25*sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"},
              {"param": {"x": "0.7*cos(t) - 0.08*sin(t)", "y": "0.23*cos(t) + 0.65*sin(t)"}, "t": [0.3, 5.6], "color": "#1f6fb2", "arrow": true}],
-  "arrows": [{"from": [0, 0.06], "to": [1.9, 2.1], "color": "#b04a2f", "label": "curl F(x, y, z)"}],
+  "arrows": [{"from": [0, 0.06], "to": [1.9, 2.1], "color": "#24603a", "label": "curl F(x, y, z)"}],
   "points": [{"x": 0, "y": 0.06, "label": "(x, y, z)"}] }
 ```
 
@@ -176,7 +176,7 @@ The two plots below compare a rigid rotation, $\mathbf{F} = -y\,\mathbf{i} + x\,
 ```plot
 { "title": "Shear flow F = y i: straight streamlines, yet curl F = −k", "width": 380, "height": 340,
   "xRange": [-3, 3], "yRange": [-3, 3],
-  "field": {"dx": "y", "dy": "0", "grid": [11, 11], "mode": "vector", "color": "#b04a2f"} }
+  "field": {"dx": "y", "dy": "0", "grid": [11, 11], "mode": "vector", "color": "#24603a"} }
 ```
 
 ---

@@ -182,7 +182,7 @@
 ```plot
 { "title": "Exercise 71 — y = √(2x + 1), 0 ≤ x ≤ 1", "width": 400, "height": 240,
   "xRange": [0, 1.2], "yRange": [0, 2], "xStep": 0.2, "yStep": 0.5,
-  "curves": [{"fn": "sqrt(2*x + 1)", "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "sqrt(2*x + 1)", "color": "#24603a", "width": 2}],
   "fills": [{"fn": "sqrt(2*x + 1)", "domain": [0, 1]}] }
 ```
 
@@ -191,7 +191,7 @@
 ```plot
 { "title": "Exercise 72 — y = 2 sin x − sin 2x, 0 ≤ x ≤ π", "width": 400, "height": 240,
   "xRange": [0, 3.3], "yRange": [0, 3], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "2*sin(x) - sin(2*x)", "domain": [0, 3.1416], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "2*sin(x) - sin(2*x)", "domain": [0, 3.1416], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "2*sin(x) - sin(2*x)", "domain": [0, 3.1416]}] }
 ```
 
@@ -206,21 +206,21 @@
 ```plot
 { "title": "Exercise 75 (i) — y = e^√x, 0 ≤ x ≤ 1", "width": 360, "height": 220,
   "xRange": [0, 1.2], "yRange": [0, 3], "xStep": 0.5, "yStep": 1,
-  "curves": [{"fn": "exp(sqrt(x))", "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "exp(sqrt(x))", "color": "#24603a", "width": 2}],
   "fills": [{"fn": "exp(sqrt(x))", "domain": [0, 1], "color": "#e8912d", "opacity": 0.35}] }
 ```
 
 ```plot
 { "title": "Exercise 75 (ii) — y = 2x e^(x²), 0 ≤ x ≤ 1", "width": 360, "height": 220,
   "xRange": [0, 1.2], "yRange": [0, 6], "xStep": 0.5, "yStep": 1,
-  "curves": [{"fn": "2*x*exp(x*x)", "domain": [0, 1.1], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "2*x*exp(x*x)", "domain": [0, 1.1], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "2*x*exp(x*x)", "domain": [0, 1], "color": "#e8912d", "opacity": 0.35}] }
 ```
 
 ```plot
 { "title": "Exercise 75 (iii) — y = e^(sin x) sin 2x, 0 ≤ x ≤ π/2", "width": 360, "height": 220,
   "xRange": [0, 1.8], "yRange": [0, 2], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "exp(sin(x))*sin(2*x)", "domain": [0, 1.5708], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "exp(sin(x))*sin(2*x)", "domain": [0, 1.5708], "color": "#24603a", "width": 2}],
   "fills": [{"fn": "exp(sin(x))*sin(2*x)", "domain": [0, 1.5708], "color": "#e8912d", "opacity": 0.35}] }
 ```
 

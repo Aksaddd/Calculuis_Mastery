@@ -103,8 +103,8 @@ The numerator $3(t^2+1)$ is always positive, so the sign is the sign of $t^3$, i
 { "title": "Figure 1 — x = t², y = t³ − 3t", "width": 460, "height": 360, "xRange": [-1, 5], "yRange": [-4, 4], "xStep": 1, "yStep": 1,
   "curves": [
     {"param": {"x": "t*t", "y": "t*t*t - 3*t"}, "t": [-2.2, 2.2], "color": "#1f6fb2", "width": 2, "arrow": true},
-    {"fn": "sqrt(3)*(x - 3)", "domain": [0.8, 5], "color": "#b04a2f", "dash": "5 4", "width": 1.4},
-    {"fn": "-sqrt(3)*(x - 3)", "domain": [0.8, 5], "color": "#b04a2f", "dash": "5 4", "width": 1.4}
+    {"fn": "sqrt(3)*(x - 3)", "domain": [0.8, 5], "color": "#24603a", "dash": "5 4", "width": 1.4},
+    {"fn": "-sqrt(3)*(x - 3)", "domain": [0.8, 5], "color": "#24603a", "dash": "5 4", "width": 1.4}
   ],
   "points": [
     {"x": 1, "y": 2, "label": "(1, 2), t = −1"},
@@ -113,8 +113,8 @@ The numerator $3(t^2+1)$ is always positive, so the sign is the sign of $t^3$, i
     {"x": 0, "y": 0}
   ],
   "annotations": [
-    {"x": 3.6, "y": 3.2, "text": "y = √3(x − 3)", "color": "#b04a2f"},
-    {"x": 3.6, "y": -3.2, "text": "y = −√3(x − 3)", "color": "#b04a2f"}
+    {"x": 3.6, "y": 3.2, "text": "y = √3(x − 3)", "color": "#24603a"},
+    {"x": 3.6, "y": -3.2, "text": "y = −√3(x − 3)", "color": "#24603a"}
   ] }
 ```
 
@@ -151,7 +151,7 @@ $$y - \frac r2 = \sqrt3\left(x - \frac{r\pi}{3} + \frac{r\sqrt3}{2}\right), \qqu
 { "title": "Figure 2 — Cycloid (r = 1) with tangent at θ = π/3", "width": 560, "height": 260, "xRange": [-4, 19], "yRange": [-0.5, 3], "xStep": 3.1416, "yStep": 1,
   "curves": [
     {"param": {"x": "t - sin(t)", "y": "1 - cos(t)"}, "t": [-6.2832, 18.85], "color": "#1f6fb2", "width": 2},
-    {"fn": "sqrt(3)*(x - (PI/3 - sqrt(3)/2)) + 0.5", "domain": [-0.6, 1.6], "color": "#b04a2f", "width": 1.6}
+    {"fn": "sqrt(3)*(x - (PI/3 - sqrt(3)/2)) + 0.5", "domain": [-0.6, 1.6], "color": "#24603a", "width": 1.6}
   ],
   "points": [
     {"x": 0.1812, "y": 0.5, "label": "θ = π/3"},

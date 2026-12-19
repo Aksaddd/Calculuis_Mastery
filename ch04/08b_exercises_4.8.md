@@ -170,10 +170,10 @@ The equation $f(x) = 0$ has the root $x = 0$. Explain why Newton's method cannot
 { "title": "Exercise 40 — chord 4 cm, arc 5 cm, central angle θ", "width": 380, "height": 360,
   "xRange": [-1.5, 1.5], "yRange": [-1.4, 1.5], "xStep": 0.5, "yStep": 0.5,
   "curves": [{"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832]},
-             {"data": [[-0.8,0.6],[0.8,0.6]], "mode": "line", "color": "#b04a2f"},
+             {"data": [[-0.8,0.6],[0.8,0.6]], "mode": "line", "color": "#24603a"},
              {"data": [[-0.8,0.6],[0,0],[0.8,0.6]], "mode": "line", "color": "#7a8597"}],
   "points": [{"x": -0.8, "y": 0.6, "label": "A"}, {"x": 0.8, "y": 0.6, "label": "B"}, {"x": 0, "y": 0, "label": "θ"}],
-  "annotations": [{"x": 0, "y": 0.68, "text": "4 cm", "color": "#b04a2f"}, {"x": 0, "y": 1.12, "text": "5 cm"}] }
+  "annotations": [{"x": 0, "y": 0.68, "text": "4 cm", "color": "#24603a"}, {"x": 0, "y": 1.12, "text": "5 cm"}] }
 ```
 
 ---

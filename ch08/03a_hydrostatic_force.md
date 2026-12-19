@@ -40,7 +40,7 @@ with $g \approx 9.8\ \text{m/s}^2$ the acceleration due to gravity.
   "fills": [{"polygon": [[3,-3.4],[5,-3.4],[5,0],[3,0]], "color": "#5b8fd1", "opacity": 0.18},
             {"polygon": [[3,-3.55],[5,-3.55],[5,-3.4],[3,-3.4]], "color": "#333", "opacity": 0.9}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#1f6fb2"}],
-  "arrows": [{"from": [6, 0], "to": [6, -3.4], "color": "#b04a2f", "label": "d"}],
+  "arrows": [{"from": [6, 0], "to": [6, -3.4], "color": "#24603a", "label": "d"}],
   "annotations": [{"x": 1.6, "y": 0.4, "text": "surface of fluid", "color": "#1f6fb2"},
                   {"x": 4, "y": -4.0, "text": "plate, area A"}] }
 ```
@@ -114,7 +114,7 @@ $$w_i = 2(15 + a) = 2\left(15 + 8 - \tfrac12 x_i^*\right) = 46 - x_i^*.$$
 { "title": "Figure 3(a) — right half of the dam, depth axis pointing down", "width": 420, "height": 320,
   "xRange": [-3, 30], "yRange": [-18, 6], "xStep": 5, "yStep": 4, "xLabel": "half-width (m)", "yLabel": "−depth",
   "fills": [{"polygon": [[0,0],[23,0],[15,-16],[0,-16]], "color": "#5b8fd1", "opacity": 0.25},
-            {"polygon": [[0,-7.2],[19.4,-7.2],[18.8,-8.4],[0,-8.4]], "color": "#b04a2f", "opacity": 0.6}],
+            {"polygon": [[0,-7.2],[19.4,-7.2],[18.8,-8.4],[0,-8.4]], "color": "#24603a", "opacity": 0.6}],
   "curves": [{"data": [[0,4],[25,4],[15,-16],[0,-16]], "mode": "line", "color": "#333"}],
   "lines": [{"type": "horizontal", "y": 0, "color": "#1f6fb2", "dash": "5 4"}],
   "annotations": [{"x": 24, "y": -7.8, "text": "strip, depth xᵢ*, thickness Δx"},
@@ -152,11 +152,11 @@ A cylindrical drum of radius 3 ft lies on its side, submerged in water 10 ft dee
 { "title": "Figure 4 — end of the drum, x² + y² = 9, surface at y = 7", "width": 380, "height": 420,
   "xRange": [-5, 5], "yRange": [-4, 8], "xStep": 1, "yStep": 1,
   "fills": [{"fn": "sqrt(9 - x*x)", "fn2": "-sqrt(9 - x*x)", "domain": [-3, 3], "color": "#5b8fd1", "opacity": 0.2},
-            {"polygon": [[-2.73,1.25],[2.73,1.25],[2.73,1.6],[-2.73,1.6]], "color": "#b04a2f", "opacity": 0.65}],
+            {"polygon": [[-2.73,1.25],[2.73,1.25],[2.73,1.6],[-2.73,1.6]], "color": "#24603a", "opacity": 0.65}],
   "curves": [{"param": {"x": "3*cos(t)", "y": "3*sin(t)"}, "t": [0, 6.2832], "color": "#333"}],
   "lines": [{"type": "horizontal", "y": 7, "color": "#1f6fb2", "dash": "5 4"},
             {"type": "horizontal", "y": -3, "color": "#7a5c3a"}],
-  "arrows": [{"from": [3.8, 7], "to": [3.8, 1.42], "color": "#b04a2f", "label": "dᵢ = 7 − yᵢ*"}],
+  "arrows": [{"from": [3.8, 7], "to": [3.8, 1.42], "color": "#24603a", "label": "dᵢ = 7 − yᵢ*"}],
   "annotations": [{"x": -3.3, "y": 7.5, "text": "water surface y = 7"}, {"x": -1.0, "y": 2.0, "text": "yᵢ*"},
                   {"x": 0, "y": -3.6, "text": "bottom, y = −3"}] }
 ```

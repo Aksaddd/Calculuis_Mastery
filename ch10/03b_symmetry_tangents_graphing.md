@@ -22,7 +22,7 @@ Here $r$ is the radius and $\theta$ the angle of a point on the curve; each rule
   "xStep": 1, "yStep": 1,
   "arrows": [{"from": [0, 0], "to": [1.732, 1], "color": "#555"},
              {"from": [0, 0], "to": [1.732, -1], "color": "#1f6fb2"},
-             {"from": [0, 0], "to": [-1.732, -1], "color": "#b04a2f"},
+             {"from": [0, 0], "to": [-1.732, -1], "color": "#24603a"},
              {"from": [0, 0], "to": [-1.732, 1], "color": "#2e8b57"}],
   "points": [{"x": 1.732, "y": 1, "label": "(r, θ)"}, {"x": 1.732, "y": -1, "label": "(r, −θ)"},
              {"x": -1.732, "y": -1, "label": "(−r, θ)"}, {"x": -1.732, "y": 1, "label": "(r, π − θ)"}] }
@@ -100,7 +100,7 @@ $$= -\frac13 \lim_{\theta \to (3\pi/2)^-} \frac{-\sin\theta}{\cos\theta} = \frac
 { "title": "Figure 15 — Tangent lines for r = 1 + sin θ", "width": 460, "height": 460, "xRange": [-2, 2], "yRange": [-1, 2.6],
   "xStep": 0.5, "yStep": 0.5,
   "curves": [{"polar": "1 + sin(t)", "t": [0, 6.2832]},
-             {"fn": "-x + 2.549", "domain": [0.3, 1.6], "color": "#b04a2f", "label": "m = −1"},
+             {"fn": "-x + 2.549", "domain": [0.3, 1.6], "color": "#24603a", "label": "m = −1"},
              {"fn": "2", "domain": [-0.7, 0.7], "color": "#2e8b57"},
              {"fn": "-0.25", "domain": [-0.85, -0.05], "color": "#2e8b57"},
              {"fn": "-0.25", "domain": [0.05, 0.85], "color": "#2e8b57"}],

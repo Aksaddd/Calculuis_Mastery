@@ -19,7 +19,7 @@ which is the **average velocity** over the interval: its direction roughly follo
 ```plot
 { "type": "3d", "title": "Figure 1 — secant vector and tangent vector r′(t)", "width": 480, "height": 380,
   "box": {"x": [0, 2.5], "y": [0, 3], "z": [0, 2.5]},
-  "curves3d": [{"x": "2 - 0.6*t", "y": "0.4 + t", "z": "0.6 + 0.5*t + 0.3*sin(2*t)", "t": [0, 2.6], "color": "#b04a2f"}],
+  "curves3d": [{"x": "2 - 0.6*t", "y": "0.4 + t", "z": "0.6 + 0.5*t + 0.3*sin(2*t)", "t": [0, 2.6], "color": "#24603a"}],
   "vectors3d": [
     {"from": [0, 0, 0], "to": [1.4, 1.4, 1.4273], "label": "r(t)", "color": "#1f6fb2"},
     {"from": [0, 0, 0], "to": [1.1, 1.9, 1.5671], "label": "r(t+h)", "color": "#1f6fb2"},
@@ -71,7 +71,7 @@ The particle is then at $\mathbf r(1) = \langle 1, 1\rangle$, and that is where 
 ```plot
 { "title": "Figure 2 — r(t) = t³ i + t² j with v(1) and a(1)", "width": 500, "height": 300,
   "xRange": [-2, 7.5], "yRange": [-0.5, 3.5], "xStep": 1, "yStep": 1,
-  "curves": [{"param": {"x": "t^3", "y": "t^2"}, "t": [-1.25, 1.55], "color": "#b04a2f", "arrow": true}],
+  "curves": [{"param": {"x": "t^3", "y": "t^2"}, "t": [-1.25, 1.55], "color": "#24603a", "arrow": true}],
   "arrows": [
     {"from": [1, 1], "to": [4, 3], "color": "#1f6fb2", "label": "v(1)"},
     {"from": [1, 1], "to": [7, 3], "color": "#c2185b", "label": "a(1)"}
@@ -98,7 +98,7 @@ $$|\mathbf v(t)| = \sqrt{4t^2 + e^{2t} + (1 + t)^2 e^{2t}}$$
 ```plot
 { "type": "3d", "title": "Figure 3 — r(t) = ⟨t², eᵗ, teᵗ⟩ with v(1), a(1) (half length)", "width": 480, "height": 380,
   "box": {"x": [0, 3], "y": [0, 5], "z": [0, 8]},
-  "curves3d": [{"x": "t^2", "y": "exp(t)", "z": "t*exp(t)", "t": [0, 1.5], "color": "#b04a2f"}],
+  "curves3d": [{"x": "t^2", "y": "exp(t)", "z": "t*exp(t)", "t": [0, 1.5], "color": "#24603a"}],
   "vectors3d": [
     {"from": [1, 2.718, 2.718], "to": [2, 4.077, 5.437], "label": "v(1)", "color": "#1f6fb2"},
     {"from": [1, 2.718, 2.718], "to": [2, 4.077, 6.796], "label": "a(1)", "color": "#c2185b"}

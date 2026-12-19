@@ -69,7 +69,7 @@
 
 ```plot
 { "title": "Exercise 18 — u and ∇f(2, 2)", "width": 420, "height": 340, "xRange": [0, 4.5], "yRange": [-0.5, 3], "xStep": 1, "yStep": 1,
-  "arrows": [{"from": [2, 2], "to": [1.02, 2.18], "color": "#1f6fb2", "label": "u"}, {"from": [2, 2], "to": [3.95, -0.2], "color": "#b04a2f", "label": "∇f(2, 2)"}],
+  "arrows": [{"from": [2, 2], "to": [1.02, 2.18], "color": "#1f6fb2", "label": "u"}, {"from": [2, 2], "to": [3.95, -0.2], "color": "#24603a", "label": "∇f(2, 2)"}],
   "points": [{"x": 2, "y": 2, "label": "(2, 2)"}] }
 ```
 

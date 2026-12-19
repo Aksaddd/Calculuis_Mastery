@@ -17,7 +17,7 @@ The chapter's one-line motto is worth memorising, because it is the whole idea o
 ```plot
 { "title": "Chapter 5 opener — many thin rectangles under a curve", "width": 460, "height": 280,
   "xRange": [0, 4], "yRange": [0, 3], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1 + 0.6*sin(1.3*x) + 0.25*x", "color": "#b04a2f"}],
+  "curves": [{"fn": "1 + 0.6*sin(1.3*x) + 0.25*x", "color": "#24603a"}],
   "riemann": [{"fn": "1 + 0.6*sin(1.3*x) + 0.25*x", "domain": [0.3, 3.7], "n": 24, "rule": "mid"}] }
 ```
 
@@ -44,7 +44,7 @@ Here $x$ and $y$ are the coordinates of a point in the plane, $a$ and $b$ are th
 ```plot
 { "title": "Figure 1 — S = {(x, y) | a ≤ x ≤ b, 0 ≤ y ≤ f(x)}", "width": 460, "height": 300,
   "xRange": [0, 6], "yRange": [0, 4], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#b04a2f", "label": "y = f(x)"}],
+  "curves": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "color": "#24603a", "label": "y = f(x)"}],
   "fills": [{"fn": "1.6 + 0.9*sin(0.9*x) + 0.2*x", "domain": [1, 5]}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"},
             {"type": "vertical", "x": 5, "color": "#888", "dash": "4 4"}],
@@ -89,7 +89,7 @@ Use rectangles to estimate the area under the parabola $y = x^2$ from $0$ to $1$
 ```plot
 { "title": "Figure 3 — region under y = x² from 0 to 1", "width": 360, "height": 300,
   "xRange": [0, 1.2], "yRange": [0, 1.2], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.15], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.15], "color": "#24603a", "label": "y = x²"}],
   "fills": [{"fn": "x*x", "domain": [0, 1]}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}],
   "annotations": [{"x": 0.72, "y": 0.18, "text": "S"}] }
@@ -104,7 +104,7 @@ Use rectangles to estimate the area under the parabola $y = x^2$ from $0$ to $1$
 ```plot
 { "title": "Figure 4(a) — four strips S₁, …, S₄", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "fills": [{"fn": "x*x", "domain": [0, 1]}],
   "lines": [{"type": "vertical", "x": 0.25, "color": "#555"}, {"type": "vertical", "x": 0.5, "color": "#555"},
             {"type": "vertical", "x": 0.75, "color": "#555"}],
@@ -116,7 +116,7 @@ Use rectangles to estimate the area under the parabola $y = x^2$ from $0$ to $1$
 ```plot
 { "title": "Figure 4(b) — right-endpoint rectangles, R₄ = 15/32", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 4, "rule": "right"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
@@ -136,7 +136,7 @@ $$A < 0.46875$$
 ```plot
 { "title": "Figure 5 — left-endpoint rectangles, L₄ = 7/32", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 4, "rule": "left"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
@@ -162,7 +162,7 @@ $$0.2734375 < A < 0.3984375$$
 ```plot
 { "title": "Figure 6(a) — eight rectangles, left endpoints", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.125, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 8, "rule": "left"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
@@ -170,7 +170,7 @@ $$0.2734375 < A < 0.3984375$$
 ```plot
 { "title": "Figure 6(b) — eight rectangles, right endpoints", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.125, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 8, "rule": "right"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
@@ -205,7 +205,7 @@ $$\lim_{n \to \infty} R_n = \frac13$$
 ```plot
 { "title": "Figure 7 — R_n: rectangles of width 1/n (drawn with n = 12)", "width": 360, "height": 300,
   "xRange": [0, 1.1], "yRange": [0, 1.1], "xStep": 0.25, "yStep": 0.25,
-  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1.05], "color": "#24603a", "label": "y = x²"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 12, "rule": "right"}],
   "points": [{"x": 1, "y": 1, "label": "(1, 1)"}] }
 ```
@@ -251,21 +251,21 @@ Stewart's margin puts it memorably: *the area is the number that is smaller than
 ```plot
 { "title": "Figure 8 — n = 10, R₁₀ = 0.385", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 10, "rule": "right"}] }
 ```
 
 ```plot
 { "title": "Figure 8 — n = 30, R₃₀ ≈ 0.3502", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 30, "rule": "right"}] }
 ```
 
 ```plot
 { "title": "Figure 8 — n = 50, R₅₀ = 0.3434", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 50, "rule": "right"}] }
 ```
 
@@ -274,21 +274,21 @@ Stewart's margin puts it memorably: *the area is the number that is smaller than
 ```plot
 { "title": "Figure 9 — n = 10, L₁₀ = 0.285", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 10, "rule": "left"}] }
 ```
 
 ```plot
 { "title": "Figure 9 — n = 30, L₃₀ ≈ 0.3169", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 30, "rule": "left"}] }
 ```
 
 ```plot
 { "title": "Figure 9 — n = 50, L₅₀ = 0.3234", "width": 300, "height": 260,
   "xRange": [0, 1.05], "yRange": [0, 1.1], "xStep": 0.5, "yStep": 0.5,
-  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#b04a2f"}],
+  "curves": [{"fn": "x*x", "domain": [0, 1], "color": "#24603a"}],
   "riemann": [{"fn": "x*x", "domain": [0, 1], "n": 50, "rule": "left"}] }
 ```
 

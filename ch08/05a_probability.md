@@ -176,7 +176,7 @@ where $\bar x$ is the centroid's $x$-coordinate and the denominator equals 1 by 
   "xRange": [0, 8], "yRange": [0, 0.45], "xStep": 1, "yStep": 0.1, "xLabel": "x", "yLabel": "y",
   "fills": [{"fn": "x*exp(-x)", "domain": [0, 8]}],
   "curves": [{"fn": "x*exp(-x)", "label": "y = f(x)"}],
-  "lines": [{"type": "vertical", "x": 2, "color": "#b04a2f", "dash": "5 4"}],
+  "lines": [{"type": "vertical", "x": 2, "color": "#24603a", "dash": "5 4"}],
   "points": [{"x": 2, "y": 0.0, "label": "μ"}],
   "annotations": [{"x": 2.9, "y": 0.4, "text": "x = μ"}, {"x": 1.4, "y": 0.12, "text": "ℛ"}] }
 ```
@@ -229,7 +229,7 @@ About 37% of customers wait longer than five minutes.
 ```plot
 { "title": "Example 4 — f(t) = 0.2e^(−t/5): P(T ≤ 1) and P(T > 5)", "width": 480, "height": 260,
   "xRange": [0, 20], "yRange": [0, 0.22], "xStep": 5, "yStep": 0.05, "xLabel": "t (min)", "yLabel": "y",
-  "fills": [{"fn": "0.2*exp(-x/5)", "domain": [0, 1], "color": "#b04a2f"},
+  "fills": [{"fn": "0.2*exp(-x/5)", "domain": [0, 1], "color": "#24603a"},
             {"fn": "0.2*exp(-x/5)", "domain": [5, 20]}],
   "curves": [{"fn": "0.2*exp(-x/5)", "domain": [0, 20]}],
   "annotations": [{"x": 2.5, "y": 0.2, "text": "≈ 0.18"}, {"x": 9, "y": 0.06, "text": "≈ 0.37 (tail continues)"}] }
@@ -263,7 +263,7 @@ You can check that the mean of this density really is $\mu$ (the curve is symmet
 { "title": "Figure 5 — Normal densities with σ = 1/2, 1, 2 (μ = 0)", "width": 480, "height": 300,
   "xRange": [-6, 6], "yRange": [0, 0.85], "xStep": 1, "yStep": 0.2, "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "exp(-x*x/(2*0.25))/(0.5*sqrt(2*PI))", "color": "#b04a2f", "label": "σ = 1/2"},
+    {"fn": "exp(-x*x/(2*0.25))/(0.5*sqrt(2*PI))", "color": "#24603a", "label": "σ = 1/2"},
     {"fn": "exp(-x*x/2)/sqrt(2*PI)", "color": "#1f6fb2", "label": "σ = 1"},
     {"fn": "exp(-x*x/8)/(2*sqrt(2*PI))", "color": "#2e8b57", "label": "σ = 2"}],
   "annotations": [{"x": 0.9, "y": 0.78, "text": "σ = 1/2"}, {"x": 1.4, "y": 0.36, "text": "σ = 1"}, {"x": 3.4, "y": 0.14, "text": "σ = 2"}] }
@@ -289,7 +289,7 @@ IQ scores are normally distributed with mean 100 and standard deviation 15 (Figu
 { "title": "Figure 6 — IQ scores: μ = 100, σ = 15", "width": 480, "height": 260,
   "xRange": [45, 155], "yRange": [0, 0.03], "xStep": 20, "yStep": 0.01, "xLabel": "x", "yLabel": "y",
   "fills": [{"fn": "exp(-(x-100)*(x-100)/450)/(15*sqrt(2*PI))", "domain": [85, 115]},
-            {"fn": "exp(-(x-100)*(x-100)/450)/(15*sqrt(2*PI))", "domain": [140, 155], "color": "#b04a2f", "opacity": 0.5}],
+            {"fn": "exp(-(x-100)*(x-100)/450)/(15*sqrt(2*PI))", "domain": [140, 155], "color": "#24603a", "opacity": 0.5}],
   "curves": [{"fn": "exp(-(x-100)*(x-100)/450)/(15*sqrt(2*PI))"}],
   "annotations": [{"x": 100, "y": 0.012, "text": "≈ 0.68"}, {"x": 145, "y": 0.005, "text": "≈ 0.004"}] }
 ```

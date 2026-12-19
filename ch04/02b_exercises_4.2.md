@@ -114,7 +114,7 @@ Show that $f'(x) = g'(x)$ for every $x$ in their domains. Does Corollary 7 let u
 ```plot
 { "title": "Exercise 31 — f(x) = 1/x and g(x)", "width": 440, "height": 300, "xRange": [-4, 4], "yRange": [-4, 4],
   "curves": [{"fn": "1/x", "domain": [-4, -0.25], "label": "f"}, {"fn": "1/x", "domain": [0.25, 4]},
-             {"fn": "1 + 1/x", "domain": [-4, -0.2], "color": "#b04a2f", "label": "g (x < 0)"}] }
+             {"fn": "1 + 1/x", "domain": [-4, -0.2], "color": "#24603a", "label": "g (x < 0)"}] }
 ```
 
 **32.** Prove the identity, following the method of Example 6:

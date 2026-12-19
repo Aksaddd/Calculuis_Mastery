@@ -58,8 +58,8 @@ Consider $x = y^2 - 2$.
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(x + 2)",  "domain": [-2, 6], "color": "#b04a2f", "width": 2.2},
-    {"fn": "-sqrt(x + 2)", "domain": [-2, 6], "color": "#b04a2f", "width": 2.2}
+    {"fn": "sqrt(x + 2)",  "domain": [-2, 6], "color": "#24603a", "width": 2.2},
+    {"fn": "-sqrt(x + 2)", "domain": [-2, 6], "color": "#24603a", "width": 2.2}
   ],
   "lines": [
     {"type": "vertical", "x": 2, "color": "#888", "dash": "4 4"}
@@ -81,7 +81,7 @@ Consider $x = y^2 - 2$.
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "sqrt(x + 2)", "domain": [-2, 6], "color": "#b04a2f", "width": 2.2}
+    {"fn": "sqrt(x + 2)", "domain": [-2, 6], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -2, "y": 0, "style": "filled", "color": "#1f2430"}
@@ -97,7 +97,7 @@ Consider $x = y^2 - 2$.
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "-sqrt(x + 2)", "domain": [-2, 6], "color": "#b04a2f", "width": 2.2}
+    {"fn": "-sqrt(x + 2)", "domain": [-2, 6], "color": "#24603a", "width": 2.2}
   ],
   "points": [
     {"x": -2, "y": 0, "style": "filled", "color": "#1f2430"}
@@ -148,7 +148,7 @@ Evaluate $f(0)$, $f(1)$, $f(2)$, and sketch the graph.
         {"fn": "1 - x", "domain": [-2, 1], "endpoints": ["closed", "closed"]},
         {"fn": "x*x",   "domain": [1,  3], "endpoints": ["open",   "closed"]}
       ],
-      "color": "#b04a2f",
+      "color": "#24603a",
       "width": 2.2
     }
   ]
@@ -198,7 +198,7 @@ So $f$ coincides with $y = x$ to the right of the $y$-axis and with $y = -x$ to 
   "xStep": 1, "yStep": 1,
   "xLabel": "x", "yLabel": "y",
   "curves": [
-    {"fn": "abs(x)", "color": "#b04a2f", "width": 2.2}
+    {"fn": "abs(x)", "color": "#24603a", "width": 2.2}
   ]
 }
 ```
@@ -225,7 +225,7 @@ Find a formula for the function $f$ graphed in Figure 17.
         {"fn": "2 - x", "domain": [1, 2], "endpoints": ["closed", "closed"]},
         {"fn": "0",     "domain": [2, 5], "endpoints": ["closed", "closed"]}
       ],
-      "color": "#b04a2f",
+      "color": "#24603a",
       "width": 2.2
     }
   ]
@@ -279,7 +279,7 @@ $$C(w) = \begin{cases} 0.39 & \text{if } 0 < w \leq 1 \\ 0.63 & \text{if } 1 < w
         {"y": 1.83, "x": [6, 7], "endpoints": ["open", "closed"]},
         {"y": 2.07, "x": [7, 8], "endpoints": ["open", "closed"]}
       ],
-      "color": "#b04a2f",
+      "color": "#24603a",
       "width": 2.2
     }
   ],

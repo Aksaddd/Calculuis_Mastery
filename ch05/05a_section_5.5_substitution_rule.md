@@ -111,7 +111,7 @@ You could check this by differentiation, but Stewart checks it with a picture in
 { "title": "Figure 1 — f(x) = x/√(1 − 4x²) and g(x) = −¼√(1 − 4x²)", "width": 480, "height": 320,
   "xRange": [-0.6, 0.6], "yRange": [-1, 1], "xStep": 0.25, "yStep": 0.25,
   "curves": [
-    {"fn": "x/sqrt(1 - 4*x*x)", "domain": [-0.44, 0.44], "color": "#b04a2f", "width": 2, "label": "f"},
+    {"fn": "x/sqrt(1 - 4*x*x)", "domain": [-0.44, 0.44], "color": "#24603a", "width": 2, "label": "f"},
     {"fn": "-0.25*sqrt(1 - 4*x*x)", "domain": [-0.5, 0.5], "color": "#1f6fb2", "width": 2, "label": "g"}
   ],
   "lines": [
@@ -120,7 +120,7 @@ You could check this by differentiation, but Stewart checks it with a picture in
   ],
   "points": [{"x": 0, "y": -0.25, "label": "min of g at f = 0"}],
   "annotations": [
-    {"x": 0.3, "y": 0.75, "text": "f = x/√(1 − 4x²)", "color": "#b04a2f"},
+    {"x": 0.3, "y": 0.75, "text": "f = x/√(1 − 4x²)", "color": "#24603a"},
     {"x": -0.3, "y": -0.45, "text": "g = −¼√(1 − 4x²)", "color": "#1f6fb2"}
   ] }
 ```

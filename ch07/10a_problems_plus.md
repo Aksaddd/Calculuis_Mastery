@@ -54,7 +54,7 @@ Note what happened: no antiderivative was ever found. For most $n$ the integrand
   "xRange": [0, 1.5708], "yRange": [0, 1], "xStep": 0.3927, "yStep": 0.25,
   "curves": [
     {"fn": "pow(sin(x),1)/(pow(sin(x),1)+pow(cos(x),1))", "color": "#1f6fb2", "label": "n = 1"},
-    {"fn": "pow(sin(x),2)/(pow(sin(x),2)+pow(cos(x),2))", "color": "#b04a2f", "label": "n = 2"},
+    {"fn": "pow(sin(x),2)/(pow(sin(x),2)+pow(cos(x),2))", "color": "#24603a", "label": "n = 2"},
     {"fn": "pow(sin(x),3)/(pow(sin(x),3)+pow(cos(x),3))", "color": "#2f8f4e", "label": "n = 3"},
     {"fn": "pow(sin(x),4)/(pow(sin(x),4)+pow(cos(x),4))", "color": "#7a3fa0", "label": "n = 4"}
   ],
@@ -74,7 +74,7 @@ Note what happened: no antiderivative was ever found. For most $n$ the integrand
 ```plot
 { "title": "Figure for Problem 1 — two parallel cuts across a 14-inch pizza", "width": 360, "height": 360,
   "xRange": [-8, 8], "yRange": [-8, 8], "xStep": 2, "yStep": 2,
-  "curves": [{"param": {"x": "7*cos(t)", "y": "7*sin(t)"}, "t": [0, 6.2832], "color": "#b04a2f", "width": 2}],
+  "curves": [{"param": {"x": "7*cos(t)", "y": "7*sin(t)"}, "t": [0, 6.2832], "color": "#24603a", "width": 2}],
   "lines": [
     {"type": "vertical", "x": -1.8, "color": "#333", "dash": "5 4"},
     {"type": "vertical", "x": 1.8, "color": "#333", "dash": "5 4"}
@@ -118,7 +118,7 @@ $$f'(x) = \frac{dy}{dx} = \frac{-\sqrt{L^2 - x^2}}{x}$$
 ```plot
 { "title": "Figure for Problem 6 — the tractrix (L = 4)", "width": 380, "height": 360,
   "xRange": [-0.5, 4.5], "yRange": [-0.5, 7], "xStep": 1, "yStep": 1,
-  "curves": [{"fn": "4*log((4 + sqrt(16 - x*x))/x) - sqrt(16 - x*x)", "domain": [0.12, 4], "color": "#b04a2f", "width": 2}],
+  "curves": [{"fn": "4*log((4 + sqrt(16 - x*x))/x) - sqrt(16 - x*x)", "domain": [0.12, 4], "color": "#24603a", "width": 2}],
   "fills": [{"polygon": [[-0.5, -0.5], [0, -0.5], [0, 7], [-0.5, 7]], "color": "#8b6b3d", "opacity": 0.35}],
   "points": [
     {"x": 4, "y": 0, "label": "(L, 0)"},

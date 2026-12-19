@@ -54,7 +54,7 @@ The key quantity is the **cross-section**. Fix a point $x$ between $a$ and $b$ o
   "box": {"x": [0, 6], "y": [-2, 2], "z": [-2, 2]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "u", "y": "(0.4 + 1.1*sin(3.1416*(u-1)/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*(u-1)/4))*sin(v)", "u": [1, 5], "v": [0, 6.2832], "grid": 28, "color": "#5b8fd1", "opacity": 0.55},
-    {"x": "3.4", "y": "u*(0.4 + 1.1*sin(3.1416*2.4/4))*cos(v)", "z": "u*(0.4 + 1.1*sin(3.1416*2.4/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "3.4", "y": "u*(0.4 + 1.1*sin(3.1416*2.4/4))*cos(v)", "z": "u*(0.4 + 1.1*sin(3.1416*2.4/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ],
   "points3d": [{"at": [1, 0, 0], "label": "a"}, {"at": [5, 0, 0], "label": "b"}, {"at": [3.4, 0, 1.6], "label": "A(x)"}] }
 ```
@@ -77,7 +77,7 @@ $$V \approx \sum_{i=1}^{n} A(x_i^*)\,\Delta x$$
     {"x": "1 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*0.2857/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*0.2857/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85},
     {"x": "1.5714 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*0.8571/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*0.8571/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85},
     {"x": "2.1429 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*1.4286/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*1.4286/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85},
-    {"x": "2.7143 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*2/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*2/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#b04a2f", "opacity": 0.85},
+    {"x": "2.7143 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*2/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*2/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#24603a", "opacity": 0.85},
     {"x": "3.2857 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*2.5714/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*2.5714/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85},
     {"x": "3.8571 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*3.1429/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*3.1429/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85},
     {"x": "4.4286 + 0.5714*u", "y": "(0.4 + 1.1*sin(3.1416*3.7143/4))*cos(v)", "z": "(0.4 + 1.1*sin(3.1416*3.7143/4))*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 16, "color": "#5b8fd1", "opacity": 0.85}
@@ -114,8 +114,8 @@ $$y = \sqrt{r^2 - x^2}$$
 ```plot
 { "title": "Figure 4 — Slice radius y = √(r² − x²) (r = 1)", "width": 400, "height": 360, "xRange": [-1.3, 1.3], "yRange": [-1.3, 1.3], "xStep": 0.5, "yStep": 0.5,
   "curves": [{"param": {"x": "cos(t)", "y": "sin(t)"}, "t": [0, 6.2832], "color": "#1f6fb2"}],
-  "lines": [{"type": "segment", "from": [0.55, -0.835], "to": [0.55, 0.835], "color": "#b04a2f", "dash": "4 3"}],
-  "arrows": [{"from": [0.55, 0], "to": [0.55, 0.835], "color": "#b04a2f", "label": "y"}, {"from": [0, 0], "to": [0.55, 0.835], "color": "#6b6b6b", "label": "r"}],
+  "lines": [{"type": "segment", "from": [0.55, -0.835], "to": [0.55, 0.835], "color": "#24603a", "dash": "4 3"}],
+  "arrows": [{"from": [0.55, 0], "to": [0.55, 0.835], "color": "#24603a", "label": "y"}, {"from": [0, 0], "to": [0.55, 0.835], "color": "#6b6b6b", "label": "r"}],
   "points": [{"x": 0.55, "y": 0, "label": "x"}, {"x": -1, "y": 0, "label": "−r"}, {"x": 1, "y": 0, "label": "r"}] }
 ```
 
@@ -186,7 +186,7 @@ $$V = \int_0^1 A(x)\,dx = \int_0^1 \pi x\,dx = \pi \left[\frac{x^2}{2}\right]_0^
 
 ```plot
 { "title": "Figure 6(a) — Region under y = √x, 0 ≤ x ≤ 1", "width": 420, "height": 300, "xRange": [-0.1, 1.3], "yRange": [-0.1, 1.3], "xStep": 0.25, "yStep": 0.25,
-  "fills": [{"fn": "sqrt(x)", "domain": [0, 1]}, {"polygon": [[0.55, 0], [0.63, 0], [0.63, 0.794], [0.55, 0.794]], "color": "#b04a2f", "opacity": 0.5}],
+  "fills": [{"fn": "sqrt(x)", "domain": [0, 1]}, {"polygon": [[0.55, 0], [0.63, 0], [0.63, 0.794], [0.55, 0.794]], "color": "#24603a", "opacity": 0.5}],
   "curves": [{"fn": "sqrt(x)", "domain": [0, 1.25], "label": "y = √x"}],
   "lines": [{"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}],
   "annotations": [{"x": 0.59, "y": 0.9, "text": "Δx"}, {"x": 1.1, "y": 1.15, "text": "y = √x"}] }
@@ -197,7 +197,7 @@ $$V = \int_0^1 A(x)\,dx = \int_0^1 \pi x\,dx = \pi \left[\frac{x^2}{2}\right]_0^
   "box": {"x": [0, 1.2], "y": [-1.1, 1.1], "z": [-1.1, 1.1]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "u", "y": "sqrt(u)*cos(v)", "z": "sqrt(u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 26, "color": "#5b8fd1", "opacity": 0.5},
-    {"x": "0.55 + 0.08*u", "y": "0.7416*cos(v)", "z": "0.7416*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "0.55 + 0.08*u", "y": "0.7416*cos(v)", "z": "0.7416*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ] }
 ```
 
@@ -223,7 +223,7 @@ The lesson: **the variable of integration follows the slices, and the slices are
 
 ```plot
 { "title": "Figure 7(a) — Region between x = ∛y and the y-axis, 0 ≤ y ≤ 8", "width": 400, "height": 360, "xRange": [-0.5, 3], "yRange": [-0.5, 9], "xStep": 0.5, "yStep": 1,
-  "fills": [{"fn": "8", "fn2": "x^3", "domain": [0, 2]}, {"polygon": [[0, 3.2], [1.474, 3.2], [1.474, 3.6], [0, 3.6]], "color": "#b04a2f", "opacity": 0.55}],
+  "fills": [{"fn": "8", "fn2": "x^3", "domain": [0, 2]}, {"polygon": [[0, 3.2], [1.474, 3.2], [1.474, 3.6], [0, 3.6]], "color": "#24603a", "opacity": 0.55}],
   "curves": [{"fn": "x^3", "domain": [0, 2.08], "label": "y = x³"}],
   "lines": [{"type": "horizontal", "y": 8, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 1.474, "y": 3.4, "label": "(x, y)"}],
@@ -236,7 +236,7 @@ The lesson: **the variable of integration follows the slices, and the slices are
   "paramSurfaces": [
     {"x": "pow(u, 1/3)*cos(v)", "y": "pow(u, 1/3)*sin(v)", "z": "u", "u": [0, 8], "v": [0, 6.2832], "grid": 26, "color": "#5b8fd1", "opacity": 0.45},
     {"x": "u*2*cos(v)", "y": "u*2*sin(v)", "z": "8", "u": [0, 1], "v": [0, 6.2832], "grid": 14, "color": "#8fb3e3", "opacity": 0.5},
-    {"x": "1.474*cos(v)", "y": "1.474*sin(v)", "z": "3.2 + 0.4*u", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "1.474*cos(v)", "y": "1.474*sin(v)", "z": "3.2 + 0.4*u", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ] }
 ```
 
@@ -265,7 +265,7 @@ $$V = \int_0^1 A(x)\,dx = \int_0^1 \pi(x^2 - x^4)\,dx = \pi\left[\frac{x^3}{3} -
 ```plot
 { "title": "Figure 8(a) — Region between y = x and y = x²", "width": 400, "height": 320, "xRange": [-0.1, 1.3], "yRange": [-0.1, 1.3], "xStep": 0.25, "yStep": 0.25,
   "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}],
-  "curves": [{"fn": "x", "domain": [0, 1.2], "label": "y = x"}, {"fn": "x*x", "domain": [0, 1.14], "color": "#b04a2f", "label": "y = x²"}],
+  "curves": [{"fn": "x", "domain": [0, 1.2], "label": "y = x"}, {"fn": "x*x", "domain": [0, 1.14], "color": "#24603a", "label": "y = x²"}],
   "points": [{"x": 0, "y": 0, "label": "(0, 0)"}, {"x": 1, "y": 1, "label": "(1, 1)"}],
   "annotations": [{"x": 0.55, "y": 0.42, "text": "ℛ"}] }
 ```
@@ -276,7 +276,7 @@ $$V = \int_0^1 A(x)\,dx = \int_0^1 \pi(x^2 - x^4)\,dx = \pi\left[\frac{x^3}{3} -
   "paramSurfaces": [
     {"x": "u", "y": "u*cos(v)", "z": "u*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#5b8fd1", "opacity": 0.35},
     {"x": "u", "y": "u*u*cos(v)", "z": "u*u*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#d1885b", "opacity": 0.5},
-    {"x": "0.6", "y": "(0.36 + 0.24*u)*cos(v)", "z": "(0.36 + 0.24*u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "0.6", "y": "(0.36 + 0.24*u)*cos(v)", "z": "(0.36 + 0.24*u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ],
   "points3d": [{"at": [0.6, 0, 0.75], "label": "A(x)"}] }
 ```
@@ -305,10 +305,10 @@ $$= \pi\left[\frac{x^5}{5} - 5\cdot\frac{x^3}{3} + 4\cdot\frac{x^2}{2}\right]_0^
 ```plot
 { "title": "Figure 9 — Side view of the solid about y = 2", "width": 420, "height": 380, "xRange": [-0.2, 1.4], "yRange": [-0.2, 4.2], "xStep": 0.25, "yStep": 0.5,
   "fills": [{"fn": "x", "fn2": "x*x", "domain": [0, 1]}, {"fn": "4 - x*x", "fn2": "4 - x", "domain": [0, 1]}],
-  "curves": [{"fn": "x", "domain": [0, 1], "label": "y = x"}, {"fn": "x*x", "domain": [0, 1], "color": "#b04a2f", "label": "y = x²"},
-             {"fn": "4 - x", "domain": [0, 1], "dash": "4 3"}, {"fn": "4 - x*x", "domain": [0, 1], "color": "#b04a2f", "dash": "4 3"}],
+  "curves": [{"fn": "x", "domain": [0, 1], "label": "y = x"}, {"fn": "x*x", "domain": [0, 1], "color": "#24603a", "label": "y = x²"},
+             {"fn": "4 - x", "domain": [0, 1], "dash": "4 3"}, {"fn": "4 - x*x", "domain": [0, 1], "color": "#24603a", "dash": "4 3"}],
   "lines": [{"type": "horizontal", "y": 2, "color": "#6b6b6b", "dash": "6 4"}, {"type": "segment", "from": [0.6, 0.36], "to": [0.6, 3.64], "color": "#888", "dash": "2 3"}],
-  "arrows": [{"from": [0.62, 2], "to": [0.62, 0.6], "color": "#1f6fb2", "label": "2 − x"}, {"from": [0.58, 2], "to": [0.58, 0.36], "color": "#b04a2f", "label": "2 − x²", "labelDx": -50, "labelDy": 14}],
+  "arrows": [{"from": [0.62, 2], "to": [0.62, 0.6], "color": "#1f6fb2", "label": "2 − x"}, {"from": [0.58, 2], "to": [0.58, 0.36], "color": "#24603a", "label": "2 − x²", "labelDx": -50, "labelDy": 14}],
   "annotations": [{"x": 1.2, "y": 2.15, "text": "y = 2"}] }
 ```
 
@@ -318,7 +318,7 @@ $$= \pi\left[\frac{x^5}{5} - 5\cdot\frac{x^3}{3} + 4\cdot\frac{x^2}{2}\right]_0^
   "paramSurfaces": [
     {"x": "u", "y": "(2 - u*u)*cos(v)", "z": "2 + (2 - u*u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#d1885b", "opacity": 0.3},
     {"x": "u", "y": "(2 - u)*cos(v)", "z": "2 + (2 - u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 24, "color": "#5b8fd1", "opacity": 0.45},
-    {"x": "0.6", "y": "(1.4 + 0.24*u)*cos(v)", "z": "2 + (1.4 + 0.24*u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#b04a2f", "opacity": 0.9}
+    {"x": "0.6", "y": "(1.4 + 0.24*u)*cos(v)", "z": "2 + (1.4 + 0.24*u)*sin(v)", "u": [0, 1], "v": [0, 6.2832], "grid": 18, "color": "#24603a", "opacity": 0.9}
   ] }
 ```
 

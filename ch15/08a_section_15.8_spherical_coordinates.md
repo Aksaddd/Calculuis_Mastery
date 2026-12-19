@@ -25,7 +25,7 @@ with $\theta$ free as in polar coordinates (usually $0 \le \theta < 2\pi$). Noti
 ```plot
 { "type": "3d", "title": "Figure 1 — The spherical coordinates (ρ, θ, φ) of P", "width": 460, "height": 380,
   "box": {"x": [0, 2], "y": [0, 2], "z": [0, 2]}, "axesLabels": ["x", "y", "z"],
-  "vectors3d": [{"from": [0, 0, 0], "to": [0.707, 1.225, 1.414], "label": "ρ", "color": "#b04a2f"}],
+  "vectors3d": [{"from": [0, 0, 0], "to": [0.707, 1.225, 1.414], "label": "ρ", "color": "#24603a"}],
   "curves3d": [
     {"x": "0.6*sin(t)*0.5", "y": "0.6*sin(t)*0.866", "z": "0.6*cos(t)", "t": [0, 0.785], "color": "#1f6fb2"},
     {"x": "0.6*cos(t)", "y": "0.6*sin(t)", "z": "0", "t": [0, 1.047], "color": "#2e8b57"},
@@ -101,7 +101,7 @@ The pattern to memorise: "$\sin\phi$ goes with $x$ and $y$, $\cos\phi$ goes with
 ```plot
 { "type": "3d", "title": "Figure 5 — Triangles OPQ and OPP′", "width": 460, "height": 380,
   "box": {"x": [0, 2], "y": [0, 2], "z": [0, 2]}, "axesLabels": ["x", "y", "z"],
-  "vectors3d": [{"from": [0, 0, 0], "to": [0.707, 1.225, 1.414], "label": "ρ", "color": "#b04a2f"}],
+  "vectors3d": [{"from": [0, 0, 0], "to": [0.707, 1.225, 1.414], "label": "ρ", "color": "#24603a"}],
   "curves3d": [
     {"x": "0.707*t", "y": "1.225*t", "z": "0", "t": [0, 1], "color": "#2e8b57"},
     {"x": "0.707", "y": "1.225", "z": "t", "t": [0, 1.414], "color": "#7a8597"},
@@ -135,7 +135,7 @@ Sanity check you should always do: $x^2 + y^2 + z^2 = \tfrac32 + \tfrac32 + 1 = 
 ```plot
 { "type": "3d", "title": "Figure 6 — (ρ, θ, φ) = (2, π/4, π/3) = (√(3/2), √(3/2), 1)", "width": 440, "height": 360,
   "box": {"x": [0, 2], "y": [0, 2], "z": [0, 2]}, "axesLabels": ["x", "y", "z"],
-  "vectors3d": [{"from": [0, 0, 0], "to": [1.2247, 1.2247, 1], "label": "2", "color": "#b04a2f"}],
+  "vectors3d": [{"from": [0, 0, 0], "to": [1.2247, 1.2247, 1], "label": "2", "color": "#24603a"}],
   "curves3d": [
     {"x": "1.2247*t", "y": "1.2247*t", "z": "0", "t": [0, 1], "color": "#7a8597"},
     {"x": "1.2247", "y": "1.2247", "z": "t", "t": [0, 1], "color": "#7a8597"},
@@ -232,7 +232,7 @@ over the box $[a, b]\times[\alpha, \beta]\times[c, d]$ in $\rho\theta\phi$-space
   ],
   "curves3d": [
     {"x": "1.6*t*sin(0.9)*cos(0.55)", "y": "1.6*t*sin(0.9)*sin(0.55)", "z": "1.6*t*cos(0.9)", "t": [0, 1], "color": "#7a8597"},
-    {"x": "1.6*sin(1.05)*cos(0.55)*t", "y": "1.6*sin(1.05)*sin(0.55)*t", "z": "1.6*cos(1.05)", "t": [0, 1], "color": "#b04a2f"}
+    {"x": "1.6*sin(1.05)*cos(0.55)*t", "y": "1.6*sin(1.05)*sin(0.55)*t", "z": "1.6*cos(1.05)", "t": [0, 1], "color": "#24603a"}
   ],
   "points3d": [{"at": [0.6, 0.35, 0.8], "label": "r_i = ρ_i sin φ_k", "r": 0.1}, {"at": [1.7, 1.25, 0.95], "label": "Δρ", "r": 0.1},
     {"at": [1.35, 1.25, 1.2], "label": "ρ_i Δφ", "r": 0.1}, {"at": [1.0, 1.6, 0.8], "label": "ρ_i sin φ_k Δθ", "r": 0.1}] }
@@ -263,7 +263,7 @@ The factor $\rho^2\sin\phi$ is the absolute value of the Jacobian of the change 
     {"x": "u*sin(0.8)*cos(v)", "y": "u*sin(0.8)*sin(v)", "z": "u*cos(0.8)", "u": [1.7, 2], "v": [0.6, 0.9], "grid": 5, "color": "#7fa9dc"}
   ],
   "curves3d": [
-    {"x": "1.7*t*sin(0.8)*cos(0.6)", "y": "1.7*t*sin(0.8)*sin(0.6)", "z": "1.7*t*cos(0.8)", "t": [0, 1], "color": "#b04a2f"},
+    {"x": "1.7*t*sin(0.8)*cos(0.6)", "y": "1.7*t*sin(0.8)*sin(0.6)", "z": "1.7*t*cos(0.8)", "t": [0, 1], "color": "#24603a"},
     {"x": "0.5*sin(t)*cos(0.6)", "y": "0.5*sin(t)*sin(0.6)", "z": "0.5*cos(t)", "t": [0, 0.8], "color": "#1f6fb2"},
     {"x": "0.8*cos(t)", "y": "0.8*sin(t)", "z": "0", "t": [0.6, 0.9], "color": "#2e8b57"}
   ],
@@ -376,7 +376,7 @@ Notice the order: $\rho$ must be innermost because its upper limit depends on $\
 { "type": "3d", "title": "Figure 11(a) — ρ from 0 to cos φ (φ, θ fixed)", "width": 300, "height": 280,
   "box": {"x": [-0.6, 0.6], "y": [-0.6, 0.6], "z": [0, 1.1]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [{"x": "cos(v)*sin(v)*cos(u)", "y": "cos(v)*sin(v)*sin(u)", "z": "cos(v)*cos(v)", "u": [0, 6.2832], "v": [0, 0.7854], "grid": 14, "color": "#c9d9ee", "opacity": 0.35}],
-  "curves3d": [{"x": "t*cos(0.5)*sin(0.5)*cos(0.8)", "y": "t*cos(0.5)*sin(0.5)*sin(0.8)", "z": "t*cos(0.5)*cos(0.5)", "t": [0, 1], "color": "#b04a2f", "width": 3}] }
+  "curves3d": [{"x": "t*cos(0.5)*sin(0.5)*cos(0.8)", "y": "t*cos(0.5)*sin(0.5)*sin(0.8)", "z": "t*cos(0.5)*cos(0.5)", "t": [0, 1], "color": "#24603a", "width": 3}] }
 ```
 
 ```plot
@@ -384,7 +384,7 @@ Notice the order: $\rho$ must be innermost because its upper limit depends on $\
   "box": {"x": [-0.6, 0.6], "y": [-0.6, 0.6], "z": [0, 1.1]}, "aspect": "equal", "axesLabels": ["x", "y", "z"],
   "paramSurfaces": [
     {"x": "cos(v)*sin(v)*cos(u)", "y": "cos(v)*sin(v)*sin(u)", "z": "cos(v)*cos(v)", "u": [0, 6.2832], "v": [0, 0.7854], "grid": 14, "color": "#c9d9ee", "opacity": 0.35},
-    {"x": "u*cos(v)*sin(v)*cos(0.8)", "y": "u*cos(v)*sin(v)*sin(0.8)", "z": "u*cos(v)*cos(v)", "u": [0, 1], "v": [0, 0.7854], "grid": 10, "color": "#b04a2f"}
+    {"x": "u*cos(v)*sin(v)*cos(0.8)", "y": "u*cos(v)*sin(v)*sin(0.8)", "z": "u*cos(v)*cos(v)", "u": [0, 1], "v": [0, 0.7854], "grid": 10, "color": "#24603a"}
   ] }
 ```
 

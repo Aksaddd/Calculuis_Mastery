@@ -53,8 +53,8 @@ which is Formula 1 up to the constant $\ln a$.
   "fills": [{"polygon": [[0,0],[1.5,0],[1.5,2]], "color": "#5b8fd1", "opacity": 0.15}],
   "curves": [{"data": [[0,0],[1.5,0],[1.5,2],[0,0]], "mode": "line", "color": "#1f3b63", "width": 2},
              {"data": [[1.35,0],[1.35,0.15],[1.5,0.15]], "mode": "line", "color": "#1f3b63", "width": 1},
-             {"param": {"x": "0.4*cos(t)", "y": "0.4*sin(t)"}, "t": [0, 0.9273], "color": "#b04a2f", "width": 1.5}],
-  "annotations": [{"x": 0.5, "y": 0.22, "text": "θ", "color": "#b04a2f"},
+             {"param": {"x": "0.4*cos(t)", "y": "0.4*sin(t)"}, "t": [0, 0.9273], "color": "#24603a", "width": 1.5}],
+  "annotations": [{"x": 0.5, "y": 0.22, "text": "θ", "color": "#24603a"},
                   {"x": 0.5, "y": 1.2, "text": "x"},
                   {"x": 2.05, "y": 1.0, "text": "√(x² − a²)"},
                   {"x": 0.75, "y": -0.25, "text": "a"}] }
@@ -105,7 +105,7 @@ Figure 5 is a graphical check. The integrand $f(x) = x/\sqrt{3 - 2x - x^2}$ live
 ```plot
 { "title": "Figure 5 — f(x) = x/√(3 − 2x − x²) and its antiderivative (C = 0)", "width": 500, "height": 360,
   "xRange": [-4, 2], "yRange": [-5, 3],
-  "curves": [{"fn": "x/sqrt(3 - 2*x - x*x)", "domain": [-2.999, 0.999], "color": "#b04a2f", "width": 2, "label": "integrand"},
+  "curves": [{"fn": "x/sqrt(3 - 2*x - x*x)", "domain": [-2.999, 0.999], "color": "#24603a", "width": 2, "label": "integrand"},
              {"fn": "-sqrt(3 - 2*x - x*x) - asin((x + 1)/2)", "domain": [-3, 1], "color": "#1f6fb2", "width": 2, "label": "antiderivative"}],
   "lines": [{"type": "vertical", "x": -3, "color": "#888", "dash": "4 4"}, {"type": "vertical", "x": 1, "color": "#888", "dash": "4 4"}],
   "points": [{"x": 0, "y": -2.2556, "label": "min at x = 0"}] }
